@@ -1,0 +1,3 @@
+ColorAutoTune的動機是為了處理每周常規的quality testing，因為在QA期間每周有大量的3A, ISP參數持續地更新，但是不同單位調整的參數彼此其實會有confluence，所以QA提出周間自動化拍攝架構，讓設備能在周末自動化拍攝不同亮度/色溫/對比的基本場景，以顏色來說我們在乎CC24上的18個顏色patches。理想情況是Color tuning owner要對所有的場景的18個patches調適個別的最佳參數，融合所有參數獲得global minimum，而一組測資資有80個場景。實務上則會挑選約十個代表場景優化，而且無法有效率的優化所有patches，讓相鄰的節點套用相同參數，達到比理想參數次一階的結果。第一次QA執行的心得是枯燥而且繁瑣，這應該是最大的痛點之一。
+
+所以在案子結束後我提出了ColorAutoTune這個概念，除了快速收斂自動化拍攝的場景，亦想讓應用落地於一般外景拍攝，功能分為找到color pairs & optimize color diff來實作。

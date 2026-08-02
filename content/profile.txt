@@ -1,0 +1,3 @@
+這裡保存 Profile 的原始筆記。
+
+可直接在 GitHub 編輯本檔案並 Commit changes；網站會在下次載入時顯示最新版本。

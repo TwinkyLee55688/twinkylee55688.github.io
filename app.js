@@ -8,6 +8,17 @@ const pages = [
   { id: "sessions", label: "Sessions", status: "Structure ready", progress: 41 }
 ];
 
+const editableContent = {
+  profile: { file: "content/profile.txt", label: "Profile source notes" },
+  stories: { file: "content/color-auto-tune.txt", label: "ColorAutoTune — original notes" },
+  qa: { file: "content/qa.txt", label: "Q&A source notes" },
+  sns: { file: "content/sns-notes.txt", label: "SNS source notes" },
+  targets: { file: "content/targets.txt", label: "Target source notes" },
+  sessions: { file: "content/sessions.txt", label: "Session source notes" }
+};
+
+const githubRepository = "https://github.com/TwinkyLee55688/twinkylee55688.github.io";
+
 const questions = [
   "請介紹一下你自己。 / Tell me about yourself.",
   "請帶我快速看過你的履歷。 / Walk me through your resume.",
@@ -67,6 +78,10 @@ const contentPages = {
     <div class="content-layout"><article>
       <section class="content-section"><h2>Likely evaluation themes</h2><ul><li>問題定義與既有方法的限制</li><li>Baseline、ablation 與證明方法有效</li><li>Unseen data、泛化與快速適應</li><li>失敗案例、安全性與實際可行性</li><li>個人貢獻與團隊合作</li></ul></section>
       <section class="content-section"><h2>High-frequency prompts</h2><ol><li>你怎麼證明這個方法真的有效？</li><li>遇到訓練資料沒有看過的情境會怎麼辦？</li><li>如果資料很少，你會怎麼設計方案？</li><li>端到端模型與結構化方法如何取捨？</li><li>你做過最失敗的技術決策是什麼？</li></ol></section>
+      <section class="content-section"><h2>Reference materials</h2><div class="material-list">
+        <figure class="material-figure"><img src="assets/sns/academic-research-values.png" alt="SNS 對學術研究與研究所訓練價值的整理：強調思考、溝通、表達、實作、創造、分析、堅持與探索未知問題。" loading="lazy"><figcaption><strong>Academic research values</strong><span>研究訓練與可轉移能力的公開分享素材</span></figcaption></figure>
+        <figure class="material-figure"><img src="assets/sns/life-principles.png" alt="SNS 的四點生活小訣竅：果斷決定、持續從事低成本且快樂的事，以及時間、健康、金錢和快樂回憶的複利觀念。" loading="lazy"><figcaption><strong>Life principles</strong><span>決策方式、長期習慣與生活價值觀素材</span></figcaption></figure>
+      </div></section>
       <div class="callout">SNS 是內部代號。公開頁面不顯示人物姓名、社群網址或公司關係。</div>
     </article>${rail("Research draft", "Connect SNS prompts to real projects")}</div>`,
   targets: () => `${pageHead("Targets", "Company-specific preparation notes")}
@@ -79,11 +94,31 @@ function render() {
   const current = location.hash.slice(1) || "dashboard";
   const valid = pages.some(page => page.id === current) ? current : "dashboard";
   document.querySelector("#view").innerHTML = valid === "dashboard" ? dashboard() : contentPages[valid]();
+  if (editableContent[valid]) hydrateEditableContent(valid);
   document.querySelectorAll(".nav-link").forEach(link => link.toggleAttribute("aria-current", link.dataset.page === valid));
   document.title = `${pages.find(page => page.id === valid).label} · Project XY-Z`;
   document.querySelector("#sidebar").classList.remove("open");
   document.querySelector("#menu-button").setAttribute("aria-expanded", "false");
   window.scrollTo({ top: 0, behavior: "instant" });
+}
+
+async function hydrateEditableContent(page) {
+  const source = editableContent[page];
+  const article = document.querySelector("#view article");
+  if (!article) return;
+
+  const section = document.createElement("section");
+  section.className = "content-section editable-source";
+  section.innerHTML = `<div class="editable-head"><div><span class="tag">LIVE SOURCE</span><h2>${source.label}</h2></div><a class="edit-link" href="${githubRepository}/edit/main/${source.file}" target="_blank" rel="noreferrer">Edit on GitHub ↗</a></div><pre class="verbatim-note">Loading source notes…</pre>`;
+  article.append(section);
+
+  try {
+    const response = await fetch(`${source.file}?v=${Date.now()}`, { cache: "no-store" });
+    if (!response.ok) throw new Error(`HTTP ${response.status}`);
+    section.querySelector(".verbatim-note").textContent = await response.text();
+  } catch (error) {
+    section.querySelector(".verbatim-note").textContent = "Source notes are temporarily unavailable. Open the GitHub editor to view or update the file.";
+  }
 }
 
 document.querySelector("#main-nav").innerHTML = pages.map((page, index) => `<a class="nav-link" data-page="${page.id}" data-index="${String(index + 1).padStart(2, "0")}" href="#${page.id}">${page.label}</a>`).join("");
