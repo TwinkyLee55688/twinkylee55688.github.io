@@ -1,1 +1,39 @@
-<!doctype html><html lang="zh-Hant"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow,noarchive,nosnippet"><title>Interview Workspace</title><style>body{margin:0;min-height:100vh;display:grid;place-items:center;background:#0b1020;color:#e8ecf4;font-family:system-ui}main{width:min(640px,calc(100% - 48px));padding:40px;border:1px solid #26314d;border-radius:20px;background:#121a2e}small{color:#8da2c8}h1{font-size:clamp(2rem,7vw,3.5rem);margin:12px 0}p{color:#b8c4dc;line-height:1.7}.status{display:inline-block;margin-top:16px;padding:8px 12px;border-radius:99px;background:#163b2c;color:#9ce7bd}</style></head><body><main><small>Private preparation space</small><h1>Interview Workspace</h1><p>網站部署測試成功。履歷與面試內容將在確認架構及隱私設定後逐步加入。</p><div class="status">● GitHub Pages test</div></main></body></html>
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow, noarchive, nosnippet">
+  <meta name="googlebot" content="noindex, nofollow, noarchive, nosnippet">
+  <meta name="referrer" content="no-referrer">
+  <title>Project XY-Z</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#content">跳到主要內容</a>
+  <div class="app-shell">
+    <aside class="sidebar" id="sidebar" aria-label="主要導覽">
+      <a class="brand" href="#dashboard" aria-label="Project XY-Z 首頁">
+        <span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i></span>
+        <span>XY-Z</span>
+      </a>
+      <nav class="nav-list" id="main-nav"></nav>
+      <footer class="sidebar-footer">
+        <span><i class="status-dot"></i>System status: Normal</span>
+        <code>&gt;_ v0.1.0</code>
+      </footer>
+    </aside>
+
+    <header class="mobile-header">
+      <a class="brand brand--mobile" href="#dashboard"><span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i></span><span>XY-Z</span></a>
+      <button class="menu-button" id="menu-button" type="button" aria-controls="sidebar" aria-expanded="false">Menu</button>
+    </header>
+
+    <main id="content" tabindex="-1">
+      <div class="top-line"></div>
+      <section id="view" aria-live="polite"></section>
+    </main>
+  </div>
+  <script src="app.js"></script>
+</body>
+</html>
