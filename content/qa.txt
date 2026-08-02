@@ -1,1 +1,162 @@
-這裡保存通用 Q&A 的補充筆記與答案草稿。
+通用科技業面試 Q&A — Draft 0
+狀態：早期推測版，尚待以六個核心故事逐題校正
+
+01｜請介紹一下你自己。Tell me about yourself.
+
+中文：
+大家好，我目前擔任影像演算法工程師，累積約五年的演算法開發與影像品質優化經驗。我的工作主要涵蓋影像演算法設計、自動化工具開發以及產品量產導入，也曾參與多個 Tier-1 客戶專案。我喜歡把複雜、依賴經驗的問題拆解成可以分析、驗證與最佳化的流程，也很享受與不同職能的團隊合作，把想法真正落實到產品中。現階段我希望接觸更大型、更具挑戰性的工程問題，持續拓展自己的技術深度與廣度。
+
+English:
+Hi, I’m an Image Algorithm Engineer with about five years of experience in algorithm development and image quality optimization. My work mainly focuses on algorithm design, automation tools, and bringing new technologies into production. I’ve contributed to multiple Tier-1 customer projects and built tools that improved engineering efficiency and product quality. What I enjoy most is turning complex, experience-driven problems into systematic solutions that can be analyzed, validated, and scaled. At this stage, I’m looking for opportunities to solve larger and more challenging engineering problems.
+
+02｜請帶我快速看過你的履歷。Walk me through your resume.
+
+中文：
+我的核心經歷可以分成三部分。第一是 Camera ISP 與色彩演算法，包含影像品質分析、色彩調適和量產問題處理；第二是自動化，我主動開發 ColorAutoTune，把部分人工調適轉化成最佳化流程；第三是 AI 輔助影像處理，例如利用 segmentation 資訊改善特定物件的色彩表現，並處理時間穩定性問題。這些經驗讓我同時具備演算法、工具開發、跨團隊合作和量產導入能力。
+
+English:
+My experience can be summarized in three areas. First, I work on Camera ISP and color algorithms, including image-quality analysis, color tuning, and production issues. Second, I build automation tools. One example is ColorAutoTune, which converts part of the manual tuning workflow into an optimization process. Third, I’ve worked on AI-assisted image processing, such as using segmentation information to improve object-specific color quality while addressing temporal stability. Together, these experiences have strengthened my algorithm, tooling, collaboration, and production skills.
+
+03｜為什麼想尋找新機會？Why are you looking for a new opportunity?
+
+中文：
+目前的工作讓我累積了扎實的演算法開發和產品量產經驗，我也很感謝這段經歷。現階段我希望接觸更大型、更具挑戰性的技術問題，並與不同背景的工程師合作，拓展技術深度與廣度。這並不是因為對目前公司不滿，而是希望自己能持續成長，接受新的挑戰。
+
+English:
+I’ve learned a lot in my current role, especially in algorithm development and bringing features into production. At this point, I’m looking for new technical challenges and opportunities to work with engineers from different backgrounds. My decision isn’t driven by dissatisfaction with my current company. It’s driven by my desire to keep learning, broaden my perspective, and solve larger engineering problems.
+
+04｜為什麼想加入我們公司？Why do you want to join our company?
+
+中文：
+我希望加入一個重視技術深度、工程品質和實際產品影響力的團隊。貴公司的產品規模和技術問題都比我目前接觸的範圍更廣，也需要跨領域合作。我相信自己的影像演算法、最佳化、自動化和量產經驗能帶來價值，同時也能讓我在新的技術環境中持續成長。
+
+English:
+I’m looking for a team that values technical depth, engineering quality, and real product impact. Your products operate at a larger scale and require collaboration across multiple disciplines. I believe my experience in imaging algorithms, optimization, automation, and production can contribute to the team, while the role would also give me room to grow in a broader technical environment.
+
+05｜為什麼我們應該錄取你？Why should we hire you?
+
+中文：
+我的優勢是能連結演算法、工具和產品落地。我不只分析影像問題，也會建立可重複使用的流程，把依賴專家經驗的工作轉化成可程式化、可驗證的解法。此外，我具備 Tier-1 客戶量產經驗，了解實驗結果與真正能部署的功能之間仍有許多工程細節需要處理。
+
+English:
+My strength is connecting algorithms, engineering tools, and production impact. I don’t stop at analyzing an imaging problem; I also look for ways to turn expert knowledge into reusable and verifiable workflows. I have experience supporting Tier-1 production projects, so I understand that there is a significant gap between a promising experiment and a feature that can be deployed reliably.
+
+06｜分享一個最有成就感的專案。Tell me about a project you’re most proud of.
+
+中文：
+我最有成就感的專案是 ColorAutoTune。它源自每週常規 quality testing：QA 會自動拍攝不同亮度、色溫和對比的場景，但人工很難完整處理約 80 個場景與 CC24 中 18 個彩色色塊的組合。我第一次參與流程後，發現工作非常枯燥且繁瑣，因此在專案結束後主動提出 ColorAutoTune，希望把人工搜尋轉化成可程式化的最佳化流程。初期功能分成尋找 color pairs 和 optimize color difference，目標不只加速 QA，也希望延伸到一般外景拍攝。
+
+English:
+The project I’m most proud of is ColorAutoTune. It originated from our weekly quality-testing workflow. QA collected scenes across different brightness, color-temperature, and contrast conditions, but manually processing around 80 scenes and 18 color patches from a ColorChecker was inefficient. After experiencing the repetitive workflow myself, I proposed ColorAutoTune to convert the manual search into a programmable optimization process. The initial framework focused on finding color pairs and optimizing color differences, with the longer-term goal of supporting both QA scenes and real-world images.
+
+07｜分享一個困難的技術問題。Tell me about a difficult technical problem you solved.
+
+中文：
+在 AISEG 專案中，segmentation 結果在目標消失、被遮擋或辨識不穩定時，可能使色彩處理結果在連續畫面間跳動，產生可見的閃爍。我先重現並分類問題，再從場景資訊和時間一致性著手設計穩定規則。重點不只是改善單張影像，而是確保連續影像的輸出變化符合使用者觀感。經過驗證後，明顯降低了不穩定造成的視覺瑕疵。
+
+English:
+In an AI-segmentation project, unstable segmentation results could cause visible color flickering when the target disappeared, became occluded, or was detected inconsistently. I first reproduced and categorized the failure cases, then designed stabilization rules using scene context and temporal consistency. The key was not only improving individual frames, but also ensuring that transitions across frames remained visually stable. After validation, the visible artifacts caused by unstable segmentation were significantly reduced.
+
+08｜分享一個失敗的專案或決策。Tell me about a failure.
+
+中文：
+ColorAutoTune 初期，我假設一種最佳化策略可以適用所有場景，但實際測試後發現實驗室場景與一般外景的行為差異很大。這使部分場景的收斂結果不符合預期。我重新檢查假設，將流程拆成不同階段，依場景特性採用不同策略。這讓我學到，不能因為方法在一組資料有效，就過早假設它可以直接泛化。
+
+English:
+Early in ColorAutoTune, I assumed that one optimization strategy could work across all scenarios. Testing showed that controlled laboratory scenes and real-world scenes behaved quite differently, and some cases did not converge as expected. I revisited the assumption and redesigned the workflow into stages with different strategies. It taught me not to generalize too early just because a method works on one dataset.
+
+09｜分享一個從零建立的專案。Tell me about something you built from scratch.
+
+中文：
+ColorAutoTune 是我從概念開始建立的工具。我先從人工 QA 流程中定義問題，整理輸入、目標和可量化的色差指標，再把流程拆成 color-pair matching 與最佳化模組。除了演算法，我也必須考慮如何讓其他工程師設定目標、使用工具和解讀結果，使它不只是一次性的實驗，而是可以持續使用的工作流程。
+
+English:
+I built ColorAutoTune from the initial concept. I started by defining the problem from the manual QA workflow, identifying the inputs, objectives, and measurable color-difference criteria. I then separated the system into color-pair matching and optimization components. Beyond the algorithm, I also considered how other engineers would configure objectives, run the tool, and interpret results, so it could become a reusable workflow instead of a one-time experiment.
+
+10｜分享一個你大幅改善的流程。Tell me about a process you improved significantly.
+
+中文：
+我改善的是高度依賴工程師經驗的色彩調適流程。過去工程師需要人工挑選代表場景、比較色塊並嘗試參數；完整處理所有場景的成本過高。我將其中可量化的部分轉化成自動化搜尋與最佳化流程，讓工程師把時間放在目標定義、例外情況和視覺判斷，而不是重複操作。初步結果顯示，整體調適時間可以縮短約 90%。
+
+English:
+I improved a color-tuning workflow that relied heavily on manual experience. Engineers previously selected representative scenes, compared color patches, and tried parameters manually, while processing the full dataset was too expensive. I converted the measurable parts into an automated search and optimization workflow. This allowed engineers to focus on objective definition, exceptions, and visual judgment instead of repetitive operations. The initial result reduced tuning time by around 90%.
+
+11｜分享一次和同事意見不同的經驗。Tell me about a disagreement with a teammate.
+
+中文：
+我曾與同事討論應該以主觀視覺偏好，還是客觀色差指標作為主要最佳化目標。與其停留在各自的看法，我提議建立對照實驗，比較不同指標與人工評價的一致性。最後我們沒有只選其中一方，而是以客觀指標縮小搜尋範圍，再用人工評價確認最終品質。
+
+English:
+I once disagreed with teammates about whether optimization should be driven mainly by visual preference or objective color metrics. Instead of continuing a subjective debate, I proposed controlled comparisons to evaluate how well each metric aligned with human judgment. We eventually combined both approaches: objective metrics narrowed the search space, while human evaluation confirmed the final quality.
+
+12｜分享一次跨部門合作的挑戰。Tell me about a cross-functional challenge.
+
+中文：
+AISEG 需要演算法、調適、QA 和其他相關團隊共同合作。各團隊使用的語言不同：有人關心模型表現，有人關心畫面品質，也有人關心測試覆蓋率。我負責把影像品質需求轉化成可實作的規則與驗證條件，並透過具體失敗案例協助大家對齊問題，降低只用主觀描述溝通造成的落差。
+
+English:
+AISEG required collaboration across algorithm, tuning, QA, and related teams. Each group viewed the problem differently: some focused on model performance, some on visual quality, and others on test coverage. I helped translate image-quality requirements into implementable rules and validation criteria. Using concrete failure cases also helped the teams align more effectively than relying on subjective descriptions alone.
+
+13｜分享一次沒有主管職權卻發揮領導力的經驗。Tell me about leading without authority.
+
+中文：
+我不是主管，但注意到團隊長期花費大量時間處理重複性的調適工作，因此主動提出並開發自動化工具。我先做出能解決自己問題的版本，再邀請同事試用並收集回饋，逐步改善介面和流程。當工具真正降低日常工作量後，團隊自然開始採用。這讓我體會到，沒有正式職權時，最有效的影響力來自解決真實問題並持續交付價值。
+
+English:
+I wasn’t a manager, but I noticed that the team spent significant time on repetitive tuning work, so I initiated an automation tool. I first built a version that solved my own problem, then invited teammates to try it and used their feedback to improve the workflow. Once the tool clearly reduced daily effort, adoption grew naturally. I learned that without formal authority, the most effective influence comes from solving real problems and consistently delivering value.
+
+14｜分享一次收到困難回饋的經驗。Tell me about difficult feedback.
+
+中文：
+在工具初期，有同事反映我的設計雖然技術上可行，但使用流程仍太接近開發者思維，對不熟悉內部細節的人不夠直覺。我沒有只解釋原本的設計，而是觀察他實際操作，找出需要額外理解的步驟，再重新整理預設值、輸入方式和結果呈現。這次經驗讓我更重視工具是否真正符合使用者工作流程。
+
+English:
+In an early version of an internal tool, a teammate told me that although the implementation worked technically, the workflow reflected the developer’s mental model and was not intuitive for other users. Instead of defending the design, I observed how the tool was actually used, identified steps that required hidden knowledge, and improved the defaults, inputs, and result presentation. It made me pay more attention to whether a tool truly fits the user’s workflow.
+
+15｜分享一次犯錯及後續處理。Tell me about a mistake.
+
+中文：
+我曾在分析問題時過早聚焦於演算法參數，後來才發現部分異常來自輸入條件和測試資料不一致。確認原因後，我先修正分析結論並通知相關同事，再補上輸入資料檢查與可重現的測試條件。這讓我建立了更完整的除錯習慣：先確認資料、流程與環境，再深入演算法本身。
+
+English:
+I once focused too early on algorithm parameters when investigating an issue, and later found that part of the abnormal behavior came from inconsistent inputs and test conditions. After identifying the cause, I corrected the analysis, informed the relevant teammates, and added input validation and reproducible test conditions. It strengthened my debugging discipline: verify the data, workflow, and environment before going deep into the algorithm.
+
+16｜你最大的優點是什麼？What is your biggest strength?
+
+中文：
+我最大的優點是能系統化地解決問題。遇到複雜問題時，我會先定義問題、建立假設、設計驗證方式，再逐步找出根本原因，而不是靠反覆嘗試碰運氣。我也喜歡把重複性的工作自動化，讓解法不只幫助自己，也能提升整個團隊的效率。
+
+English:
+My biggest strength is systematic problem-solving. When facing a complex issue, I define the problem, form hypotheses, design validations, and narrow down the root cause instead of relying on trial and error. I also enjoy automating repetitive work so that a solution benefits the entire team rather than only improving my own productivity.
+
+17｜你最大的弱點是什麼？What is your biggest weakness?
+
+中文：
+過去我有時會花太多時間追求技術上的完整，希望每個細節都做到最好。經過產品開發和量產專案後，我逐漸學會先確認最重要的使用者與商業目標，在品質、時程和影響力之間做取捨，先交付最有價值的部分，再透過迭代持續改善。
+
+English:
+Earlier in my career, I sometimes spent too much time trying to make a technical solution complete and polished. Through production projects, I’ve learned to identify the most important user and business goals, balance quality with timeline and impact, deliver the highest-value part first, and improve it iteratively.
+
+18｜你如何處理壓力與緊迫期限？How do you handle pressure and tight deadlines?
+
+中文：
+面對緊迫期限時，我會先區分必須完成、可以降級以及可以延後的項目，並確認主要風險和驗證方式。我會優先建立可交付的核心版本，同時讓相關人員知道目前的取捨與限制。如果出現新的風險，也會及早同步，而不是到截止日前才說明。
+
+English:
+Under a tight deadline, I separate what must be delivered from what can be simplified or postponed. I identify the major risks and define the minimum validation needed for a reliable core version. I also communicate trade-offs and limitations early. If a new risk appears, I surface it as soon as possible instead of waiting until the deadline.
+
+19｜你希望五年後成為什麼樣的人？Where do you see yourself in five years?
+
+中文：
+五年後，我希望成為能獨立主導重要技術問題的資深工程師，不只具備演算法深度，也能理解產品、系統和團隊之間的連結。我希望能負責從問題定義、方案設計到量產驗證的完整流程，也能協助其他工程師成長並改善團隊的工程方法。
+
+English:
+In five years, I hope to be a senior engineer who can independently lead important technical problems. I want to combine algorithmic depth with a broader understanding of products, systems, and teamwork. I’d like to own the full process from problem definition and solution design to production validation, while also helping other engineers grow and improving the team’s engineering practices.
+
+20｜你有什麼問題想問我們？Do you have any questions for us?
+
+中文：
+我想了解這個職位目前最重要的技術挑戰是什麼，以及團隊會如何判斷一位工程師在加入六個月後是否成功。另外，我也想知道團隊如何在演算法品質、產品時程和長期技術投資之間做取捨，以及不同職能通常如何合作。
+
+English:
+I’d like to understand the most important technical challenges for this role and how the team defines success for an engineer after the first six months. I’m also interested in how the team balances algorithm quality, product timelines, and long-term technical investment, and how engineers typically collaborate across functions.
