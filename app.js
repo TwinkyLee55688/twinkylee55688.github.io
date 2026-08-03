@@ -10,7 +10,10 @@ const pages = [
 
 const editableContent = {
   profile: { file: "content/profile.txt", label: "Profile source notes" },
-  stories: { file: "content/color-auto-tune.txt", label: "ColorAutoTune — original notes" },
+  stories: [
+    { file: "content/color-auto-tune.txt", label: "ColorAutoTune — original notes" },
+    { file: "content/aiseg-color.txt", label: "AISEG color application — original notes" }
+  ],
   qa: { file: "content/qa.txt", label: "Q&A source notes" },
   sns: { file: "content/sns-notes.txt", label: "SNS source notes" },
   targets: { file: "content/targets.txt", label: "Target source notes" },
@@ -158,21 +161,24 @@ async function hydrateQaContent() {
 }
 
 async function hydrateEditableContent(page) {
-  const source = editableContent[page];
+  const configured = editableContent[page];
+  const sources = Array.isArray(configured) ? configured : [configured];
   const article = document.querySelector("#view article");
   if (!article) return;
 
-  const section = document.createElement("section");
-  section.className = "content-section editable-source";
-  section.innerHTML = `<div class="editable-head"><div><span class="tag">LIVE SOURCE</span><h2>${source.label}</h2></div><a class="edit-link" href="${githubRepository}/edit/main/${source.file}" target="_blank" rel="noreferrer">Edit on GitHub ↗</a></div><pre class="verbatim-note">Loading source notes…</pre>`;
-  article.append(section);
+  for (const source of sources) {
+    const section = document.createElement("section");
+    section.className = "content-section editable-source";
+    section.innerHTML = `<div class="editable-head"><div><span class="tag">LIVE SOURCE</span><h2>${source.label}</h2></div><a class="edit-link" href="${githubRepository}/edit/main/${source.file}" target="_blank" rel="noreferrer">Edit on GitHub ↗</a></div><pre class="verbatim-note">Loading source notes…</pre>`;
+    article.append(section);
 
-  try {
-    const response = await fetch(`${source.file}?v=${Date.now()}`, { cache: "no-store" });
-    if (!response.ok) throw new Error(`HTTP ${response.status}`);
-    section.querySelector(".verbatim-note").textContent = await response.text();
-  } catch (error) {
-    section.querySelector(".verbatim-note").textContent = "Source notes are temporarily unavailable. Open the GitHub editor to view or update the file.";
+    try {
+      const response = await fetch(`${source.file}?v=${Date.now()}`, { cache: "no-store" });
+      if (!response.ok) throw new Error(`HTTP ${response.status}`);
+      section.querySelector(".verbatim-note").textContent = await response.text();
+    } catch (error) {
+      section.querySelector(".verbatim-note").textContent = "Source notes are temporarily unavailable. Open the GitHub editor to view or update the file.";
+    }
   }
 }
 
