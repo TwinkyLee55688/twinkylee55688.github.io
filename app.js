@@ -73,7 +73,10 @@ const contentPages = {
       ["06", "Trade-off under deadline", "品質、時程、客戶需求與技術完整度之間的取捨。"]
     ].map(([n,t,d]) => `<section class="content-section"><span class="tag">${n}</span><h2>${t}</h2><p>${d}</p><p>STAR 細節：<span class="empty-line"></span></p></section>`).join("")}</article>${rail("Content pending", "Complete story 01")}</div>`,
   qa: () => `${pageHead("Q&A Library", "Twenty reusable bilingual questions")}
-    <div class="content-layout"><article><ol class="question-list">${questions.map(q => `<li><span>${q}</span></li>`).join("")}</ol></article>${rail("Structure ready", "Map each question to Story Bank")}</div>`,
+    <div class="content-layout"><article>
+      <section class="qa-toolbar"><div><span class="tag">LIVE SOURCE</span><p>Answers are loaded directly from the shared Q&A notes.</p></div><a class="edit-link" href="${githubRepository}/edit/main/content/qa.txt" target="_blank" rel="noreferrer">Edit on GitHub ↗</a></section>
+      <div class="qa-accordion" id="qa-accordion" aria-live="polite"><p class="qa-loading">Loading Q&A notes…</p></div>
+    </article>${rail("Draft 0", "Calibrate answers with six core stories")}</div>`,
   sns: () => `${pageHead("SNS", "Customized technical interview preparation")}
     <div class="content-layout"><article>
       <section class="content-section"><h2>Likely evaluation themes</h2><ul><li>問題定義與既有方法的限制</li><li>Baseline、ablation 與證明方法有效</li><li>Unseen data、泛化與快速適應</li><li>失敗案例、安全性與實際可行性</li><li>個人貢獻與團隊合作</li></ul></section>
@@ -94,12 +97,64 @@ function render() {
   const current = location.hash.slice(1) || "dashboard";
   const valid = pages.some(page => page.id === current) ? current : "dashboard";
   document.querySelector("#view").innerHTML = valid === "dashboard" ? dashboard() : contentPages[valid]();
-  if (editableContent[valid]) hydrateEditableContent(valid);
+  if (valid === "qa") hydrateQaContent();
+  else if (editableContent[valid]) hydrateEditableContent(valid);
   document.querySelectorAll(".nav-link").forEach(link => link.toggleAttribute("aria-current", link.dataset.page === valid));
   document.title = `${pages.find(page => page.id === valid).label} · Project XY-Z`;
   document.querySelector("#sidebar").classList.remove("open");
   document.querySelector("#menu-button").setAttribute("aria-expanded", "false");
   window.scrollTo({ top: 0, behavior: "instant" });
+}
+
+function parseQaNotes(text) {
+  const starts = [...text.matchAll(/^\s*(\d{2})｜(.+)$/gm)];
+  return starts.map((match, index) => {
+    const bodyStart = match.index + match[0].length;
+    const nextMatch = starts[index + 1];
+    const bodyEnd = nextMatch ? nextMatch.index : text.length;
+    return {
+      number: match[1],
+      question: match[2].trim(),
+      answer: text.slice(bodyStart, bodyEnd).trim()
+    };
+  });
+}
+
+async function hydrateQaContent() {
+  const accordion = document.querySelector("#qa-accordion");
+  if (!accordion) return;
+
+  try {
+    const response = await fetch(`content/qa.txt?v=${Date.now()}`, { cache: "no-store" });
+    if (!response.ok) throw new Error(`HTTP ${response.status}`);
+    const entries = parseQaNotes(await response.text());
+    if (!entries.length) throw new Error("No Q&A entries found");
+
+    accordion.replaceChildren(...entries.map(entry => {
+      const item = document.createElement("details");
+      item.className = "qa-item";
+
+      const summary = document.createElement("summary");
+      summary.innerHTML = `<span class="qa-number">${entry.number}</span><span class="qa-question"></span><span class="qa-toggle" aria-hidden="true"></span>`;
+      summary.querySelector(".qa-question").textContent = entry.question;
+
+      const answer = document.createElement("pre");
+      answer.className = "qa-answer";
+      answer.textContent = entry.answer;
+      item.append(summary, answer);
+      return item;
+    }));
+
+    accordion.addEventListener("toggle", event => {
+      const opened = event.target;
+      if (!(opened instanceof HTMLDetailsElement) || !opened.open) return;
+      accordion.querySelectorAll("details[open]").forEach(item => {
+        if (item !== opened) item.open = false;
+      });
+    }, true);
+  } catch (error) {
+    accordion.innerHTML = `<p class="qa-error">Q&A notes are temporarily unavailable. Please use the GitHub editor link above.</p>`;
+  }
 }
 
 async function hydrateEditableContent(page) {
