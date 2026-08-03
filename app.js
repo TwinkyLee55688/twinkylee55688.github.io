@@ -12,7 +12,8 @@ const editableContent = {
   profile: { file: "content/profile.txt", label: "Profile source notes" },
   stories: [
     { file: "content/color-auto-tune.txt", label: "ColorAutoTune — original notes" },
-    { file: "content/aiseg-color.txt", label: "AISEG color application — original notes" }
+    { file: "content/aiseg-color.txt", label: "AISEG color application — original notes" },
+    { file: "content/cross-functional-notes.txt", label: "Cross-functional & setback — working notes" }
   ],
   qa: { file: "content/qa.txt", label: "Q&A source notes" },
   sns: { file: "content/sns-notes.txt", label: "SNS source notes" },
