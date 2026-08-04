@@ -78,7 +78,7 @@ const contentPages = {
     ].map(([n,t,d]) => `<section class="content-section"><span class="tag">${n}</span><h2>${t}</h2><p>${d}</p><p>STAR 細節：<span class="empty-line"></span></p></section>`).join("")}</article>${rail("Content pending", "Complete story 01")}</div>`,
   qa: () => `${pageHead("Q&A Library", "Twenty reusable bilingual questions")}
     <div class="content-layout"><article>
-      <section class="qa-toolbar"><div><span class="tag">LIVE SOURCE</span><p>Answers are loaded directly from the shared Q&A notes.</p></div><a class="edit-link" href="${githubRepository}/edit/main/content/qa.txt" target="_blank" rel="noreferrer">Edit on GitHub ↗</a></section>
+      <section class="qa-toolbar"><div><span class="tag">LIVE SOURCE</span><p>Answers are loaded directly from the shared Q&A notes.</p><p class="qa-legend"><span></span> Story Bank 已有可用故事；在題目行加入或移除 <code>[STORY]</code> 即可切換。</p></div><a class="edit-link" href="${githubRepository}/edit/main/content/qa.txt" target="_blank" rel="noreferrer">Edit on GitHub ↗</a></section>
       <div class="qa-accordion" id="qa-accordion" aria-live="polite"><p class="qa-loading">Loading Q&A notes…</p></div>
     </article>${rail("Draft 0", "Calibrate answers with six core stories")}</div>`,
   sns: () => `${pageHead("SNS", "Customized technical interview preparation")}
@@ -116,9 +116,11 @@ function parseQaNotes(text) {
     const bodyStart = match.index + match[0].length;
     const nextMatch = starts[index + 1];
     const bodyEnd = nextMatch ? nextMatch.index : text.length;
+    const hasStory = /\s*\[STORY\]\s*$/i.test(match[2]);
     return {
       number: match[1],
-      question: match[2].trim(),
+      question: match[2].replace(/\s*\[STORY\]\s*$/i, "").trim(),
+      hasStory,
       answer: text.slice(bodyStart, bodyEnd).trim()
     };
   });
@@ -137,9 +139,10 @@ async function hydrateQaContent() {
     accordion.replaceChildren(...entries.map(entry => {
       const item = document.createElement("details");
       item.className = "qa-item";
+      if (entry.hasStory) item.classList.add("qa-item--story");
 
       const summary = document.createElement("summary");
-      summary.innerHTML = `<span class="qa-number">${entry.number}</span><span class="qa-question"></span><span class="qa-toggle" aria-hidden="true"></span>`;
+      summary.innerHTML = `<span class="qa-number">${entry.number}</span><span class="qa-question"></span>${entry.hasStory ? '<span class="qa-story-badge">有故事</span>' : ''}<span class="qa-toggle" aria-hidden="true"></span>`;
       summary.querySelector(".qa-question").textContent = entry.question;
 
       const answer = document.createElement("pre");

@@ -1,5 +1,6 @@
 通用科技業面試 Q&A — Draft 0
 狀態：早期推測版，尚待以六個核心故事逐題校正
+標記方式：在題目行末加上 [STORY] 會顯示醒目顏色；移除標記即可恢復一般顯示。
 
 01｜請介紹一下你自己。Tell me about yourself.
 
@@ -41,7 +42,7 @@ I’m looking for a team that values technical depth, engineering quality, and r
 English:
 My strength is connecting algorithms, engineering tools, and production impact. I don’t stop at analyzing an imaging problem; I also look for ways to turn expert knowledge into reusable and verifiable workflows. I have experience supporting Tier-1 production projects, so I understand that there is a significant gap between a promising experiment and a feature that can be deployed reliably.
 
-06｜分享一個最有成就感的專案。Tell me about a project you’re most proud of.
+06｜分享一個最有成就感的專案。Tell me about a project you’re most proud of. [STORY]
 
 中文：
 我最有成就感的專案是 ColorAutoTune。它源自每週常規 quality testing：QA 會自動拍攝不同亮度、色溫和對比的場景，但人工很難完整處理約 80 個場景與 CC24 中 18 個彩色色塊的組合。我第一次參與流程後，發現工作非常枯燥且繁瑣，因此在專案結束後主動提出 ColorAutoTune，希望把人工搜尋轉化成可程式化的最佳化流程。初期功能分成尋找 color pairs 和 optimize color difference，目標不只加速 QA，也希望延伸到一般外景拍攝。
@@ -49,7 +50,7 @@ My strength is connecting algorithms, engineering tools, and production impact. 
 English:
 The project I’m most proud of is ColorAutoTune. It originated from our weekly quality-testing workflow. QA collected scenes across different brightness, color-temperature, and contrast conditions, but manually processing around 80 scenes and 18 color patches from a ColorChecker was inefficient. After experiencing the repetitive workflow myself, I proposed ColorAutoTune to convert the manual search into a programmable optimization process. The initial framework focused on finding color pairs and optimizing color differences, with the longer-term goal of supporting both QA scenes and real-world images.
 
-07｜分享一個困難的技術問題。Tell me about a difficult technical problem you solved.
+07｜分享一個困難的技術問題。Tell me about a difficult technical problem you solved. [STORY]
 
 中文：
 在 AISEG 專案中，segmentation 結果在目標消失、被遮擋或辨識不穩定時，可能使色彩處理結果在連續畫面間跳動，產生可見的閃爍。我先重現並分類問題，再從場景資訊和時間一致性著手設計穩定規則。重點不只是改善單張影像，而是確保連續影像的輸出變化符合使用者觀感。經過驗證後，明顯降低了不穩定造成的視覺瑕疵。
@@ -65,7 +66,7 @@ ColorAutoTune 初期，我假設一種最佳化策略可以適用所有場景，
 English:
 Early in ColorAutoTune, I assumed that one optimization strategy could work across all scenarios. Testing showed that controlled laboratory scenes and real-world scenes behaved quite differently, and some cases did not converge as expected. I revisited the assumption and redesigned the workflow into stages with different strategies. It taught me not to generalize too early just because a method works on one dataset.
 
-09｜分享一個從零建立的專案。Tell me about something you built from scratch.
+09｜分享一個從零建立的專案。Tell me about something you built from scratch. [STORY]
 
 中文：
 ColorAutoTune 是我從概念開始建立的工具。我先從人工 QA 流程中定義問題，整理輸入、目標和可量化的色差指標，再把流程拆成 color-pair matching 與最佳化模組。除了演算法，我也必須考慮如何讓其他工程師設定目標、使用工具和解讀結果，使它不只是一次性的實驗，而是可以持續使用的工作流程。
@@ -73,7 +74,7 @@ ColorAutoTune 是我從概念開始建立的工具。我先從人工 QA 流程�
 English:
 I built ColorAutoTune from the initial concept. I started by defining the problem from the manual QA workflow, identifying the inputs, objectives, and measurable color-difference criteria. I then separated the system into color-pair matching and optimization components. Beyond the algorithm, I also considered how other engineers would configure objectives, run the tool, and interpret results, so it could become a reusable workflow instead of a one-time experiment.
 
-10｜分享一個你大幅改善的流程。Tell me about a process you improved significantly.
+10｜分享一個你大幅改善的流程。Tell me about a process you improved significantly. [STORY]
 
 中文：
 我改善的是高度依賴工程師經驗的色彩調適流程。過去工程師需要人工挑選代表場景、比較色塊並嘗試參數；完整處理所有場景的成本過高。我將其中可量化的部分轉化成自動化搜尋與最佳化流程，讓工程師把時間放在目標定義、例外情況和視覺判斷，而不是重複操作。初步結果顯示，整體調適時間可以縮短約 90%。
@@ -97,7 +98,7 @@ AISEG 需要演算法、調適、QA 和其他相關團隊共同合作。各團�
 English:
 AISEG required collaboration across algorithm, tuning, QA, and related teams. Each group viewed the problem differently: some focused on model performance, some on visual quality, and others on test coverage. I helped translate image-quality requirements into implementable rules and validation criteria. Using concrete failure cases also helped the teams align more effectively than relying on subjective descriptions alone.
 
-13｜分享一次沒有主管職權卻發揮領導力的經驗。Tell me about leading without authority.
+13｜分享一次沒有主管職權卻發揮領導力的經驗。Tell me about leading without authority. [STORY]
 
 中文：
 我不是主管，但注意到團隊長期花費大量時間處理重複性的調適工作，因此主動提出並開發自動化工具。我先做出能解決自己問題的版本，再邀請同事試用並收集回饋，逐步改善介面和流程。當工具真正降低日常工作量後，團隊自然開始採用。這讓我體會到，沒有正式職權時，最有效的影響力來自解決真實問題並持續交付價值。
