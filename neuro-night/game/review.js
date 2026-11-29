@@ -1,6 +1,44 @@
 // A debrief keeps the player's attempts separate from the scenario's teaching answer.
 export const escapeHtml = value => String(value ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const safeUrl = url => { try { const u = new URL(url); return u.protocol === 'https:' ? escapeHtml(u.href) : '#'; } catch { return '#'; } };
+export function feedbackIssueUrl(c, stepId, vote, note = '') {
+  const step = c.steps[stepId];
+  if (!step || !['同意處置', '不同意處置'].includes(vote)) throw new Error('Invalid review feedback');
+  const best = step.options.find(o => o.grade === 'best');
+  const body = `## 神外模擬器｜待審閱回饋
+
+- 題目 ID：${c.id}.${stepId}
+- 案例：${c.short}
+- 內容版本：20261130-review-feedback
+- 意見：${vote}
+
+### 題目
+${step.ask}
+
+### 本情境建議答案
+${best.text}
+
+### 建議答案理由
+${step.rationale}
+
+### 使用者意見／替代方案／依據
+${note.trim() || '未補充意見'}
+
+### 題目來源
+${(step.references || c.sources).map(r => `- ${r.title} ${r.url}`).join('\n')}
+
+### 維護者審閱
+- [ ] 核對情境與依據
+- [ ] 醫師審閱
+- [ ] 決定採納／保留及記錄理由
+- [ ] 修改與驗證（如適用）
+
+回饋僅供待審閱建議；同意票數不代表臨床驗證。`;
+  const url = new URL('https://github.com/TwinkyLee55688/twinkylee55688.github.io/issues/new');
+  url.searchParams.set('title', `[神外審閱][${vote}] ${c.id}.${stepId}`);
+  url.searchParams.set('body', body);
+  return url.href;
+}
 export function renderCaseReview(c, answers = []) {
   const esc = escapeHtml;
   const caseAnswers = answers.filter(a => a.caseId === c.id);
@@ -12,7 +50,13 @@ export function renderCaseReview(c, answers = []) {
       <div class="review-answer"><p><b>你的選擇</b><br>${picked.length ? picked.map((a, i) => `${i + 1}. ${esc(a.text)}${a.grade === 'best' ? ' ✓' : ''}`).join('<br>') : '這次尚未作答。'}</p>
       <div class="review-best"><b>本情境建議答案</b><p>${esc(best.text)}</p><p>${esc(step.rationale || best.why || best.say)}</p></div>
       <h4>其他選項為什麼不合適？</h4>${step.options.filter(o => o.grade !== 'best').map(o => `<div class="review-alternative"><b>${esc(o.text)}</b><p>${esc(o.why)}</p></div>`).join('')}
-      <div class="review-sources"><b>依據與適用範圍</b>${refs.map(ref => `<p><a href="${safeUrl(ref.url)}" target="_blank" rel="noopener">${esc(ref.title)}</a>${ref.scope ? `<br>${esc(ref.scope)}` : ''}</p>`).join('')}<small>以上是此虛構情境的教學推理；院內流程、病人差異及醫師判斷仍須個別考量。</small></div></div></details>`;
+      <div class="review-sources"><b>依據與適用範圍</b>${refs.map(ref => `<p><a href="${safeUrl(ref.url)}" target="_blank" rel="noopener">${esc(ref.title)}</a>${ref.scope ? `<br>${esc(ref.scope)}` : ''}</p>`).join('')}<small>以上是此虛構情境的教學推理；院內流程、病人差異及醫師判斷仍須個別考量。</small></div>
+      <form class="review-feedback" data-case="${esc(c.id)}" data-step="${esc(id)}">
+        <fieldset><legend>你同意本情境的建議處置嗎？</legend><label><input type="radio" name="vote" value="同意處置" required> 同意處置</label><label><input type="radio" name="vote" value="不同意處置" required> 不同意處置</label></fieldset>
+        <label>回饋建議（可補充替代方案與依據）<textarea name="note" rows="3" maxlength="1500" placeholder="請勿填入真實病人資料、姓名或病歷號。"></textarea></label>
+        <p>將在 GitHub 開啟預填的公開 Issue；需登入並按下建立，才算送出。未送出前不會保存回饋。同意票數不代表醫師審閱通過。</p>
+        <button class="btn" type="submit">前往 GitHub 送出回饋</button><span class="feedback-status" role="status"></span>
+      </form></div></details>`;
   }).join('')}</section>`;
 }
 export function reviewText(cases, answers) {

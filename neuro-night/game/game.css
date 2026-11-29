@@ -641,3 +641,19 @@ body.at-bedside .quickbar {display:none}
 .review-sources small {font-size:13px}
 .deathcard .review-case {font-size:14px}
 @media(max-width:700px){.review-question summary{display:block}.review-question summary em{display:block;margin-top:8px}.review-answer{padding:0 12px 16px}}
+
+/* Keep the review status visible above every game modal without covering controls. */
+body.game-page {box-sizing:border-box;padding-top:38px}
+.review-warning {position:fixed;inset:0 0 auto;z-index:1000;box-sizing:border-box;min-height:38px;display:flex;align-items:center;justify-content:center;gap:12px;padding:6px 12px;background:#ffcf70;color:#241b08;font:600 14px/1.5 var(--font-ui);text-align:center}
+.review-warning strong {font-size:16px;border:1px solid #5f420c;border-radius:4px;padding:0 6px;white-space:nowrap}
+.review-feedback {margin-top:24px;padding:16px;border:1px solid #c49a4e;border-radius:8px;background:#192738;display:grid;gap:12px}
+.review-feedback fieldset {border:0;padding:0;margin:0;display:flex;flex-wrap:wrap;gap:16px}
+.review-feedback legend {font-weight:700;margin-bottom:12px}
+.review-feedback label {display:block;font-size:15px;line-height:1.8}
+.review-feedback input {accent-color:var(--g-teal)}
+.review-feedback textarea {display:block;box-sizing:border-box;width:100%;margin-top:8px;padding:10px;background:#091525;color:#f1f5f9;border:1px solid #728397;border-radius:6px;font:16px/1.6 var(--font-ui);resize:vertical}
+.review-feedback p,.feedback-status {font-size:14px;line-height:1.7;color:#c7d5e3;margin:0}
+.review-feedback .btn {white-space:normal}
+@media(max-width:600px){.review-warning{font-size:12px;gap:6px}.review-warning strong{font-size:14px}}
+
+body.game-page .frame {top:38px}

@@ -14,7 +14,7 @@ import { OutputPass } from './vendor/three/addons/postprocessing/OutputPass.js';
 import { mergeGeometries } from './vendor/three/addons/utils/BufferGeometryUtils.js';
 import { PUBLIC_CALLS, DEEP_CALLS, DAWN_CALLS, AFTER_PHONE, PUBLIC_CASES, CPR } from './public-cases.js';
 import { CHATTER } from './chatter.js';
-import { renderCaseReview, reviewText } from './review.js';
+import { renderCaseReview, reviewText, feedbackIssueUrl } from './review.js';
 
 // game.css hangs off this class; set it here too so a host page that owns <body> still gets it
 document.body.classList.add('game-page');
@@ -1712,6 +1712,18 @@ async function boot() {
   $('btnSound').addEventListener('click', () => { soundOn = !soundOn; $('btnSound').textContent = `音效：${soundOn ? '開' : '關'}`; $('btnSound').setAttribute('aria-pressed', String(soundOn)); if (soundOn) { audioContext ||= new (window.AudioContext || window.webkitAudioContext)(); audioContext.resume(); beep(); } });
   function beep() { if (!soundOn || !audioContext) return; [0, .18].forEach(delay => { const o = audioContext.createOscillator(), v = audioContext.createGain(); o.connect(v); v.connect(audioContext.destination); o.frequency.value = 660; v.gain.value = .035; o.start(audioContext.currentTime + delay); o.stop(audioContext.currentTime + delay + .1); }); }
 
+  document.addEventListener('submit', event => {
+    const form = event.target.closest('.review-feedback');
+    if (!form) return;
+    event.preventDefault();
+    const c = PUBLIC_CASES.find(c => c.id === form.dataset.case);
+    const data = new FormData(form);
+    const url = feedbackIssueUrl(c, form.dataset.step, data.get('vote'), data.get('note'));
+    const link = document.createElement('a');
+    link.href = url; link.target = '_blank'; link.rel = 'noopener'; link.click();
+    form.querySelector('.feedback-status').textContent = '請在 GitHub 確認並建立 Issue；此處尚未確認送出。';
+  });
+
   // ---------- ending ----------
   const endShift = () => publicSummary();
   $('hAgain').addEventListener('click', () => location.reload());
@@ -1958,7 +1970,7 @@ async function boot() {
   });
   window.addEventListener('keyup', e => keys.delete(e.key.toLowerCase()));
   window.addEventListener('blur', () => keys.clear());
-  frame.addEventListener('pointerdown', e => { if (!e.target.closest('input, button, select')) frame.focus(); });
+  frame.addEventListener('pointerdown', e => { if (!e.target.closest('input, button, select, textarea, a, label')) frame.focus(); });
   // the thumb stick: x to the right, y up the screen, each -1..1; past STICK_RUN the doctor runs.
   // It floats: the thumb goes down anywhere in the lower-left corner and the ring centres under it,
   // kept whole inside the corner, so a big phone need not reach for one spot; let go and it drifts back.
