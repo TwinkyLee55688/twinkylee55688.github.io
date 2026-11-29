@@ -1,0 +1,71 @@
+# 神經外科模擬器 · R2 夜班
+
+以《我熱愛值班》範本製作 · [drcharming.net](https://drcharming.net/)
+
+基於 [7harming/ilove-oncall-template](https://github.com/7harming/ilove-oncall-template) 的非商業改作。保留原生 Three.js 病房、角色與走動系統，重新設計台灣神外 R2 的夜班內容。
+
+## 線上試玩
+
+GitHub Pages 發布位置：[神經外科模擬器](https://twinkylee55688.github.io/neuro-night/)。所有遊戲檔案均放在儲存庫的 `neuro-night/` 子目錄；保留原作者標示與授權。
+
+## 開始
+
+Node.js 18+，不需安裝套件：
+
+```sh
+npm start
+# http://127.0.0.1:8790/
+npm test
+npm run build
+```
+
+- 教學夜班：床邊閱讀不計時；每個決定仍會推進模擬時間。
+- 神外不平靜：六床與日常電話，精力消耗加倍；床邊時鐘持續前進。
+- 先練一床：挑選一個案例，完成後直接進入回顧。
+- 逐題復盤：結束及團隊接手時，對照每次選擇、建議答案、全部其他選項理由、來源與適用範圍；重練前的作答也會保留。結束畫面可下載完整 Markdown 復盤。
+- WASD／方向鍵走動、Shift 跑步、E 互動、M 全景、P 暫停。
+- 右側待辦可「前往床邊」，左下可快捷吃飯、休息、上廁所。快捷移動花費 2 分鐘模擬時間。
+- 無待辦時「等下一通」跳到下一事件；這是遊戲快轉，不代表真實醫療時限。
+- 床邊可以看交班基準、找資深醫師一次提示、抽血並等報告。每次決策後先讀回饋，再繼續。
+- 角色統一為「醫師」，不提供性別或性別化外觀選項。手機橫向操作。音效預設關閉，可自行開啟。分頁切到背景會暫停。
+
+## 六床案例
+
+頭部外傷惡化、開顱術後意識改變、aSAH／EVD 異常、脊椎術後新無力、術後疼痛評估、抽搐後意識未恢復。23 個決策節點，加上 7 種需回覆確認的日常電話。結局強調團隊處理與交接，不以一次選擇保證治療成功。
+
+國考題只提供概念靈感；來源、核實範圍與限制詳見 [CLINICAL-SOURCES.md](CLINICAL-SOURCES.md)。所有人物、數值、時間與病程均為虛構。這是尚待神經外科醫師審閱的教學遊戲原型，不是醫囑、指引或正式能力評核。未包含藥物劑量、侵入性操作教學或真實診斷影像。
+
+遊戲的延誤、疲勞與錯誤累計皆為敘事機制，不是生理模型。資深醫師提示不扣分；多次重大遺漏時由團隊接手並回顧，可從床邊重練。
+
+## 內容與維護
+
+- `game/public-cases.js`：案例、電話、來源與回饋。
+- `game/review.js`：逐題解析與 Markdown 匯出，保留各次嘗試。
+- `game/game.js`：3D 場景、夜班排程、狀態、單床演練、支援與結算。
+- `game/game.css`、`index.html`：桌面與手機介面。
+- `game/chatter.js`：同事對話。
+- `tests/check-data.mjs`：原始結構、狀態、資產與一千晚排程檢查。
+- `tests/check-neuro.mjs`：六床完成路徑、23 節點、來源、支援與電話行為驗證。
+- `tools/build.mjs`：將可玩的靜態檔案整理至 `dist/`。
+- `docs/DESIGN.md`：設計與圖像來源紀錄。
+
+沿用範本 case schema；新增欄位如下：
+
+| 欄位 | 型別／用途 |
+|---|---|
+| baseline | string，交班時神經狀態 |
+| support | string，資深醫師的推理提示 |
+| examInspiration | string，已核實題號或明確標示為臨床延伸 |
+| sources | Array<{title,url}>，回顧時可開啟的主要來源 |
+| steps.*.rationale | string，本情境建議答案的理由 |
+| steps.*.references | Array<{title,url,scope}>，逐題來源與適用範圍 |
+| steps.*.options.*.why | string，每個其他選項在此情境下的問題 |
+| steps.*.options.*.skill | assessment / escalation / handover，最佳選項的學習領域 |
+
+案例原欄位：id/bed/nurse/name/who/short、call/again/phone/callWhy、intro/introLate/late、extra/states、steps、warn、fail、results、labs、card。steps 從 first 開始，選項含 id/text/grade/min/say/why，可有 state/next/outcome/draw；next=done 必須有 results 中的 outcome。無 arrest 節點，失敗改用 fail 的團隊回顧。
+
+## 資料與授權
+
+遊戲本身無追蹤、廣告、外部字型或第三方運行時；暱稱與班別只存於瀏覽器。開啟參考資料時會造訪該來源網站。若託管於 Sites，其登入與託管層依平台設定。
+
+原作者 Required Notice、PolyForm Noncommercial 1.0.0、CC BY-NC-SA 4.0 與 three.js MIT 授權均保留，詳見 LICENSE.md。改寫文字以 CC BY-NC-SA 4.0 分享；程式保留非商業限制。正式教學或擴大分享前請由神經外科醫師逐床審閱。

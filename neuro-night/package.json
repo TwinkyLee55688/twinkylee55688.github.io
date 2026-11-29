@@ -1,0 +1,16 @@
+{
+  "name": "neuro-night-r2",
+  "version": "0.2.0",
+  "private": true,
+  "description": "神經外科 R2 夜班教學遊戲原型",
+  "type": "module",
+  "scripts": {
+    "start": "node tools/serve.mjs",
+    "test": "node tests/check-data.mjs && node tests/check-neuro.mjs",
+    "build": "node tools/build.mjs"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "license": "SEE LICENSE IN LICENSE.md"
+}
