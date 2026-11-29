@@ -69,3 +69,22 @@ npm run build
 遊戲本身無追蹤、廣告、外部字型或第三方運行時；暱稱與班別只存於瀏覽器。開啟參考資料時會造訪該來源網站。若託管於 Sites，其登入與託管層依平台設定。
 
 原作者 Required Notice、PolyForm Noncommercial 1.0.0、CC BY-NC-SA 4.0 與 three.js MIT 授權均保留，詳見 LICENSE.md。改寫文字以 CC BY-NC-SA 4.0 分享；程式保留非商業限制。正式教學或擴大分享前請由神經外科醫師逐床審閱。
+
+
+## Clone、修改與再創作
+
+歡迎任何人依 [LICENSE.md](LICENSE.md) 的分項授權，clone／fork、修改與非商業再發布。這是有非商業限制的原始碼公開專案；不提供不受限制的商業使用授權。
+
+```sh
+git clone --filter=blob:none --sparse https://github.com/TwinkyLee55688/twinkylee55688.github.io.git
+cd twinkylee55688.github.io
+git sparse-checkout set neuro-night
+cd neuro-night
+npm start
+```
+
+- 程式與程式產生的 SVG：PolyForm Noncommercial 1.0.0；文字：CC BY-NC-SA 4.0；three.js：原 MIT 授權。
+- 保留原作者 Required Notice、授權與遊戲出處；標示你修改的內容，文字改作同授權分享。不要以原作者名義背書，也不要使用未獲授權的正式版素材。
+- 本版修改包含六床神外病例、逐題復盤、單床演練、單一醫師角色、介面與顯示對比；並非原作者正式內容。
+- 授權範圍只限 `neuro-night/`，不涵蓋儲存庫其他檔案。公開下載不代表開放直接寫入 main；建議在自己的 fork 修改。
+- 醫療內容尚待神外醫師審閱；新增病例發布前也請安排醫師審閱。

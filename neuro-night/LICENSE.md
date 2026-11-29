@@ -52,3 +52,16 @@ CC BY-NC-SA 4.0 要求依授權人要求的合理方式標示姓名，上面就�
 ## 醫療內容
 
 範本裡的病例是寫給一般民眾的衛教劇情，不是臨床指引，也不能取代就醫。使用者自行新增或修改的醫療內容由修改者負責，上線前請醫師審閱。
+
+
+## 神經外科模擬器改作補充（2026-11-30）
+
+以上為原範本授權說明，原作者著作權與 Required Notice 均保留。本版由 TwinkyLee55688 改作；非原作者正式版，也不表示原作者對本版醫療內容背書。
+
+本版新增或修改的程式（包含 `game/review.js`、建置工具與測試）及程式產生的 SVG 角色，採 PolyForm Noncommercial License 1.0.0；新增或修改的病例、對話、解析、介面文案與專案說明文字採 CC BY-NC-SA 4.0。原範本各部分與 third-party three.js 保持各自原授權，未將第三方素材改授權。PolyForm 正式條文：[https://polyformproject.org/licenses/noncommercial/1.0.0](https://polyformproject.org/licenses/noncommercial/1.0.0)；CC 正式條文：[https://creativecommons.org/licenses/by-nc-sa/4.0/legalcode.zh-hant](https://creativecommons.org/licenses/by-nc-sa/4.0/legalcode.zh-hant)。
+
+任何人皆可依上述各項授權 clone、fork、修改、翻譯、增加案例及非商業再發布。請保留授權連結、著作權聲明與 Required Notice，在遊戲開始、結算及分享圖卡保留原作者出處，在專案說明標示改作來源與修改內容；改作文字須以 CC BY-NC-SA 4.0 分享，且不得暗示原作者背書。不要加入限制他人行使 CC 已授權權利的額外條款或技術措施。
+
+這些授權只適用於本儲存庫 `neuro-night/` 內的遊戲專案，不授權同一儲存庫其他內容，也不包含原作者未公開的正式版角色或內容。參考資料連結不代表取得文獻全文、圖片或其他第三方素材的再散布授權；若加入這類素材，需另確認授權。
+
+醫療內容審閱狀態：尚待神經外科醫師審閱；本版仍為教學原型。此狀態不新增或改變上列著作權授權條件。後續改作者請依原作者要求，在發布新增醫療內容前安排醫師審閱。
