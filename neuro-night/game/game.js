@@ -14,7 +14,7 @@ import { OutputPass } from './vendor/three/addons/postprocessing/OutputPass.js';
 import { mergeGeometries } from './vendor/three/addons/utils/BufferGeometryUtils.js';
 import { PUBLIC_CALLS, DEEP_CALLS, DAWN_CALLS, AFTER_PHONE, PUBLIC_CASES, CPR } from './public-cases.js';
 import { CHATTER } from './chatter.js';
-import { renderCaseReview, reviewText, feedbackIssueUrl } from './review.js';
+import { renderCaseReview, reviewText, feedbackIssueUrl } from './review.js?v=20261130-feedback';
 
 // game.css hangs off this class; set it here too so a host page that owns <body> still gets it
 document.body.classList.add('game-page');
