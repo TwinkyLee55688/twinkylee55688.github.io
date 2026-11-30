@@ -82,3 +82,17 @@
 | `pseizure.escalate` | 你向學長／急救團隊報告什麼？ | [NICE NG217 §7.1｜癲癇重積狀態的緊急處理](https://www.nice.org.uk/guidance/ng217/chapter/treating-status-epilepticus-repeated-or-cluster-seizures-and-prolonged-seizures)、[AHRQ TeamSTEPPS｜SBAR](https://www.ahrq.gov/teamstepps-program/curriculum/communication/tools/sbar.html) |
 | `pseizure.eeg` | 可見抽動已停止，但意識仍未恢復。接下來怎麼判斷？ | [NICE MIB279｜The technology：持續 EEG 適用情境](https://www.nice.org.uk/advice/mib279/chapter/The-technology)、[NICE NG217 §7.1｜癲癇重積狀態的緊急處理](https://www.nice.org.uk/guidance/ng217/chapter/treating-status-epilepticus-repeated-or-cluster-seizures-and-prolonged-seizures) |
 | `pseizure.handover` | 這床如何交給接收團隊？ | [NICE NG217 §7.1｜癲癇重積狀態的緊急處理](https://www.nice.org.uk/guidance/ng217/chapter/treating-status-epilepticus-repeated-or-cluster-seizures-and-prolonged-seizures)、[AHRQ TeamSTEPPS｜Handoff、I-PASS、Check-Back](https://www.ahrq.gov/teamstepps-program/curriculum/communication/overview/index.html) |
+
+
+## 題庫擴充：新增六案（2026-11-30）
+
+以下為國際指引延伸的虛構案例，非國考原題，也沒有經實測難度校準。新增共十八個決策點，逐題提供理由、替代選項說明、來源及適用範圍；人物與監視器數值為舞台資料。
+
+- `pich` 抗凝藥吃了哪一種，現在差很多：[ Canadian Stroke Best Practices｜抗凝相關腦出血緊急處理 ](https://www.strokebestpractices.ca/recommendations/management-of-intracerebral-hemorrhage/emergency-management-of-intracerebral-hemorrhage)。支持停用抗凝並緊急評估逆轉、監測與團隊處理；不提供藥物劑量，實際選擇須依藥物、腎功能、院內可用資源及專科判斷。
+- `pthunder` 頭痛退了，陰性 CT 就能放心嗎：[ NICE NG228｜陰性 CT 後的 SAH 診斷路徑 ](https://www.nice.org.uk/guidance/ng228/chapter/Recommendations)。支持依發作至 CT 的時間與報告條件決定後續檢查；超過六小時陰性 CT 可考慮 LP，若採此路徑應至少距發作十二小時，須先確認適應症及安全性。
+- `pshunt` 發燒加嗜睡，分流管也要算進去：[ IDSA 2017｜Healthcare-Associated Ventriculitis and Meningitis ](https://www.idsociety.org/practice-guideline/healthcare-associated-ventriculitis-and-meningitis/)。支持分流管感染的臨床懷疑、培養與設備相關處理；正常 CSF 數值不能可靠排除感染，設備處理由專科決定。台灣菌相與抗藥性須依院內資料。
+- `pmscc` 癌症病人的背痛，不只看疼痛分數：[ NICE NG234｜轉移性脊髓壓迫辨識與 MRI ](https://www.nice.org.uk/guidance/ng234/chapter/Recommendations)。支持癌症合併新神經症狀按急症處理、疑似 MSCC 儘快安排 MRI（最遲二十四小時）；此為英國服務標準，並非可等待滿二十四小時的承諾。
+- `pcord` CT 沒骨折，手卻拿不住杯子：[ NICE NG41 §1.5.7、1.6.1｜脊髓損傷影像與轉介 ](https://www.nice.org.uk/guidance/ng41/chapter/recommendations)。支持疑似脊髓損傷神經異常時 CT 後做 MRI，即使 CT 未見異常；保護脊柱與及時專科聯絡。未涵蓋本題所有鑑別或個別手術策略。
+- `pcdi` 熟悉的藥漏了，整晚一直跑廁所：[ Society for Endocrinology 2018｜住院已知中樞性尿崩症管理 ](https://pmc.ncbi.nlm.nih.gov/articles/PMC6013691/)。限已知 CDI 住院患者的用藥、水分、容量與血鈉監測原則；不涵蓋初次診斷、腦下垂體術後圍術期管理或孕期，不提供補液速度與藥物劑量。
+
+CDI 案設定為多年前確診而非新近腦下垂體術後，以符合所引用住院指引的適用範圍。陰性 CT 的 SAH 路徑採 NICE 條件，不代表所有國家／醫院都採相同檢查策略；本版未教 LP 技術。病例中的溝通、交接及人物反應是情境推論，不是來源逐字建議。

@@ -9,7 +9,7 @@ export function feedbackIssueUrl(c, stepId, vote, note = '') {
 
 - 題目 ID：${c.id}.${stepId}
 - 案例：${c.short}
-- 內容版本：20261130-review-feedback
+- 內容版本：20261130-bank12
 - 意見：${vote}
 
 ### 題目

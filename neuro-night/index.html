@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#05080d">
   <title>神經外科模擬器 · R2 夜班</title>
-  <meta name="description" content="在神外夜班，辨認變化、團隊協作、安全交班。六床虛構教學案例，國考概念延伸。">
+  <meta name="description" content="在神外夜班，辨認變化、團隊協作、安全交班。十二床虛構教學案例，國考概念延伸。">
   <!-- link previews (LINE, Facebook, IG): put your own address and picture here once the game is online
   <meta property="og:url" content="https://example.com/">
   <meta property="og:image" content="https://example.com/og.jpg"> -->
@@ -14,7 +14,7 @@
   <meta property="og:description" content="走進病房值一整晚：電話會響、病人會變差、便當放到涼掉都還沒吃。">
   <!-- no tab icon of its own: put yours here (an empty one keeps the browser from asking for /favicon.ico) -->
   <link rel="icon" href="data:,">
-  <link rel="stylesheet" href="game/game.css?v=20261130-feedback">
+  <link rel="stylesheet" href="game/game.css?v=20261130-bank12">
 </head>
 <body class="game-page before-shift"><aside class="review-warning" role="note"><strong>仍待審閱</strong> 神外醫師尚未完成審閱 · 教學原型</aside>
   <div class="frame" id="frame" tabindex="0" aria-label="遊戲畫面：點一下後可以用鍵盤操作">
@@ -192,7 +192,7 @@
             <p class="eyebrow" id="gEyebrow">神經外科模擬器</p>
             <h1 id="gTitle">今晚，<br>換你接班。</h1>
             <p id="gIntro">把判斷留給病人，<br>把便當留到天亮。</p>
-            <div class="start-bottom"><p>一個病房。六種狀況。你的每一個決定。</p><dl id="gKeys"><dt><span class="key">WASD</span></dt><dd>走動 · Shift 跑步</dd><dt><span class="key">E</span></dt><dd>互動 · 也可點選快捷移動</dd><dt><span class="key">P</span></dt><dd>暫停，隨時喘口氣</dd></dl></div>
+            <div class="start-bottom"><p>一個病房。十二種狀況。你的每一個決定。</p><dl id="gKeys"><dt><span class="key">WASD</span></dt><dd>走動 · Shift 跑步</dd><dt><span class="key">E</span></dt><dd>互動 · 也可點選快捷移動</dd><dt><span class="key">P</span></dt><dd>暫停，隨時喘口氣</dd></dl></div>
           </div>
           <div class="rhs"><div class="shift-time">17:00 — 08:00</div><h2>神外 R2 · 夜班準備</h2>
             <label class="sf full"><span>你的暱稱</span><input id="gName" type="text" maxlength="40" autocomplete="off" placeholder="例如：今天不加班" value="R2" required></label>
@@ -200,7 +200,7 @@
             <fieldset class="shift" id="gShift">
               <legend>選擇本次值班情境</legend>
               <label><input type="radio" name="shift" value="normal" checked><b>教學夜班</b><small>床邊閱讀不計時，慢慢建立判斷。</small></label>
-              <label class="hard"><input type="radio" name="shift" value="hard"><b>神外不平靜</b><small>六床接連上場，精力消耗加倍。</small></label>
+              <label class="hard"><input type="radio" name="shift" value="hard"><b>神外不平靜</b><small>每晚六至八床，精力消耗加倍。</small></label>
             </fieldset>
             <p class="doctor-role">今晚的身分：醫師 · 神經外科 R2</p>
             <button class="btn go start-cta" id="gBegin" type="button">接下這一班</button><button class="text-btn" id="gPractice" type="button">先練一床 · 病例演練</button><p class="prototype-note">虛構情境・教學原型，待神外醫師審閱</p><p id="gDisclaimer" class="warn-note">內容包含病況惡化情節。遊戲僅供衛教，不能取代就醫；遇到緊急狀況請打 119。</p>
@@ -300,6 +300,6 @@
       <p>這個遊戲要橫著玩。如果畫面沒有跟著轉，請先關掉手機的「直向鎖定」。</p>
     </div>
   </div>
-  <script type="module" src="game/game.js?v=20261130-feedback2"></script>
+  <script type="module" src="game/game.js?v=20261130-bank12"></script>
 </body>
 </html>

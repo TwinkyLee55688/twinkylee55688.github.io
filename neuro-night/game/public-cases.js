@@ -1794,6 +1794,1374 @@ export const PUBLIC_CASES = [
         "時間軸、處置與待查項目是重要交班資訊。"
       ]
     }
+  },
+  {
+    "id": "pich",
+    "bed": "03A",
+    "nurse": "怡君",
+    "name": "林先生",
+    "who": "林先生 · 76 歲 · 心房顫動服用抗凝藥，腦出血轉入觀察",
+    "short": "抗凝藥吃了哪一種，現在差很多",
+    "baseline": "交班 GCS E4V5M6、左手 4/5；CT 顯示右基底核出血。轉院用藥清單只寫「抗凝藥」，尚未核實名稱與最後服藥時間。",
+    "support": "資深醫師：「先核對這床最關鍵的條件與資料缺口，再說目前疑慮、下一步和需要的支援。」",
+    "examInspiration": "國考相關概念的原創臨床延伸，無對應已核實國考題號；本次依國際指引編寫，尚待神外醫師審閱。",
+    "sources": [
+      {
+        "title": "Canadian Stroke Best Practices｜抗凝相關腦出血緊急處理",
+        "url": "https://www.strokebestpractices.ca/recommendations/management-of-intracerebral-hemorrhage/emergency-management-of-intracerebral-hemorrhage"
+      }
+    ],
+    "call": "醫師，{bed} 現在左手更抬不起來，家屬拿來一袋藥，請一起核對。",
+    "again": "醫師，{bed} 的狀況還沒有釐清，請到床邊一起評估。",
+    "phone": "先依原交班觀察，晚點再評估",
+    "callWhy": "這次有新的症狀或資料缺口，需要重新評估與確認計畫。",
+    "intro": "怡君：「現在左手更抬不起來，家屬拿來一袋藥，請一起核對。」",
+    "introLate": "怡君：「症狀持續，請重新評估。」",
+    "late": "worse",
+    "extra": "head",
+    "extraOk": [
+      "團隊接手"
+    ],
+    "extraWarn": [
+      "需結合病史評估"
+    ],
+    "states": {
+      "start": {
+        "hr": 88,
+        "bp": [
+          136,
+          82
+        ],
+        "spo2": 97,
+        "mind": "E4V4M6，左手較前無力",
+        "head": "需結合病史評估",
+        "calm": false
+      },
+      "assessed": {
+        "hr": 88,
+        "bp": [
+          136,
+          82
+        ],
+        "spo2": 97,
+        "mind": "E4V4M6，左手較前無力",
+        "head": "需結合病史評估",
+        "calm": false
+      },
+      "worse": {
+        "hr": 88,
+        "bp": [
+          136,
+          82
+        ],
+        "spo2": 97,
+        "mind": "E4V4M6，左手較前無力",
+        "head": "症狀持續，待重新評估",
+        "calm": false
+      },
+      "managed": {
+        "hr": 88,
+        "bp": [
+          136,
+          82
+        ],
+        "spo2": 97,
+        "mind": "E4V4M6，左手較前無力",
+        "head": "團隊接手",
+        "calm": false
+      }
+    },
+    "steps": {
+      "first": {
+        "ask": "新的神經變化與不完整的用藥資料同時出現，先如何安排？",
+        "rationale": "新惡化需要即時回應；抗凝藥種類、暴露時間及腎功能會影響逆轉評估，兩項工作應並行。",
+        "references": [
+          {
+            "title": "Canadian Stroke Best Practices｜抗凝相關腦出血緊急處理",
+            "url": "https://www.strokebestpractices.ca/recommendations/management-of-intracerebral-hemorrhage/emergency-management-of-intracerebral-hemorrhage",
+            "scope": "支持停用抗凝並緊急評估逆轉、監測與團隊處理；不提供藥物劑量，實際選擇須依藥物、腎功能、院內可用資源及專科判斷。"
+          }
+        ],
+        "options": [
+          {
+            "id": "preferred",
+            "text": "同步重新評估神經與 ABC，請團隊支援並核實藥名、最後用藥、腎功能與既有影像",
+            "grade": "best",
+            "min": 3,
+            "next": "plan",
+            "say": "你與團隊確認了這一步的重點，繼續追蹤病況。",
+            "skill": "assessment",
+            "state": "assessed"
+          },
+          {
+            "id": "alternative1",
+            "text": "先把整袋藥辨識完，再開始神經評估",
+            "grade": "bad",
+            "min": 4,
+            "why": "用藥核對重要，但不宜延後對新缺損的床邊評估。",
+            "say": "先重新核對本情境的條件。"
+          },
+          {
+            "id": "alternative2",
+            "text": "先只依交班寫的抗凝藥，套用固定逆轉方案",
+            "grade": "ok",
+            "min": 4,
+            "why": "不同抗凝藥的處理不同，資料不足時需即時核實與專科協調，不能用同一方案概括。",
+            "say": "團隊提醒你確認這個取捨。"
+          }
+        ]
+      },
+      "plan": {
+        "ask": "家屬確認規律服用 apixaban，最後一劑今天早上；INR 接近正常。哪個判斷較適當？",
+        "rationale": "INR 不能可靠量化 apixaban 的抗凝作用；本題已知腦出血且神經惡化，應緊急整合逆轉評估。",
+        "references": [
+          {
+            "title": "Canadian Stroke Best Practices｜抗凝相關腦出血緊急處理",
+            "url": "https://www.strokebestpractices.ca/recommendations/management-of-intracerebral-hemorrhage/emergency-management-of-intracerebral-hemorrhage",
+            "scope": "支持停用抗凝並緊急評估逆轉、監測與團隊處理；不提供藥物劑量，實際選擇須依藥物、腎功能、院內可用資源及專科判斷。"
+          }
+        ],
+        "options": [
+          {
+            "id": "preferred",
+            "text": "不能用正常 INR 排除藥效，立即由團隊評估停藥與逆轉策略",
+            "grade": "best",
+            "min": 3,
+            "next": "follow",
+            "say": "你與團隊確認了這一步的重點，繼續追蹤病況。",
+            "skill": "escalation",
+            "state": "managed"
+          },
+          {
+            "id": "alternative1",
+            "text": "INR 正常，先按沒有抗凝作用的腦出血處理",
+            "grade": "bad",
+            "min": 4,
+            "why": "此藥的作用不能依正常 INR 排除，可能錯過相關處理。",
+            "say": "先重新核對本情境的條件。"
+          },
+          {
+            "id": "alternative2",
+            "text": "等特定藥物濃度回報，之後再聯絡處理團隊",
+            "grade": "ok",
+            "min": 4,
+            "why": "相關檢驗可協助判斷，但不應成為延後緊急聯絡與處理評估的前提。",
+            "say": "團隊提醒你確認這個取捨。"
+          }
+        ]
+      },
+      "follow": {
+        "ask": "團隊已啟動處理，家屬問「有逆轉就不會再出血了吧？」如何回應？",
+        "rationale": "逆轉是風險處理的一部分，不保證血腫停止進展；病程與監測仍須持續。",
+        "references": [
+          {
+            "title": "Canadian Stroke Best Practices｜抗凝相關腦出血緊急處理",
+            "url": "https://www.strokebestpractices.ca/recommendations/management-of-intracerebral-hemorrhage/emergency-management-of-intracerebral-hemorrhage",
+            "scope": "支持停用抗凝並緊急評估逆轉、監測與團隊處理；不提供藥物劑量，實際選擇須依藥物、腎功能、院內可用資源及專科判斷。"
+          }
+        ],
+        "options": [
+          {
+            "id": "preferred",
+            "text": "說明仍需追蹤神經與影像，交代處理時間、反應及下一次評估責任",
+            "grade": "best",
+            "min": 3,
+            "next": "done",
+            "say": "你與團隊確認了這一步的重點，繼續追蹤病況。",
+            "skill": "handover",
+            "state": "managed",
+            "outcome": "team"
+          },
+          {
+            "id": "alternative1",
+            "text": "逆轉處理完成即可回到一般例行觀察頻率",
+            "grade": "bad",
+            "min": 4,
+            "why": "觀察強度須依病情與團隊安排，不能只以完成一項處理決定。",
+            "say": "先重新核對本情境的條件。"
+          },
+          {
+            "id": "alternative2",
+            "text": "先承諾出血會停止，再等下一張影像確認",
+            "grade": "ok",
+            "min": 4,
+            "why": "目前資訊不足以保證結局，應清楚說明不確定性與後續安排。",
+            "say": "團隊提醒你確認這個取捨。"
+          }
+        ]
+      }
+    },
+    "results": {
+      "team": "完成初步評估與團隊交接，診斷及後續處置仍持續"
+    },
+    "warn": {
+      "state": "worse",
+      "line": "護理師：「目前仍需共同評估，我已協助聯絡支援。」",
+      "log": "需要重新檢視病況與計畫"
+    },
+    "fail": {
+      "title": "團隊接手，一起回顧",
+      "text": "資深醫師與團隊接手。請回看條件與依據後重練；錯誤次數不代表真實病人的結局。"
+    },
+    "labs": {
+      "rows": [
+        [
+          "檢查",
+          "依題幹取得的結果",
+          "—",
+          "本案例不提供通用抽血套組"
+        ]
+      ],
+      "note": "本案例採檢內容依題幹與團隊計畫；此處沒有其他可用結果，不可視為檢驗正常。"
+    },
+    "card": {
+      "title": "抗凝藥吃了哪一種，現在差很多｜晨會帶走的事",
+      "points": [
+        "新惡化需要即時回應；抗凝藥種類、暴露時間及腎功能會影響逆轉評估，兩項工作應並行。",
+        "INR 不能可靠量化 apixaban 的抗凝作用；本題已知腦出血且神經惡化，應緊急整合逆轉評估。",
+        "逆轉是風險處理的一部分，不保證血腫停止進展；病程與監測仍須持續。"
+      ]
+    }
+  },
+  {
+    "id": "pthunder",
+    "bed": "04B",
+    "nurse": "怡君",
+    "name": "王女士",
+    "who": "王女士 · 43 歲 · 急診留觀後神外會診",
+    "short": "頭痛退了，陰性 CT 就能放心嗎",
+    "baseline": "下午突然劇烈頭痛，短時間達最痛；約發作十小時後非增強 CT 未見出血。清醒無局部缺損，急診請神外評估後續路徑。",
+    "support": "資深醫師：「先核對這床最關鍵的條件與資料缺口，再說目前疑慮、下一步和需要的支援。」",
+    "examInspiration": "國考相關概念的原創臨床延伸，無對應已核實國考題號；本次依國際指引編寫，尚待神外醫師審閱。",
+    "sources": [
+      {
+        "title": "NICE NG228｜陰性 CT 後的 SAH 診斷路徑",
+        "url": "https://www.nice.org.uk/guidance/ng228/chapter/Recommendations"
+      }
+    ],
+    "call": "醫師，{bed} 止痛後比較好了，她想回家；CT 沒看到出血，但發作時間還沒整理。",
+    "again": "醫師，{bed} 的狀況還沒有釐清，請到床邊一起評估。",
+    "phone": "先依原交班觀察，晚點再評估",
+    "callWhy": "這次有新的症狀或資料缺口，需要重新評估與確認計畫。",
+    "intro": "怡君：「止痛後比較好了，她想回家；CT 沒看到出血，但發作時間還沒整理。」",
+    "introLate": "怡君：「症狀持續，請重新評估。」",
+    "late": "worse",
+    "extra": "head",
+    "extraOk": [
+      "團隊接手"
+    ],
+    "extraWarn": [
+      "需結合病史評估"
+    ],
+    "states": {
+      "start": {
+        "hr": 88,
+        "bp": [
+          136,
+          82
+        ],
+        "spo2": 97,
+        "mind": "清醒，頭痛較前減輕",
+        "head": "需結合病史評估",
+        "calm": false
+      },
+      "assessed": {
+        "hr": 88,
+        "bp": [
+          136,
+          82
+        ],
+        "spo2": 97,
+        "mind": "清醒，頭痛較前減輕",
+        "head": "需結合病史評估",
+        "calm": false
+      },
+      "worse": {
+        "hr": 88,
+        "bp": [
+          136,
+          82
+        ],
+        "spo2": 97,
+        "mind": "清醒，頭痛較前減輕",
+        "head": "症狀持續，待重新評估",
+        "calm": false
+      },
+      "managed": {
+        "hr": 88,
+        "bp": [
+          136,
+          82
+        ],
+        "spo2": 97,
+        "mind": "清醒，頭痛較前減輕",
+        "head": "團隊接手",
+        "calm": false
+      }
+    },
+    "steps": {
+      "first": {
+        "ask": "此時哪組資訊最影響陰性 CT 的解讀？",
+        "rationale": "陰性 CT 的意義受時間與判讀條件影響；本題 CT 在發作十小時後，不能直接套用早期檢查路徑。",
+        "references": [
+          {
+            "title": "NICE NG228｜陰性 CT 後的 SAH 診斷路徑",
+            "url": "https://www.nice.org.uk/guidance/ng228/chapter/Recommendations",
+            "scope": "支持依發作至 CT 的時間與報告條件決定後續檢查；超過六小時陰性 CT 可考慮 LP，若採此路徑應至少距發作十二小時，須先確認適應症及安全性。"
+          }
+        ],
+        "options": [
+          {
+            "id": "preferred",
+            "text": "核對發作至 CT 時間、報告與檢查條件，再整合頭痛特徵及神經檢查",
+            "grade": "best",
+            "min": 3,
+            "next": "plan",
+            "say": "你與團隊確認了這一步的重點，繼續追蹤病況。",
+            "skill": "assessment",
+            "state": "assessed"
+          },
+          {
+            "id": "alternative1",
+            "text": "以現在疼痛分數下降，判定不需要再排除 SAH",
+            "grade": "bad",
+            "min": 4,
+            "why": "止痛反應不能作為排除危險病因的證據。",
+            "say": "先重新核對本情境的條件。"
+          },
+          {
+            "id": "alternative2",
+            "text": "無局部神經缺損，按一般偏頭痛辦出院",
+            "grade": "ok",
+            "min": 4,
+            "why": "SAH 可在清醒且無局部缺損時出現；本題仍有雷擊樣起病。",
+            "say": "團隊提醒你確認這個取捨。"
+          }
+        ]
+      },
+      "plan": {
+        "ask": "十小時後 CT 陰性但臨床仍懷疑 SAH，下一步怎麼討論？",
+        "rationale": "NICE 建議超過六小時 CT 陰性時考慮 LP；此時間是檢查解讀條件，不代表其間不用評估或監測。",
+        "references": [
+          {
+            "title": "NICE NG228｜陰性 CT 後的 SAH 診斷路徑",
+            "url": "https://www.nice.org.uk/guidance/ng228/chapter/Recommendations",
+            "scope": "支持依發作至 CT 的時間與報告條件決定後續檢查；超過六小時陰性 CT 可考慮 LP，若採此路徑應至少距發作十二小時，須先確認適應症及安全性。"
+          }
+        ],
+        "options": [
+          {
+            "id": "preferred",
+            "text": "與資深醫師討論進一步檢查，若採 LP 路徑則核對至少距發作十二小時與安全性",
+            "grade": "best",
+            "min": 3,
+            "next": "follow",
+            "say": "你與團隊確認了這一步的重點，繼續追蹤病況。",
+            "skill": "escalation",
+            "state": "managed"
+          },
+          {
+            "id": "alternative1",
+            "text": "十小時 CT 已陰性，直接用這張影像結束評估",
+            "grade": "bad",
+            "min": 4,
+            "why": "本題不符合發作六小時內 CT 的路徑，仍應依疑慮考慮進一步檢查。",
+            "say": "先重新核對本情境的條件。"
+          },
+          {
+            "id": "alternative2",
+            "text": "不需檢查凝血與神經狀態，立刻安排 LP 即可",
+            "grade": "ok",
+            "min": 4,
+            "why": "LP 須先確認安全性、時點與適應症；本題尚不能省略這些條件。",
+            "say": "團隊提醒你確認這個取捨。"
+          }
+        ]
+      },
+      "follow": {
+        "ask": "後續檢查仍在安排，病人再次要求離院，怎麼做？",
+        "rationale": "應讓病人理解陰性 CT 的限制與替代方案；若仍拒絕，需依院內程序處理，不能把簽名視為風險消失。",
+        "references": [
+          {
+            "title": "NICE NG228｜陰性 CT 後的 SAH 診斷路徑",
+            "url": "https://www.nice.org.uk/guidance/ng228/chapter/Recommendations",
+            "scope": "支持依發作至 CT 的時間與報告條件決定後續檢查；超過六小時陰性 CT 可考慮 LP，若採此路徑應至少距發作十二小時，須先確認適應症及安全性。"
+          }
+        ],
+        "options": [
+          {
+            "id": "preferred",
+            "text": "說明尚未排除的風險與檢查取捨，評估決策能力並請資深醫師共同討論與紀錄",
+            "grade": "best",
+            "min": 3,
+            "next": "done",
+            "say": "你與團隊確認了這一步的重點，繼續追蹤病況。",
+            "skill": "handover",
+            "state": "managed",
+            "outcome": "team"
+          },
+          {
+            "id": "alternative1",
+            "text": "讓她簽拒絕檢查單，無須再說明檢查限制",
+            "grade": "bad",
+            "min": 4,
+            "why": "簽名不代替風險、替代方案與理解確認。",
+            "say": "先重新核對本情境的條件。"
+          },
+          {
+            "id": "alternative2",
+            "text": "直接告知一定是 SAH，以免她離院",
+            "grade": "ok",
+            "min": 4,
+            "why": "臨床懷疑不等於確診，溝通需保留診斷不確定性。",
+            "say": "團隊提醒你確認這個取捨。"
+          }
+        ]
+      }
+    },
+    "results": {
+      "team": "完成初步評估與團隊交接，診斷及後續處置仍持續"
+    },
+    "warn": {
+      "state": "worse",
+      "line": "護理師：「目前仍需共同評估，我已協助聯絡支援。」",
+      "log": "需要重新檢視病況與計畫"
+    },
+    "fail": {
+      "title": "團隊接手，一起回顧",
+      "text": "資深醫師與團隊接手。請回看條件與依據後重練；錯誤次數不代表真實病人的結局。"
+    },
+    "labs": {
+      "rows": [
+        [
+          "檢查",
+          "依題幹取得的結果",
+          "—",
+          "本案例不提供通用抽血套組"
+        ]
+      ],
+      "note": "本案例採檢內容依題幹與團隊計畫；此處沒有其他可用結果，不可視為檢驗正常。"
+    },
+    "card": {
+      "title": "頭痛退了，陰性 CT 就能放心嗎｜晨會帶走的事",
+      "points": [
+        "陰性 CT 的意義受時間與判讀條件影響；本題 CT 在發作十小時後，不能直接套用早期檢查路徑。",
+        "NICE 建議超過六小時 CT 陰性時考慮 LP；此時間是檢查解讀條件，不代表其間不用評估或監測。",
+        "應讓病人理解陰性 CT 的限制與替代方案；若仍拒絕，需依院內程序處理，不能把簽名視為風險消失。"
+      ]
+    }
+  },
+  {
+    "id": "pshunt",
+    "bed": "06B",
+    "nurse": "怡君",
+    "name": "張先生",
+    "who": "張先生 · 58 歲 · VP shunt 置放後兩週",
+    "short": "發燒加嗜睡，分流管也要算進去",
+    "baseline": "近期接受分流手術；交班可正常對答，今日低度發燒，現出現頭痛與嗜睡。腹部傷口稍紅，尚未取得可靠培養。",
+    "support": "資深醫師：「先核對這床最關鍵的條件與資料缺口，再說目前疑慮、下一步和需要的支援。」",
+    "examInspiration": "國考相關概念的原創臨床延伸，無對應已核實國考題號；本次依國際指引編寫，尚待神外醫師審閱。",
+    "sources": [
+      {
+        "title": "IDSA 2017｜Healthcare-Associated Ventriculitis and Meningitis",
+        "url": "https://www.idsociety.org/practice-guideline/healthcare-associated-ventriculitis-and-meningitis/"
+      }
+    ],
+    "call": "醫師，{bed} 現在比較嗜睡，頭痛又發燒，傷口也有點紅。",
+    "again": "醫師，{bed} 的狀況還沒有釐清，請到床邊一起評估。",
+    "phone": "先依原交班觀察，晚點再評估",
+    "callWhy": "這次有新的症狀或資料缺口，需要重新評估與確認計畫。",
+    "intro": "怡君：「現在比較嗜睡，頭痛又發燒，傷口也有點紅。」",
+    "introLate": "怡君：「症狀持續，請重新評估。」",
+    "late": "worse",
+    "extra": "head",
+    "extraOk": [
+      "團隊接手"
+    ],
+    "extraWarn": [
+      "需結合病史評估"
+    ],
+    "states": {
+      "start": {
+        "hr": 88,
+        "bp": [
+          136,
+          82
+        ],
+        "spo2": 97,
+        "mind": "呼喚可醒，頭痛發燒",
+        "head": "需結合病史評估",
+        "calm": false
+      },
+      "assessed": {
+        "hr": 88,
+        "bp": [
+          136,
+          82
+        ],
+        "spo2": 97,
+        "mind": "呼喚可醒，頭痛發燒",
+        "head": "需結合病史評估",
+        "calm": false
+      },
+      "worse": {
+        "hr": 88,
+        "bp": [
+          136,
+          82
+        ],
+        "spo2": 97,
+        "mind": "呼喚可醒，頭痛發燒",
+        "head": "症狀持續，待重新評估",
+        "calm": false
+      },
+      "managed": {
+        "hr": 88,
+        "bp": [
+          136,
+          82
+        ],
+        "spo2": 97,
+        "mind": "呼喚可醒，頭痛發燒",
+        "head": "團隊接手",
+        "calm": false
+      }
+    },
+    "steps": {
+      "first": {
+        "ask": "你要把哪個問題放進最初評估？",
+        "rationale": "近期分流手術加發燒、頭痛與意識變化提高設備感染疑慮；感染與功能異常也可能並存。",
+        "references": [
+          {
+            "title": "IDSA 2017｜Healthcare-Associated Ventriculitis and Meningitis",
+            "url": "https://www.idsociety.org/practice-guideline/healthcare-associated-ventriculitis-and-meningitis/",
+            "scope": "支持分流管感染的臨床懷疑、培養與設備相關處理；正常 CSF 數值不能可靠排除感染，設備處理由專科決定。台灣菌相與抗藥性須依院內資料。"
+          }
+        ],
+        "options": [
+          {
+            "id": "preferred",
+            "text": "同步評估感染、分流功能與其他意識變化原因，查看神經及傷口並求援",
+            "grade": "best",
+            "min": 3,
+            "next": "plan",
+            "say": "你與團隊確認了這一步的重點，繼續追蹤病況。",
+            "skill": "assessment",
+            "state": "assessed"
+          },
+          {
+            "id": "alternative1",
+            "text": "先認定為傷口表淺感染，等退燒後再看神經狀態",
+            "grade": "bad",
+            "min": 4,
+            "why": "表淺傷口表現不能充分解釋或排除顱內／設備相關問題。",
+            "say": "先重新核對本情境的條件。"
+          },
+          {
+            "id": "alternative2",
+            "text": "先只查 shunt 阻塞，沒有頸部僵硬就不考慮感染",
+            "grade": "ok",
+            "min": 4,
+            "why": "設備相關感染未必有典型腦膜刺激徵象，不宜據此排除。",
+            "say": "團隊提醒你確認這個取捨。"
+          }
+        ]
+      },
+      "plan": {
+        "ask": "先前一份 CSF 細胞數不高，曾先用抗生素；現在如何解讀？",
+        "rationale": "IDSA 指出 CSF 常規數值可能不可靠，培養重要；先前抗菌治療也會影響陰性結果的解讀。",
+        "references": [
+          {
+            "title": "IDSA 2017｜Healthcare-Associated Ventriculitis and Meningitis",
+            "url": "https://www.idsociety.org/practice-guideline/healthcare-associated-ventriculitis-and-meningitis/",
+            "scope": "支持分流管感染的臨床懷疑、培養與設備相關處理；正常 CSF 數值不能可靠排除感染，設備處理由專科決定。台灣菌相與抗藥性須依院內資料。"
+          }
+        ],
+        "options": [
+          {
+            "id": "preferred",
+            "text": "不能單靠正常細胞數或先前陰性結果排除，與團隊規劃合適採檢與培養",
+            "grade": "best",
+            "min": 3,
+            "next": "follow",
+            "say": "你與團隊確認了這一步的重點，繼續追蹤病況。",
+            "skill": "escalation",
+            "state": "managed"
+          },
+          {
+            "id": "alternative1",
+            "text": "細胞數不高，可先停止設備感染的評估",
+            "grade": "bad",
+            "min": 4,
+            "why": "單一 CSF 數值不足以排除本題的感染疑慮。",
+            "say": "先重新核對本情境的條件。"
+          },
+          {
+            "id": "alternative2",
+            "text": "請未受訓人員先從裝置自行取樣，等結果再通知",
+            "grade": "ok",
+            "min": 4,
+            "why": "設備採檢需依專科與院內無菌流程安排，不應自行操作或延後聯絡。",
+            "say": "團隊提醒你確認這個取捨。"
+          }
+        ]
+      },
+      "follow": {
+        "ask": "團隊高度懷疑設備感染，但培養尚未完成，如何接續？",
+        "rationale": "設備相關感染的管理可能涉及設備移除／替代引流與抗菌治療；策略須由專科依個案決定，不只是等待退燒。",
+        "references": [
+          {
+            "title": "IDSA 2017｜Healthcare-Associated Ventriculitis and Meningitis",
+            "url": "https://www.idsociety.org/practice-guideline/healthcare-associated-ventriculitis-and-meningitis/",
+            "scope": "支持分流管感染的臨床懷疑、培養與設備相關處理；正常 CSF 數值不能可靠排除感染，設備處理由專科決定。台灣菌相與抗藥性須依院內資料。"
+          }
+        ],
+        "options": [
+          {
+            "id": "preferred",
+            "text": "依神外與感染團隊計畫協調抗菌治療、設備處理及後續培養追蹤",
+            "grade": "best",
+            "min": 3,
+            "next": "done",
+            "say": "你與團隊確認了這一步的重點，繼續追蹤病況。",
+            "skill": "handover",
+            "state": "managed",
+            "outcome": "team"
+          },
+          {
+            "id": "alternative1",
+            "text": "先用退燒與觀察替代專科計畫，等菌名完整再討論",
+            "grade": "bad",
+            "min": 4,
+            "why": "有意識變化且疑設備感染時，等待完整菌名不應延誤緊急處理評估。",
+            "say": "先重新核對本情境的條件。"
+          },
+          {
+            "id": "alternative2",
+            "text": "只要開始抗菌治療，便可假定設備不必再評估",
+            "grade": "ok",
+            "min": 4,
+            "why": "設備是否需處理是獨立且重要的專科判斷，不能由已用藥推論。",
+            "say": "團隊提醒你確認這個取捨。"
+          }
+        ]
+      }
+    },
+    "results": {
+      "team": "完成初步評估與團隊交接，診斷及後續處置仍持續"
+    },
+    "warn": {
+      "state": "worse",
+      "line": "護理師：「目前仍需共同評估，我已協助聯絡支援。」",
+      "log": "需要重新檢視病況與計畫"
+    },
+    "fail": {
+      "title": "團隊接手，一起回顧",
+      "text": "資深醫師與團隊接手。請回看條件與依據後重練；錯誤次數不代表真實病人的結局。"
+    },
+    "labs": {
+      "rows": [
+        [
+          "檢查",
+          "依題幹取得的結果",
+          "—",
+          "本案例不提供通用抽血套組"
+        ]
+      ],
+      "note": "本案例採檢內容依題幹與團隊計畫；此處沒有其他可用結果，不可視為檢驗正常。"
+    },
+    "card": {
+      "title": "發燒加嗜睡，分流管也要算進去｜晨會帶走的事",
+      "points": [
+        "近期分流手術加發燒、頭痛與意識變化提高設備感染疑慮；感染與功能異常也可能並存。",
+        "IDSA 指出 CSF 常規數值可能不可靠，培養重要；先前抗菌治療也會影響陰性結果的解讀。",
+        "設備相關感染的管理可能涉及設備移除／替代引流與抗菌治療；策略須由專科依個案決定，不只是等待退燒。"
+      ]
+    }
+  },
+  {
+    "id": "pmscc",
+    "bed": "07B",
+    "nurse": "怡君",
+    "name": "劉女士",
+    "who": "劉女士 · 64 歲 · 乳癌病史，新背痛與步態改變",
+    "short": "癌症病人的背痛，不只看疼痛分數",
+    "baseline": "前一天仍能獨立行走；背痛數週、夜間較明顯，今晚雙腿無力且排尿困難。尚未取得脊椎 MRI。",
+    "support": "資深醫師：「先核對這床最關鍵的條件與資料缺口，再說目前疑慮、下一步和需要的支援。」",
+    "examInspiration": "國考相關概念的原創臨床延伸，無對應已核實國考題號；本次依國際指引編寫，尚待神外醫師審閱。",
+    "sources": [
+      {
+        "title": "NICE NG234｜轉移性脊髓壓迫辨識與 MRI",
+        "url": "https://www.nice.org.uk/guidance/ng234/chapter/Recommendations"
+      }
+    ],
+    "call": "醫師，{bed} 她說背痛好多天，今晚走不穩、尿也解不出來。",
+    "again": "醫師，{bed} 的狀況還沒有釐清，請到床邊一起評估。",
+    "phone": "先依原交班觀察，晚點再評估",
+    "callWhy": "這次有新的症狀或資料缺口，需要重新評估與確認計畫。",
+    "intro": "怡君：「她說背痛好多天，今晚走不穩、尿也解不出來。」",
+    "introLate": "怡君：「症狀持續，請重新評估。」",
+    "late": "worse",
+    "extra": "head",
+    "extraOk": [
+      "團隊接手"
+    ],
+    "extraWarn": [
+      "需結合病史評估"
+    ],
+    "states": {
+      "start": {
+        "hr": 88,
+        "bp": [
+          136,
+          82
+        ],
+        "spo2": 97,
+        "mind": "清醒，雙腿較前無力",
+        "head": "需結合病史評估",
+        "calm": false
+      },
+      "assessed": {
+        "hr": 88,
+        "bp": [
+          136,
+          82
+        ],
+        "spo2": 97,
+        "mind": "清醒，雙腿較前無力",
+        "head": "需結合病史評估",
+        "calm": false
+      },
+      "worse": {
+        "hr": 88,
+        "bp": [
+          136,
+          82
+        ],
+        "spo2": 97,
+        "mind": "清醒，雙腿較前無力",
+        "head": "症狀持續，待重新評估",
+        "calm": false
+      },
+      "managed": {
+        "hr": 88,
+        "bp": [
+          136,
+          82
+        ],
+        "spo2": 97,
+        "mind": "清醒，雙腿較前無力",
+        "head": "團隊接手",
+        "calm": false
+      }
+    },
+    "steps": {
+      "first": {
+        "ask": "哪些資訊使這床不能只安排一般背痛追蹤？",
+        "rationale": "這些是癌症患者的重要神經警訊；疼痛已數週不代表新出現的缺損也可等待。",
+        "references": [
+          {
+            "title": "NICE NG234｜轉移性脊髓壓迫辨識與 MRI",
+            "url": "https://www.nice.org.uk/guidance/ng234/chapter/Recommendations",
+            "scope": "支持癌症合併新神經症狀按急症處理、疑似 MSCC 儘快安排 MRI（最遲二十四小時）；此為英國服務標準，並非可等待滿二十四小時的承諾。"
+          }
+        ],
+        "options": [
+          {
+            "id": "preferred",
+            "text": "癌症病史合併新步態、肌力及膀胱改變，應按疑似脊髓／馬尾壓迫急症聯絡",
+            "grade": "best",
+            "min": 3,
+            "next": "plan",
+            "say": "你與團隊確認了這一步的重點，繼續追蹤病況。",
+            "skill": "assessment",
+            "state": "assessed"
+          },
+          {
+            "id": "alternative1",
+            "text": "背痛已數週，先依慢性疼痛安排門診影像",
+            "grade": "bad",
+            "min": 4,
+            "why": "需以新神經變化重新判斷急迫性，不能只看疼痛病程長短。",
+            "say": "先重新核對本情境的條件。"
+          },
+          {
+            "id": "alternative2",
+            "text": "先等導尿後走路改善，再決定是否聯絡",
+            "grade": "ok",
+            "min": 4,
+            "why": "排尿處理可有需要，但不能代替神經急症的評估與通報。",
+            "say": "團隊提醒你確認這個取捨。"
+          }
+        ]
+      },
+      "plan": {
+        "ask": "MRI 資源正在協調，哪個計畫較符合疑似 MSCC？",
+        "rationale": "NICE 對疑似 MSCC 要求 MRI 儘快且最遲二十四小時內；這是上限，對進行性惡化不表示可以等待。",
+        "references": [
+          {
+            "title": "NICE NG234｜轉移性脊髓壓迫辨識與 MRI",
+            "url": "https://www.nice.org.uk/guidance/ng234/chapter/Recommendations",
+            "scope": "支持癌症合併新神經症狀按急症處理、疑似 MSCC 儘快安排 MRI（最遲二十四小時）；此為英國服務標準，並非可等待滿二十四小時的承諾。"
+          }
+        ],
+        "options": [
+          {
+            "id": "preferred",
+            "text": "立即協調可及的緊急 MRI 與相關團隊，持續評估並確認安全搬動與轉送",
+            "grade": "best",
+            "min": 3,
+            "next": "follow",
+            "say": "你與團隊確認了這一步的重點，繼續追蹤病況。",
+            "skill": "escalation",
+            "state": "managed"
+          },
+          {
+            "id": "alternative1",
+            "text": "先安排一週內 MRI，符合癌症背痛的檢查時程",
+            "grade": "bad",
+            "min": 4,
+            "why": "一週路徑適用沒有疑似壓迫的情況，本題已有新神經缺損。",
+            "say": "先重新核對本情境的條件。"
+          },
+          {
+            "id": "alternative2",
+            "text": "先拍一般 X 光，沒有骨折便可取消 MRI",
+            "grade": "ok",
+            "min": 4,
+            "why": "一般 X 光不能排除本題關心的脊髓／馬尾壓迫。",
+            "say": "團隊提醒你確認這個取捨。"
+          }
+        ]
+      },
+      "follow": {
+        "ask": "影像顯示胸椎轉移合併壓迫，接下來如何協調？",
+        "rationale": "治療需整合壓迫程度、脊柱穩定性、適合手術與放療的條件及病人目標，不由單一癌症病史決定。",
+        "references": [
+          {
+            "title": "NICE NG234｜轉移性脊髓壓迫辨識與 MRI",
+            "url": "https://www.nice.org.uk/guidance/ng234/chapter/Recommendations",
+            "scope": "支持癌症合併新神經症狀按急症處理、疑似 MSCC 儘快安排 MRI（最遲二十四小時）；此為英國服務標準，並非可等待滿二十四小時的承諾。"
+          }
+        ],
+        "options": [
+          {
+            "id": "preferred",
+            "text": "整合神經變化、影像、穩定性與整體病況，請脊椎／腫瘤團隊立即評估治療",
+            "grade": "best",
+            "min": 3,
+            "next": "done",
+            "say": "你與團隊確認了這一步的重點，繼續追蹤病況。",
+            "skill": "handover",
+            "state": "managed",
+            "outcome": "team"
+          },
+          {
+            "id": "alternative1",
+            "text": "有遠端轉移就直接認定不適合積極評估",
+            "grade": "bad",
+            "min": 4,
+            "why": "轉移本身不足以決定所有處置，仍需個別化評估與討論。",
+            "say": "先重新核對本情境的條件。"
+          },
+          {
+            "id": "alternative2",
+            "text": "先固定選手術或放療其中一種，其他資料之後再補",
+            "grade": "ok",
+            "min": 4,
+            "why": "兩者取捨須由專科結合影像、病況與意願決定，不能用題目資訊直接一體適用。",
+            "say": "團隊提醒你確認這個取捨。"
+          }
+        ]
+      }
+    },
+    "results": {
+      "team": "完成初步評估與團隊交接，診斷及後續處置仍持續"
+    },
+    "warn": {
+      "state": "worse",
+      "line": "護理師：「目前仍需共同評估，我已協助聯絡支援。」",
+      "log": "需要重新檢視病況與計畫"
+    },
+    "fail": {
+      "title": "團隊接手，一起回顧",
+      "text": "資深醫師與團隊接手。請回看條件與依據後重練；錯誤次數不代表真實病人的結局。"
+    },
+    "labs": {
+      "rows": [
+        [
+          "檢查",
+          "依題幹取得的結果",
+          "—",
+          "本案例不提供通用抽血套組"
+        ]
+      ],
+      "note": "本案例採檢內容依題幹與團隊計畫；此處沒有其他可用結果，不可視為檢驗正常。"
+    },
+    "card": {
+      "title": "癌症病人的背痛，不只看疼痛分數｜晨會帶走的事",
+      "points": [
+        "這些是癌症患者的重要神經警訊；疼痛已數週不代表新出現的缺損也可等待。",
+        "NICE 對疑似 MSCC 要求 MRI 儘快且最遲二十四小時內；這是上限，對進行性惡化不表示可以等待。",
+        "治療需整合壓迫程度、脊柱穩定性、適合手術與放療的條件及病人目標，不由單一癌症病史決定。"
+      ]
+    }
+  },
+  {
+    "id": "pcord",
+    "bed": "08A",
+    "nurse": "怡君",
+    "name": "趙先生",
+    "who": "趙先生 · 71 歲 · 跌倒後頸痛與雙手無力",
+    "short": "CT 沒骨折，手卻拿不住杯子",
+    "baseline": "跌倒後 CT 未見急性骨折，原有頸椎退化。原可自行穿衣，現在雙手精細動作明顯變差；雙腿可動。",
+    "support": "資深醫師：「先核對這床最關鍵的條件與資料缺口，再說目前疑慮、下一步和需要的支援。」",
+    "examInspiration": "國考相關概念的原創臨床延伸，無對應已核實國考題號；本次依國際指引編寫，尚待神外醫師審閱。",
+    "sources": [
+      {
+        "title": "NICE NG41 §1.5.7、1.6.1｜脊髓損傷影像與轉介",
+        "url": "https://www.nice.org.uk/guidance/ng41/chapter/recommendations"
+      }
+    ],
+    "call": "醫師，{bed} 影像說沒骨折，但他雙手握力變差，杯子一直掉。",
+    "again": "醫師，{bed} 的狀況還沒有釐清，請到床邊一起評估。",
+    "phone": "先依原交班觀察，晚點再評估",
+    "callWhy": "這次有新的症狀或資料缺口，需要重新評估與確認計畫。",
+    "intro": "怡君：「影像說沒骨折，但他雙手握力變差，杯子一直掉。」",
+    "introLate": "怡君：「症狀持續，請重新評估。」",
+    "late": "worse",
+    "extra": "head",
+    "extraOk": [
+      "團隊接手"
+    ],
+    "extraWarn": [
+      "需結合病史評估"
+    ],
+    "states": {
+      "start": {
+        "hr": 88,
+        "bp": [
+          136,
+          82
+        ],
+        "spo2": 97,
+        "mind": "清醒，雙手新無力",
+        "head": "需結合病史評估",
+        "calm": false
+      },
+      "assessed": {
+        "hr": 88,
+        "bp": [
+          136,
+          82
+        ],
+        "spo2": 97,
+        "mind": "清醒，雙手新無力",
+        "head": "需結合病史評估",
+        "calm": false
+      },
+      "worse": {
+        "hr": 88,
+        "bp": [
+          136,
+          82
+        ],
+        "spo2": 97,
+        "mind": "清醒，雙手新無力",
+        "head": "症狀持續，待重新評估",
+        "calm": false
+      },
+      "managed": {
+        "hr": 88,
+        "bp": [
+          136,
+          82
+        ],
+        "spo2": 97,
+        "mind": "清醒，雙手新無力",
+        "head": "團隊接手",
+        "calm": false
+      }
+    },
+    "steps": {
+      "first": {
+        "ask": "CT 無骨折，但有新神經異常，怎麼解讀？",
+        "rationale": "CT 對骨性結構的結果不能取代脊髓評估；神經異常與影像不一致本身需要進一步釐清。",
+        "references": [
+          {
+            "title": "NICE NG41 §1.5.7、1.6.1｜脊髓損傷影像與轉介",
+            "url": "https://www.nice.org.uk/guidance/ng41/chapter/recommendations",
+            "scope": "支持疑似脊髓損傷神經異常時 CT 後做 MRI，即使 CT 未見異常；保護脊柱與及時專科聯絡。未涵蓋本題所有鑑別或個別手術策略。"
+          }
+        ],
+        "options": [
+          {
+            "id": "preferred",
+            "text": "不能用無骨折排除脊髓損傷，保護脊柱並完整評估神經與求援",
+            "grade": "best",
+            "min": 3,
+            "next": "plan",
+            "say": "你與團隊確認了這一步的重點，繼續追蹤病況。",
+            "skill": "assessment",
+            "state": "assessed"
+          },
+          {
+            "id": "alternative1",
+            "text": "沒有骨折，可先解除所有保護再觀察握力",
+            "grade": "bad",
+            "min": 4,
+            "why": "尚有疑似脊髓損傷的神經異常，保護措施需由團隊依風險評估。",
+            "say": "先重新核對本情境的條件。"
+          },
+          {
+            "id": "alternative2",
+            "text": "雙腿可動，先當作手腕周邊損傷結案",
+            "grade": "ok",
+            "min": 4,
+            "why": "腿能動不足以排除頸髓病變；仍須做完整定位與鑑別。",
+            "say": "團隊提醒你確認這個取捨。"
+          }
+        ]
+      },
+      "plan": {
+        "ask": "要如何規劃後續影像？",
+        "rationale": "NICE NG41 支持可能源自脊髓損傷的神經異常在 CT 後做 MRI，即使 CT 未顯示異常。",
+        "references": [
+          {
+            "title": "NICE NG41 §1.5.7、1.6.1｜脊髓損傷影像與轉介",
+            "url": "https://www.nice.org.uk/guidance/ng41/chapter/recommendations",
+            "scope": "支持疑似脊髓損傷神經異常時 CT 後做 MRI，即使 CT 未見異常；保護脊柱與及時專科聯絡。未涵蓋本題所有鑑別或個別手術策略。"
+          }
+        ],
+        "options": [
+          {
+            "id": "preferred",
+            "text": "就可能脊髓損傷安排 CT 後 MRI，並立即與脊椎／神外團隊討論",
+            "grade": "best",
+            "min": 3,
+            "next": "follow",
+            "say": "你與團隊確認了這一步的重點，繼續追蹤病況。",
+            "skill": "escalation",
+            "state": "managed"
+          },
+          {
+            "id": "alternative1",
+            "text": "再做一次相同 CT，仍無骨折就不必 MRI",
+            "grade": "bad",
+            "min": 4,
+            "why": "本題尚待釐清脊髓與軟組織問題，重複 CT 不一定回答這個問題。",
+            "say": "先重新核對本情境的條件。"
+          },
+          {
+            "id": "alternative2",
+            "text": "症狀若部分改善，即取消後續脊髓評估",
+            "grade": "ok",
+            "min": 4,
+            "why": "部分改善不等於已排除損傷，須整合趨勢、定位與專科評估。",
+            "say": "團隊提醒你確認這個取捨。"
+          }
+        ]
+      },
+      "follow": {
+        "ask": "等待 MRI／轉送期間最適合交代什麼？",
+        "rationale": "轉送需要可比較的神經基準、安全措施與清楚承接；不以尚未有影像診斷為由省略記錄。",
+        "references": [
+          {
+            "title": "NICE NG41 §1.5.7、1.6.1｜脊髓損傷影像與轉介",
+            "url": "https://www.nice.org.uk/guidance/ng41/chapter/recommendations",
+            "scope": "支持疑似脊髓損傷神經異常時 CT 後做 MRI，即使 CT 未見異常；保護脊柱與及時專科聯絡。未涵蓋本題所有鑑別或個別手術策略。"
+          }
+        ],
+        "options": [
+          {
+            "id": "preferred",
+            "text": "記錄各肢肌力感覺與變化、保護措施、監測及接收責任，明確約定再評估",
+            "grade": "best",
+            "min": 3,
+            "next": "done",
+            "say": "你與團隊確認了這一步的重點，繼續追蹤病況。",
+            "skill": "handover",
+            "state": "managed",
+            "outcome": "team"
+          },
+          {
+            "id": "alternative1",
+            "text": "只交班「疑似頸髓損傷」，詳細神經檢查由下一站做",
+            "grade": "bad",
+            "min": 4,
+            "why": "缺乏轉送前基準會使接收團隊難以辨認進一步惡化。",
+            "say": "先重新核對本情境的條件。"
+          },
+          {
+            "id": "alternative2",
+            "text": "鼓勵先活動頸部測試，若可忍痛再自行走到檢查室",
+            "grade": "ok",
+            "min": 4,
+            "why": "疑似損傷未釐清前，搬動與活動須依團隊安全計畫，不應用痛覺耐受取代。",
+            "say": "團隊提醒你確認這個取捨。"
+          }
+        ]
+      }
+    },
+    "results": {
+      "team": "完成初步評估與團隊交接，診斷及後續處置仍持續"
+    },
+    "warn": {
+      "state": "worse",
+      "line": "護理師：「目前仍需共同評估，我已協助聯絡支援。」",
+      "log": "需要重新檢視病況與計畫"
+    },
+    "fail": {
+      "title": "團隊接手，一起回顧",
+      "text": "資深醫師與團隊接手。請回看條件與依據後重練；錯誤次數不代表真實病人的結局。"
+    },
+    "labs": {
+      "rows": [
+        [
+          "檢查",
+          "依題幹取得的結果",
+          "—",
+          "本案例不提供通用抽血套組"
+        ]
+      ],
+      "note": "本案例採檢內容依題幹與團隊計畫；此處沒有其他可用結果，不可視為檢驗正常。"
+    },
+    "card": {
+      "title": "CT 沒骨折，手卻拿不住杯子｜晨會帶走的事",
+      "points": [
+        "CT 對骨性結構的結果不能取代脊髓評估；神經異常與影像不一致本身需要進一步釐清。",
+        "NICE NG41 支持可能源自脊髓損傷的神經異常在 CT 後做 MRI，即使 CT 未顯示異常。",
+        "轉送需要可比較的神經基準、安全措施與清楚承接；不以尚未有影像診斷為由省略記錄。"
+      ]
+    }
+  },
+  {
+    "id": "pcdi",
+    "bed": "11A",
+    "nurse": "怡君",
+    "name": "許女士",
+    "who": "許女士 · 52 歲 · 已知中樞性尿崩症，因舊腦傷後眩暈住院",
+    "short": "熟悉的藥漏了，整晚一直跑廁所",
+    "baseline": "多年前腦傷後確診 CDI，長期使用 desmopressin；並非新近腦下垂體手術。轉病房後用藥尚未核對，飲水受眩暈與需協助下床影響。",
+    "support": "資深醫師：「先核對這床最關鍵的條件與資料缺口，再說目前疑慮、下一步和需要的支援。」",
+    "examInspiration": "國考相關概念的原創臨床延伸，無對應已核實國考題號；本次依國際指引編寫，尚待神外醫師審閱。",
+    "sources": [
+      {
+        "title": "Society for Endocrinology 2018｜住院已知中樞性尿崩症管理",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6013691/"
+      }
+    ],
+    "call": "醫師，{bed} 她尿很多、一直口渴，平常那個藥好像漏在轉床醫囑裡。",
+    "again": "醫師，{bed} 的狀況還沒有釐清，請到床邊一起評估。",
+    "phone": "先依原交班觀察，晚點再評估",
+    "callWhy": "這次有新的症狀或資料缺口，需要重新評估與確認計畫。",
+    "intro": "怡君：「她尿很多、一直口渴，平常那個藥好像漏在轉床醫囑裡。」",
+    "introLate": "怡君：「症狀持續，請重新評估。」",
+    "late": "worse",
+    "extra": "head",
+    "extraOk": [
+      "團隊接手"
+    ],
+    "extraWarn": [
+      "需結合病史評估"
+    ],
+    "states": {
+      "start": {
+        "hr": 88,
+        "bp": [
+          136,
+          82
+        ],
+        "spo2": 97,
+        "mind": "清醒口渴，頭暈需協助",
+        "head": "需結合病史評估",
+        "calm": false
+      },
+      "assessed": {
+        "hr": 88,
+        "bp": [
+          136,
+          82
+        ],
+        "spo2": 97,
+        "mind": "清醒口渴，頭暈需協助",
+        "head": "需結合病史評估",
+        "calm": false
+      },
+      "worse": {
+        "hr": 88,
+        "bp": [
+          136,
+          82
+        ],
+        "spo2": 97,
+        "mind": "清醒口渴，頭暈需協助",
+        "head": "症狀持續，待重新評估",
+        "calm": false
+      },
+      "managed": {
+        "hr": 88,
+        "bp": [
+          136,
+          82
+        ],
+        "spo2": 97,
+        "mind": "清醒口渴，頭暈需協助",
+        "head": "團隊接手",
+        "calm": false
+      }
+    },
+    "steps": {
+      "first": {
+        "ask": "這時最需要一起核對哪些資料？",
+        "rationale": "已知 CDI 的水分與用藥取得會影響安全；不能只記錄尿多而忽略缺水與漏藥風險。",
+        "references": [
+          {
+            "title": "Society for Endocrinology 2018｜住院已知中樞性尿崩症管理",
+            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6013691/",
+            "scope": "限已知 CDI 住院患者的用藥、水分、容量與血鈉監測原則；不涵蓋初次診斷、腦下垂體術後圍術期管理或孕期，不提供補液速度與藥物劑量。"
+          }
+        ],
+        "options": [
+          {
+            "id": "preferred",
+            "text": "確認藥物是否漏用、飲水可及性、輸入輸出、容量狀態與血鈉趨勢，聯絡專科",
+            "grade": "best",
+            "min": 3,
+            "next": "plan",
+            "say": "你與團隊確認了這一步的重點，繼續追蹤病況。",
+            "skill": "assessment",
+            "state": "assessed"
+          },
+          {
+            "id": "alternative1",
+            "text": "先限制飲水，以減少夜間尿量與跌倒風險",
+            "grade": "bad",
+            "min": 4,
+            "why": "已知 CDI 又可能漏藥時，限制飲水可能加重缺水，需先評估容量與血鈉。",
+            "say": "先重新核對本情境的條件。"
+          },
+          {
+            "id": "alternative2",
+            "text": "先依焦慮引起頻尿處理，等白班核對藥物",
+            "grade": "ok",
+            "min": 4,
+            "why": "病史與可能漏藥已提供具體線索，不宜先用焦慮解釋而延後評估。",
+            "say": "團隊提醒你確認這個取捨。"
+          }
+        ]
+      },
+      "plan": {
+        "ask": "血鈉較入院上升，尿量持續多，檢查提示缺水。下一步？",
+        "rationale": "失代償 CDI 需要評估容量、血鈉與補水／用藥順序；本題不提供固定補液速度或劑量。",
+        "references": [
+          {
+            "title": "Society for Endocrinology 2018｜住院已知中樞性尿崩症管理",
+            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6013691/",
+            "scope": "限已知 CDI 住院患者的用藥、水分、容量與血鈉監測原則；不涵蓋初次診斷、腦下垂體術後圍術期管理或孕期，不提供補液速度與藥物劑量。"
+          }
+        ],
+        "options": [
+          {
+            "id": "preferred",
+            "text": "請內分泌與照護團隊訂個別補液／用藥及密切監測計畫，必要時升級照護",
+            "grade": "best",
+            "min": 3,
+            "next": "follow",
+            "say": "你與團隊確認了這一步的重點，繼續追蹤病況。",
+            "skill": "escalation",
+            "state": "managed"
+          },
+          {
+            "id": "alternative1",
+            "text": "直接把整天缺的水一次補完，之後隔天再抽血",
+            "grade": "bad",
+            "min": 4,
+            "why": "矯正須受監測與個別化計畫引導，不能一次補完後延後觀察。",
+            "say": "先重新核對本情境的條件。"
+          },
+          {
+            "id": "alternative2",
+            "text": "只補回平常藥物，水分與血鈉等尿量下降再追",
+            "grade": "ok",
+            "min": 4,
+            "why": "藥物不能代替容量與血鈉的同時評估，合併補液後也需要監測。",
+            "say": "團隊提醒你確認這個取捨。"
+          }
+        ]
+      },
+      "follow": {
+        "ask": "病況已交給團隊，如何避免下一次轉床再漏接？",
+        "rationale": "院內轉床要讓藥物、飲水與監測責任接續；本題的安全重點是已知疾病照護不中斷。",
+        "references": [
+          {
+            "title": "Society for Endocrinology 2018｜住院已知中樞性尿崩症管理",
+            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6013691/",
+            "scope": "限已知 CDI 住院患者的用藥、水分、容量與血鈉監測原則；不涵蓋初次診斷、腦下垂體術後圍術期管理或孕期，不提供補液速度與藥物劑量。"
+          }
+        ],
+        "options": [
+          {
+            "id": "preferred",
+            "text": "交代 CDI、藥物時程、飲水協助、輸入輸出與驗鈉計畫並確認接收者",
+            "grade": "best",
+            "min": 3,
+            "next": "done",
+            "say": "你與團隊確認了這一步的重點，繼續追蹤病況。",
+            "skill": "handover",
+            "state": "managed",
+            "outcome": "team"
+          },
+          {
+            "id": "alternative1",
+            "text": "只交班血鈉數字，等再高一點才補充 CDI 病史",
+            "grade": "bad",
+            "min": 4,
+            "why": "當下數字不能取代病史、趨勢與預防漏接的照護安排。",
+            "say": "先重新核對本情境的條件。"
+          },
+          {
+            "id": "alternative2",
+            "text": "尿量暫時下降就取消後續血鈉監測",
+            "grade": "ok",
+            "min": 4,
+            "why": "處理後仍可能有水鈉變動，監測需依反應與專科計畫調整。",
+            "say": "團隊提醒你確認這個取捨。"
+          }
+        ]
+      }
+    },
+    "results": {
+      "team": "完成初步評估與團隊交接，診斷及後續處置仍持續"
+    },
+    "warn": {
+      "state": "worse",
+      "line": "護理師：「目前仍需共同評估，我已協助聯絡支援。」",
+      "log": "需要重新檢視病況與計畫"
+    },
+    "fail": {
+      "title": "團隊接手，一起回顧",
+      "text": "資深醫師與團隊接手。請回看條件與依據後重練；錯誤次數不代表真實病人的結局。"
+    },
+    "labs": {
+      "rows": [
+        [
+          "檢查",
+          "依題幹取得的結果",
+          "—",
+          "本案例不提供通用抽血套組"
+        ]
+      ],
+      "note": "本案例採檢內容依題幹與團隊計畫；此處沒有其他可用結果，不可視為檢驗正常。"
+    },
+    "card": {
+      "title": "熟悉的藥漏了，整晚一直跑廁所｜晨會帶走的事",
+      "points": [
+        "已知 CDI 的水分與用藥取得會影響安全；不能只記錄尿多而忽略缺水與漏藥風險。",
+        "失代償 CDI 需要評估容量、血鈉與補水／用藥順序；本題不提供固定補液速度或劑量。",
+        "院內轉床要讓藥物、飲水與監測責任接續；本題的安全重點是已知疾病照護不中斷。"
+      ]
+    }
   }
 ];
 
