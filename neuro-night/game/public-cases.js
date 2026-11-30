@@ -1797,7 +1797,7 @@ export const PUBLIC_CASES = [
   },
   {
     "id": "pich",
-    "bed": "03A",
+    "bed": "04B",
     "nurse": "怡君",
     "name": "林先生",
     "who": "林先生 · 76 歲 · 心房顫動服用抗凝藥，腦出血轉入觀察",
@@ -1809,6 +1809,10 @@ export const PUBLIC_CASES = [
       {
         "title": "Canadian Stroke Best Practices｜抗凝相關腦出血緊急處理",
         "url": "https://www.strokebestpractices.ca/recommendations/management-of-intracerebral-hemorrhage/emergency-management-of-intracerebral-hemorrhage"
+      },
+      {
+        "title": "Thrombosis Canada｜DOAC 凝血檢驗解讀",
+        "url": "https://thrombosiscanada.ca/hcp/practice/clinical_guides?guideID=USEANDINTERPRETATIONOFLABORATO&language=en-ca"
       }
     ],
     "call": "醫師，{bed} 現在左手更抬不起來，家屬拿來一袋藥，請一起核對。",
@@ -1919,6 +1923,11 @@ export const PUBLIC_CASES = [
             "title": "Canadian Stroke Best Practices｜抗凝相關腦出血緊急處理",
             "url": "https://www.strokebestpractices.ca/recommendations/management-of-intracerebral-hemorrhage/emergency-management-of-intracerebral-hemorrhage",
             "scope": "支持停用抗凝並緊急評估逆轉、監測與團隊處理；不提供藥物劑量，實際選擇須依藥物、腎功能、院內可用資源及專科判斷。"
+          },
+          {
+            "title": "Thrombosis Canada｜DOAC 凝血檢驗解讀",
+            "url": "https://thrombosiscanada.ca/hcp/practice/clinical_guides?guideID=USEANDINTERPRETATIONOFLABORATO&language=en-ca",
+            "scope": "正常 PT/INR 或 aPTT 不能可靠排除 apixaban 等藥物的殘餘抗凝作用；檢測可及性與校正方式依院內實驗室。"
           }
         ],
         "options": [
@@ -2025,7 +2034,7 @@ export const PUBLIC_CASES = [
   },
   {
     "id": "pthunder",
-    "bed": "04B",
+    "bed": "04C",
     "nurse": "怡君",
     "name": "王女士",
     "who": "王女士 · 43 歲 · 急診留觀後神外會診",
@@ -2481,7 +2490,7 @@ export const PUBLIC_CASES = [
   },
   {
     "id": "pmscc",
-    "bed": "07B",
+    "bed": "06C",
     "nurse": "怡君",
     "name": "劉女士",
     "who": "劉女士 · 64 歲 · 乳癌病史，新背痛與步態改變",
@@ -2709,7 +2718,7 @@ export const PUBLIC_CASES = [
   },
   {
     "id": "pcord",
-    "bed": "08A",
+    "bed": "07B",
     "nurse": "怡君",
     "name": "趙先生",
     "who": "趙先生 · 71 歲 · 跌倒後頸痛與雙手無力",
@@ -2937,7 +2946,7 @@ export const PUBLIC_CASES = [
   },
   {
     "id": "pcdi",
-    "bed": "11A",
+    "bed": "07C",
     "nurse": "怡君",
     "name": "許女士",
     "who": "許女士 · 52 歲 · 已知中樞性尿崩症，因舊腦傷後眩暈住院",

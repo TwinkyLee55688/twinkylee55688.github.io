@@ -96,3 +96,5 @@
 - `pcdi` 熟悉的藥漏了，整晚一直跑廁所：[ Society for Endocrinology 2018｜住院已知中樞性尿崩症管理 ](https://pmc.ncbi.nlm.nih.gov/articles/PMC6013691/)。限已知 CDI 住院患者的用藥、水分、容量與血鈉監測原則；不涵蓋初次診斷、腦下垂體術後圍術期管理或孕期，不提供補液速度與藥物劑量。
 
 CDI 案設定為多年前確診而非新近腦下垂體術後，以符合所引用住院指引的適用範圍。陰性 CT 的 SAH 路徑採 NICE 條件，不代表所有國家／醫院都採相同檢查策略；本版未教 LP 技術。病例中的溝通、交接及人物反應是情境推論，不是來源逐字建議。
+
+抗凝案例的正常 INR 限制另核對 [Thrombosis Canada DOAC 凝血檢驗指引](https://thrombosiscanada.ca/hcp/practice/clinical_guides?guideID=USEANDINTERPRETATIONOFLABORATO&language=en-ca)，已加入該題逐題來源。
