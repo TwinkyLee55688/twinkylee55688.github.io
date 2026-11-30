@@ -707,3 +707,5 @@ body.game-page .frame {top:38px}
 .order-review small { color: #b5c3d6; }
 @media (max-width: 900px) { .order-drugs { grid-template-columns: 1fr; } .order-workbench { padding: 10px; } }
 @media (max-width: 520px) { .order-tasks { grid-template-columns: 1fr; } .order-row { flex-wrap: wrap; } }
+
+/* style-ref: eyJ2IjoxLCJpZCI6ImQxZDMxNzdhLTlkOWEtNGFmYS1iNjI3LWIxZDVhOThhNmRhOSIsIm9yaWdpbiI6IlR3aW5reUxlZTU1Njg4L3R3aW5reWxlZTU1Njg4LmdpdGh1Yi5pby9uZXVyby1uaWdodCIsInJvbGUiOiJkZXJpdmF0aXZlIn0 */

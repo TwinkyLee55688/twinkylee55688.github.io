@@ -1,3 +1,7 @@
+# 來源指紋（2026-12-01）
+
+HTML/CSS 有被動來源註解，manifest 為 assets/game/build-origin.json。修改 manifest 所列來源後執行 node tools/provenance.mjs --write，再建置；hash 不是可信時間戳或法律判決。不可新增追蹤或額外授權限制；原作者 Required Notice 保留。詳見 docs/PROVENANCE.md。
+
 # 三組醫囑互動（2026-12-01）
 
 目前 123 案、332 階段：舊 120 案保留，PUBLIC_CASES 追加 compound-cases.js 的三案。醫囑純函式引擎 order-engine.js 與 UI order-ui.js；必須區分評估、核准、執行、暫緩與原有暴露，保留已核對的資料，不能按錯誤次數製造併發症。三案五輪的階段 options 為復盤與範本 schema 相容資料，實際評分走 submitOrders 的條件規則，不得回復數字選項玩法。複合工作台不提供劑量、頻次、輸注速度；不可移除待審閱與原作者出處。npm test 包含 check-orders.mjs。較早「尚未實作」段落為歷史紀錄；現況見 docs/ORDER-CASES.md。

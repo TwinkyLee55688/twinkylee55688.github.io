@@ -1,0 +1,32 @@
+{
+  "schema": "neuro-night-origin/v1",
+  "recordedDate": "2026-12-01",
+  "derivativeMaintainer": "TwinkyLee55688",
+  "repository": "https://github.com/TwinkyLee55688/twinkylee55688.github.io",
+  "path": "neuro-night/",
+  "upstream": "https://github.com/7harming/ilove-oncall-template",
+  "upstreamCredit": "Copyright © 2026 drcharming.net Dr. Charming. 以《我熱愛值班》範本製作 — https://drcharming.net/",
+  "purpose": "Passive derivative provenance; no new license terms, tracking or legal presumption. Hashes are not identity signatures or trusted timestamps.",
+  "markers": [
+    {
+      "file": "index.html",
+      "value": "build-ref: eyJ2IjoxLCJpZCI6ImJkMzRkNTQwLWUwODctNDZiMC1iOTg0LTY5NWVmZDU3Njk4NSIsIm9yaWdpbiI6IlR3aW5reUxlZTU1Njg4L3R3aW5reWxlZTU1Njg4LmdpdGh1Yi5pby9uZXVyby1uaWdodCIsInJvbGUiOiJkZXJpdmF0aXZlIn0"
+    },
+    {
+      "file": "game/game.css",
+      "value": "style-ref: eyJ2IjoxLCJpZCI6ImQxZDMxNzdhLTlkOWEtNGFmYS1iNjI3LWIxZDVhOThhNmRhOSIsIm9yaWdpbiI6IlR3aW5reUxlZTU1Njg4L3R3aW5reWxlZTU1Njg4LmdpdGh1Yi5pby9uZXVyby1uaWdodCIsInJvbGUiOiJkZXJpdmF0aXZlIn0"
+    }
+  ],
+  "algorithm": "SHA-256",
+  "files": {
+    "index.html": "c2dd8926fa16e139ad5275f837ee985fff5fe4c4d63ed3048455f44d4f8e878a",
+    "game/game.css": "e26460e7abe1d8843ae23c3bb16f4cf2054b079f45c31eb979968e761c829e8e",
+    "game/game.js": "32f20231f222c900b6e61175fb5398f78b23d7ec8dc9ad8f9c3b46491ce37109",
+    "game/public-cases.js": "97b874a772d54b8c835164b4078453e7e475b57483fa034e42fc4070f155297f",
+    "game/compound-cases.js": "9e9dc135b7829c7b10b602023ab8469e53fbc58084a82f33df08ba2a184a52b6",
+    "game/order-engine.js": "478a2439f36015a7f6ab1c5c7b0f07b74e4dff23cbd20241c5e9e117b697e32d",
+    "game/order-ui.js": "adaeec5de1a8821383497cd214b8a61f1396dc7420a92486c0678f7facc57ae0",
+    "game/review.js": "d914231f7d08d387d278f79bc43483e63dcc1fda9b6529a72190c640aa4bcbc0",
+    "LICENSE.md": "0816e054e3256c7b36d2caec3fe16d33c9bed5893b05aa0ea22d7356841cb219"
+  }
+}
