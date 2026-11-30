@@ -1,3 +1,7 @@
+# 120 案病程分支補充
+
+目前 120 案、317 個節點，60 案 branching=true。分支選項必須有 next 與 consequence，不能刪除補救路徑；outcomeMeta 分離結局與判斷品質。PC.off 以 step:id 隔離，不得恢復只按選項 ID 鎖定。check-neuro 檢查所有分支可達、無循環與結局完整；最短最佳路徑不需要涵蓋每個分支節點。其餘舊段落的 60 案說明是前版紀錄。
+
 # 題庫與進度補充
 
 現有 60 個病例、137 個決策點。抽題核心在 game/sampling.js，使用 Fisher–Yates、暱稱分隔的本地進度與整輪未遇優先。病例 bed 是預設展示位置，實際夜班由 prepareShift 動態分床；不要恢復資料層床號必須唯一的限制。npm test 包含 check-sampling.mjs。四案有預設不良結局（其中三案為已確認目標的臨終故事），與選項評分分離；不要加入隨機死亡機率。

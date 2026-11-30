@@ -156,3 +156,73 @@ CDI 案設定為多年前確診而非新近腦下垂體術後，以符合所引�
 | `b60` | 新發作後恢復，卻漏了回報的變化 | [AHRQ TeamSTEPPS｜溝通與責任交接](https://www.ahrq.gov/teamstepps-program/curriculum/communication/overview/index.html) |
 
 `b55–b57` 為已經多專科評估且事先確認舒適照護目標的臨終故事，死亡為虛構預設病程；`b59` 為持續功能缺損。不用年齡、DNR、一次分數或一個症狀決定無救。`b58` 專門討論急性期預後不確定性。這些結局不作為醫療預測模型或答錯機率。日本 iNPH 指引僅作連結與原創情境推理來源，未重製原文圖表。分流故障影像來源之一為小型單中心研究，不把樣本比例當成人群風險。
+
+
+## 120 案分支挑戰擴充（2026-11-30）
+
+新增六十個原創分支病例；共 120 案／317 節點。每一新案包括初始判斷、即時接續及病況改變後補救三個節點；每次只走其中部分。後果與結局為預寫敘事，沒有宣稱臨床因果或機率。不同國家指引與個案須依各題 scope 判讀；不提供藥物劑量或侵入技術。以下保留病例與直接來源，逐題選項解析在資料中。
+
+| ID | 分支情境 | 來源 |
+|---|---|---|
+| `b61` | 清醒開顱後，預期的短暫變化還沒恢復 | [NICE NG99｜腦腫瘤支持照護與追蹤](https://www.nice.org.uk/guidance/ng99/chapter/recommendations) |
+| `b62` | 噴霧治療後瞳孔不等大，但不能只看用藥 | [NICE CG50 §1.9–1.13｜臨床擔憂、升級與照護計畫](https://www.nice.org.uk/guidance/cg50/chapter/recommendations) |
+| `b63` | 慢性硬膜下血腫術後，抗凝何時恢復 | [Canadian Stroke Best Practices｜抗凝相關腦出血緊急處理](https://www.strokebestpractices.ca/recommendations/management-of-intracerebral-hemorrhage/emergency-management-of-intracerebral-hemorrhage)、[cSDH 多專科照護建議 2024](https://doi.org/10.1080/02688697.2024.2413445) |
+| `b64` | 小量頭傷出血，變化比原片更重要 | [NICE NG232 §1.9.10–1.9.15｜神經觀察與惡化](https://www.nice.org.uk/guidance/ng232/chapter/recommendations) |
+| `b65` | 腦室內出血後，現在只說想睡 | [Canadian Stroke Best Practices｜抗凝相關腦出血緊急處理](https://www.strokebestpractices.ca/recommendations/management-of-intracerebral-hemorrhage/emergency-management-of-intracerebral-hemorrhage) |
+| `b66` | 複視加吞嚥困難，手腳卻沒明顯無力 | [NICE NG128｜急性中風辨識與初期處理](https://www.nice.org.uk/guidance/ng128/chapter/recommendations) |
+| `b67` | 醒來就無力，起床時間不是發作時間 | [NICE NG128｜急性中風辨識與初期處理](https://www.nice.org.uk/guidance/ng128/chapter/recommendations) |
+| `b68` | 剛才失語五分鐘，現在正常了 | [NICE NG128｜急性中風辨識與初期處理](https://www.nice.org.uk/guidance/ng128/chapter/recommendations) |
+| `b69` | 急性神經缺損遇到低血壓，不能只盯高血壓史 | [NICE CG50 §1.9–1.13｜臨床擔憂、升級與照護計畫](https://www.nice.org.uk/guidance/cg50/chapter/recommendations) |
+| `b70` | 小腦梗塞第二天，嘔吐後越來越睏 | [NICE NG128｜急性中風辨識與初期處理](https://www.nice.org.uk/guidance/ng128/chapter/recommendations) |
+| `b71` | 血管攝影後腰背痛，穿刺處卻不大腫 | [NICE CG50 §1.9–1.13｜臨床擔憂、升級與照護計畫](https://www.nice.org.uk/guidance/cg50/chapter/recommendations) |
+| `b72` | 血管攝影回來，腳冷又痛 | [NICE CG50 §1.9–1.13｜臨床擔憂、升級與照護計畫](https://www.nice.org.uk/guidance/cg50/chapter/recommendations) |
+| `b73` | 打完顯影劑就失語，先別急著說是藥物 | [NICE NG128｜急性中風辨識與初期處理](https://www.nice.org.uk/guidance/ng128/chapter/recommendations) |
+| `b74` | Nimodipine 到點，血壓卻比原來低 | [AHA/ASA 2023｜aSAH 指引重點](https://professional.heart.org/en/science-news/2023-guideline-for-the-management-of-patients-with-aneurysmal-subarachnoid-hemorrhage/top-things-to-know) |
+| `b75` | aSAH 病人 ECG 改了，胸口也悶 | [AHA/ASA 2023｜aSAH 指引重點](https://professional.heart.org/en/science-news/2023-guideline-for-the-management-of-patients-with-aneurysmal-subarachnoid-hemorrhage/top-things-to-know) |
+| `b76` | aSAH 反應慢，鎮靜、DCI、發作怎麼分 | [AHA/ASA 2023｜aSAH 指引重點](https://professional.heart.org/en/science-news/2023-guideline-for-the-management-of-patients-with-aneurysmal-subarachnoid-hemorrhage/top-things-to-know)、[NICE MIB279｜The technology：持續 EEG 適用情境](https://www.nice.org.uk/advice/mib279/chapter/The-technology) |
+| `b77` | EVD 拔除後，傷口附近一直濕 | [IDSA 2017｜Healthcare-Associated Ventriculitis and Meningitis](https://www.idsociety.org/practice-guideline/healthcare-associated-ventriculitis-and-meningitis/) |
+| `b78` | EVD 引流突然變多，剛才移過床 | [NHS GGC EVD 管理｜引流異常與神經惡化](https://rightdecisions.scot.nhs.uk/media/u2jpggxh/external-ventricular-drain-management-neurosurgery-v5-311.pdf) |
+| `b79` | VP shunt 病人腹痛，別只看頭部 | [IDSA 2017｜Healthcare-Associated Ventriculitis and Meningitis](https://www.idsociety.org/practice-guideline/healthcare-associated-ventriculitis-and-meningitis/) |
+| `b80` | 做完 MRI 後頭痛，先核對可調式 shunt | [日本 iNPH 指引第三版 2021](https://pmc.ncbi.nlm.nih.gov/articles/PMC7905302/)、[FDA｜CSF shunt 系統風險與 MRI](https://www.fda.gov/medical-devices/cerebral-spinal-fluid-csf-shunt-systems/risks-csf-shunts) |
+| `b81` | 分流後跌倒又吃抗栓藥，頭痛要重看 | [日本 iNPH 指引第三版 2021](https://pmc.ncbi.nlm.nih.gov/articles/PMC7905302/) |
+| `b82` | Tap test 評估太早，誰記錄走路基準 | [日本 iNPH 指引第三版 2021](https://pmc.ncbi.nlm.nih.gov/articles/PMC7905302/) |
+| `b83` | 腰穿後姿勢性頭痛，卻新增單側無力 | [國際多學會 2023｜PDPH 共識](https://jamanetwork.com/journals/jamanetworkopen/fullarticle/2808365) |
+| `b84` | 腦部切片後新無力，初片沒有出血 | [NICE CG50 §1.9–1.13｜臨床擔憂、升級與照護計畫](https://www.nice.org.uk/guidance/cg50/chapter/recommendations)、[NICE NG128｜急性中風辨識與初期處理](https://www.nice.org.uk/guidance/ng128/chapter/recommendations)、[NICE MIB279｜The technology：持續 EEG 適用情境](https://www.nice.org.uk/advice/mib279/chapter/The-technology) |
+| `b85` | 顱內手術後，血栓預防不能永久空白 | [NICE NG158｜DVT 與 PE 診斷處理](https://www.nice.org.uk/guidance/ng158/chapter/recommendations)、[NICE NG89 §1.12｜神外手術 VTE 預防](https://www.nice.org.uk/guidance/ng89/chapter/Recommendations) |
+| `b86` | 腦瘤發作增加，先查是不是藥物交互作用 | [NICE NG217 §7.1｜癲癇重積狀態的緊急處理](https://www.nice.org.uk/guidance/ng217/chapter/treating-status-epilepticus-repeated-or-cluster-seizures-and-prolonged-seizures)、[NICE NG217 第四章｜抗發作治療安全與監測](https://www.nice.org.uk/guidance/ng217/chapter/4-Principles-of-treatment-safety-monitoring-and-withdrawal) |
+| `b87` | 類固醇後失眠激動，但仍要排除神經急變 | [NICE CG103｜譫妄評估與處理](https://www.nice.org.uk/guidance/cg103/chapter/Recommendations) |
+| `b88` | 化療後發燒，不能先等中性球結果 | [NICE CG151｜疑中性球低下感染急症](https://www.nice.org.uk/guidance/cg151/chapter/Recommendations) |
+| `b89` | 環狀病灶加發作，感染還是腫瘤？ | [NICE CG50 §1.9–1.13｜臨床擔憂、升級與照護計畫](https://www.nice.org.uk/guidance/cg50/chapter/recommendations)、[ESCMID 2024｜腦膿瘍診斷與治療指引](https://neuroinfectiecentrumamsterdam.nl/files/downloads/32777/ESCMID%20richtlijn%20diagnostiek%20en%20behandeling%20hersenabcessen.pdf) |
+| `b90` | 顱內感染已治療，培養陰性不等於可停追 | [IDSA 2017｜Healthcare-Associated Ventriculitis and Meningitis](https://www.idsociety.org/practice-guideline/healthcare-associated-ventriculitis-and-meningitis/)、[ESCMID 2024｜腦膿瘍診斷與治療指引](https://neuroinfectiecentrumamsterdam.nl/files/downloads/32777/ESCMID%20richtlijn%20diagnostiek%20en%20behandeling%20hersenabcessen.pdf) |
+| `b91` | 頭皮傷口露出植入物，別只當皮膚感染 | [IDSA 2017｜Healthcare-Associated Ventriculitis and Meningitis](https://www.idsociety.org/practice-guideline/healthcare-associated-ventriculitis-and-meningitis/) |
+| `b92` | 脊椎植入物手術數週後，傷口痛又發燒 | [NICE CG50 §1.9–1.13｜臨床擔憂、升級與照護計畫](https://www.nice.org.uk/guidance/cg50/chapter/recommendations) |
+| `b93` | 脊椎影像異常，癌症史不能排除感染 | [IDSA 2015｜Native Vertebral Osteomyelitis](https://www.idsociety.org/practice-guideline/vertebral-osteomyelitis/) |
+| `b94` | 抗凝期間突然背痛，隨後雙腿無力 | [NICE NG41 §1.5.7、1.6.1｜脊髓損傷影像與轉介](https://www.nice.org.uk/guidance/ng41/chapter/recommendations)、[NCS ENLS 5.0｜Spinal Cord Compression](https://www.neurocriticalcare.org/Portals/0/ENLS%205.0/ENLS%205.0%20Protocol%20-%20SCC.pdf) |
+| `b95` | 雷擊頭痛想做 LP，抗凝暴露卻不清楚 | [NICE NG232 §1.9.10–1.9.15｜神經觀察與惡化](https://www.nice.org.uk/guidance/ng232/chapter/recommendations)、[NICE NG240｜LP 前評估安全性](https://www.nice.org.uk/guidance/ng240/chapter/Recommendations)、[ABN 2026｜LP 抗栓管理更新](https://pn.bmj.com/content/practneurol/early/2026/08/25/pn-2026-005351.full.pdf)、[NICE NG228｜SAH 診斷路徑](https://www.nice.org.uk/guidance/ng228/chapter/Recommendations) |
+| `b96` | 頸髓損傷後，聲音越來越小 | [Neurocritical Care Society｜ENLS 神經急症與氣道資源](https://www.neurocriticalcare.org/NCS-Learning-Center/ENLS/Protocols) |
+| `b97` | 頸髓受傷合併低血壓，先別全算神經性休克 | [Faculty of Intensive Care Medicine｜Neurogenic 與 spinal shock](https://www.ficm.ac.uk/documents/what-is-the-difference-between-neurogenic-and-spinal-shock) |
+| `b98` | 長時間手術後垂足，周邊還是中樞？ | [NICE CG50 §1.9–1.13｜臨床擔憂、升級與照護計畫](https://www.nice.org.uk/guidance/cg50/chapter/recommendations) |
+| `b99` | 腰椎術後頭痛，傷口又有清澈滲液 | [BSN 2024 共識｜術後神經監測與急性惡化](https://pmc.ncbi.nlm.nih.gov/articles/PMC11456791/) |
+| `b100` | 腰椎引流管滑出，先別自行推回去 | [SNACC 2017｜成人 EVD 與 lumbar drain 管理](https://www.snacc.org/wp-content/uploads/2018/03/SNACC_EVD_Guidelines.pdf)、[AANN｜Lumbar drain nursing primer](https://aann.org/uploads/Quick_Guide_Lumbar_Drain_Final.pdf) |
+| `b101` | 術後引流量上升，先別只看上一筆 Hb | [NICE CG50 §1.9–1.13｜臨床擔憂、升級與照護計畫](https://www.nice.org.uk/guidance/cg50/chapter/recommendations) |
+| `b102` | 輸血中突然發冷喘，先停下來評估 | [NSS Scotland｜輸血不良反應](https://www.nss.nhs.scot/blood-tissues-and-cells/transfusion-laboratories/adverse-transfusion-reactions/) |
+| `b103` | 腎功能變差，抗發作藥還照舊嗎 | [NICE NG148｜AKI 與用藥最佳化](https://www.nice.org.uk/guidance/ng148/chapter/Recommendations) |
+| `b104` | 術後疼痛加 AKI，止痛策略得重新選 | [NICE NG148｜AKI 與用藥最佳化](https://www.nice.org.uk/guidance/ng148/chapter/Recommendations) |
+| `b105` | 補氧後血氧正常，呼吸停頓卻沒消失 | [Neurocritical Care Society｜ENLS 神經急症與氣道資源](https://www.neurocriticalcare.org/NCS-Learning-Center/ENLS/Protocols) |
+| `b106` | 氣切病人突然有痰音又吸不到氣 | [Neurocritical Care Society｜ENLS 神經急症與氣道資源](https://www.neurocriticalcare.org/NCS-Learning-Center/ENLS/Protocols) |
+| `b107` | 餵食咳嗽後發燒，肺部問題也會影響神經 | [NICE NG128｜急性中風辨識與初期處理](https://www.nice.org.uk/guidance/ng128/chapter/recommendations) |
+| `b108` | 疑 PE 同時有顱內出血，兩邊都不能放掉 | [NICE NG158｜DVT 與 PE 診斷處理](https://www.nice.org.uk/guidance/ng158/chapter/recommendations) |
+| `b109` | 低鈉處理後突然大量利尿，鈉升得太快 | [Society for Endocrinology｜症狀性低血鈉急症 2022](https://www.endocrinology.org/media/xhrhxhxm/emergency-management-of-severe-and-moderately-severely-symptomatic-hyponatraemia-in-adult-patients-2022.pdf) |
+| `b110` | 禁食又不能自己拿水，血鈉慢慢上升 | [NICE CG50 §1.9–1.13｜臨床擔憂、升級與照護計畫](https://www.nice.org.uk/guidance/cg50/chapter/recommendations) |
+| `b111` | 腦下垂體術後多尿，血糖也偏高 | [Endocrine Society｜Hypopituitarism 2016](https://www.endocrine.org/clinical-practice-guidelines/hormone-replacement-in-hypopituitarism) |
+| `b112` | 腦下垂體病人的低血壓，鉀正常也要想 | [Society for Endocrinology｜Adrenal crisis](https://www.endocrinology.org/clinical-practice/clinical-guidance/adrenal-crisis/) |
+| `b113` | 新局部發作，血糖正常不等於原因找到了 | [NICE NG217 §7.1｜癲癇重積狀態的緊急處理](https://www.nice.org.uk/guidance/ng217/chapter/treating-status-epilepticus-repeated-or-cluster-seizures-and-prolonged-seizures)、[NICE NG128｜急性中風辨識與初期處理](https://www.nice.org.uk/guidance/ng128/chapter/recommendations) |
+| `b114` | 短段 EEG 陰性，整晚仍有意識波動 | [NICE MIB279｜The technology：持續 EEG 適用情境](https://www.nice.org.uk/advice/mib279/chapter/The-technology) |
+| `b115` | 頭傷後第一次發作，後續藥物不是自動永久 | [NICE NG217 §7.1｜癲癇重積狀態的緊急處理](https://www.nice.org.uk/guidance/ng217/chapter/treating-status-epilepticus-repeated-or-cluster-seizures-and-prolonged-seizures) |
+| `b116` | 一份 CSF 培養陽性，先問檢體與病人 | [IDSA 2017｜Healthcare-Associated Ventriculitis and Meningitis](https://www.idsociety.org/practice-guideline/healthcare-associated-ventriculitis-and-meningitis/) |
+| `b117` | 家屬說先別告知，但病人正在問 | [NICE NG197｜共同決策](https://www.nice.org.uk/guidance/ng197/chapter/recommendations) |
+| `b118` | 交班只寫「不升級」，到底限制什麼 | [NICE NG197｜共同決策](https://www.nice.org.uk/guidance/ng197/chapter/recommendations) |
+| `b119` | 重度腦出血數週後，影像不能替本人決定復健目標 | [Neurocritical Care 2024｜成人 ICH 神經預後評估指引](https://link.springer.com/article/10.1007/s12028-023-01854-7) |
+| `b120` | 末期腦瘤吞不下藥，又開始局部抽動 | [NICE NG31｜成人臨終照護](https://www.nice.org.uk/guidance/ng31/chapter/recommendations) |
+
+新增例子涉及 MRI 與可調閥時依 FDA 及實際產品說明核對；腰椎引流使用 SNACC／AANN 的成人設備管理原則，不直接互套 EVD 操作；LP 抗栓風險另連結 ABN 2026 更新；cSDH 抗栓取捨另參考 2024 多專科建議，不主張固定恢復天數。新增病程節點的生命徵象為舞台資料，題幹與病程提供判斷條件，不是生理模擬模型。

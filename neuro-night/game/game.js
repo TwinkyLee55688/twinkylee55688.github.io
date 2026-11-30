@@ -12,10 +12,10 @@ import { RenderPass } from './vendor/three/addons/postprocessing/RenderPass.js';
 import { UnrealBloomPass } from './vendor/three/addons/postprocessing/UnrealBloomPass.js';
 import { OutputPass } from './vendor/three/addons/postprocessing/OutputPass.js';
 import { mergeGeometries } from './vendor/three/addons/utils/BufferGeometryUtils.js';
-import { PUBLIC_CALLS, DEEP_CALLS, DAWN_CALLS, AFTER_PHONE, PUBLIC_CASES, CPR } from './public-cases.js?v=20261130-bank60';
+import { PUBLIC_CALLS, DEEP_CALLS, DAWN_CALLS, AFTER_PHONE, PUBLIC_CASES, CPR } from './public-cases.js?v=20261130-bank120';
 import { shuffle, profileKey, readProgress, rankUnseen, encounter, optionOrder, planNight } from './sampling.js?v=20261130-bank60';
 import { CHATTER } from './chatter.js';
-import { renderCaseReview, reviewText, feedbackIssueUrl } from './review.js?v=20261130-bank60';
+import { renderCaseReview, reviewText, feedbackIssueUrl } from './review.js?v=20261130-bank120';
 
 // game.css hangs off this class; set it here too so a host page that owns <body> still gets it
 document.body.classList.add('game-page');
@@ -1432,7 +1432,8 @@ async function boot() {
     const c = PCASE[id], late = !!S.late[id];
     // 「從這一床重來」 comes back to this moment
     if (PC.id !== id || !PC.snap) PC.snap = { t: S.t, energy: S.energy, plog: S.plog.length };
-    Object.assign(PC, { id, step: 'first', state: late ? c.late : 'start', extra: null, danger: late ? 2 : 0, off: new Set(), log: [], orderFor: null,
+    S.caseAttempts ||= {}; S.caseAttempts[id] = (S.caseAttempts[id] || 0) + 1;
+    Object.assign(PC, { id, attempt: S.caseAttempts[id], step: 'first', state: late ? c.late : 'start', extra: null, danger: late ? 2 : 0, off: new Set(), log: [], orderFor: null,
       feedback: null, supported: false, decisions: [], warned: late && c.late === c.warn.state, cpr: null, done: false, outcome: null });
     say(late ? 'alarm' : 'nurse', late ? c.introLate : c.intro);
     plog(`到 ${CASES[id].bed} ${c.name}床邊`);
@@ -1469,9 +1470,10 @@ async function boot() {
     $('pcSupport').disabled = !!PC.supported || PC.done;
     $('pcSupport').textContent = PC.supported ? '資深醫師在線' : '找資深醫師';
     $('pcFeedback').hidden = !PC.feedback;
-    if (PC.feedback) { $('pcFeedback').textContent = PC.feedback; $('pcQ').textContent = '先停一下，把這個判斷記住。'; $('pcOpts').innerHTML = '<button class="btn go" data-end="continue" type="button">繼續評估</button>'; return; }
+    $('pcFeedback').classList.toggle('course-feedback', !!c.branching);
+    if (PC.feedback) { $('pcFeedback').textContent = PC.feedback; $('pcQ').textContent = c.branching ? '處置已執行。接著確認病況與後續決策。' : '先停一下，把這個判斷記住。'; $('pcOpts').innerHTML = `<button class="btn go" data-end="continue" type="button">${c.branching ? '繼續病程' : '繼續評估'}</button>`; return; }
     if (PC.done) {
-      $('pcQ').textContent = `${c.results[PC.outcome]}。`;
+      $('pcQ').textContent = c.results[PC.outcome].replace(/。?$/, '。');
       $('pcOpts').innerHTML = `<div class="case-review">${tipHtml(c)}</div><button class="btn go pc-end" type="button" data-end="back">${S.practice ? '完成演練，看交班回顧' : '完成紀錄，繼續值班'}</button>`;
       return;
     }
@@ -1482,7 +1484,7 @@ async function boot() {
     if (PC.orderFor !== step) { PC.orderFor = step; S.answerPositions ||= []; PC.order = optionOrder(step.options, S.answerPositions); S.answerPositions.push(PC.order.findIndex(i => step.options[i].grade === 'best')); }
     $('pcOpts').innerHTML = PC.order.map((oi, pos) => {
       const o = step.options[oi];
-      return `<button class="btn pc-opt" type="button" data-i="${pos}"${PC.off.has(o.id) ? ' disabled' : ''}><span class="key">${pos + 1}</span><span>${esc(o.text)}</span></button>`;
+      return `<button class="btn pc-opt" type="button" data-i="${pos}"${PC.off.has(`${PC.step}:${o.id}`) ? ' disabled' : ''}><span class="key">${pos + 1}</span><span>${esc(o.text)}</span></button>`;
     }).join('');
   }
   // A screen that appears under a finger still tapping the compressions -- or a key still pressing
@@ -1541,11 +1543,11 @@ async function boot() {
   function choosePublic(i) {
     if (S.mode !== 'pcase' || PC.cpr || PC.done || PC.feedback || held($('pcOpts'))) return;
     const c = C(), step = c.steps[PC.step], o = step?.options[PC.orderFor === step ? PC.order[i] : i];
-    if (!o || PC.off.has(o.id)) return;
+    if (!o || PC.off.has(`${PC.step}:${o.id}`)) return;
     say('you', o.text); plog(`你：${o.text}`, o.grade);
-    S.answers ||= []; S.answers.push({ caseId: PC.id, step: PC.step, grade: o.grade, text: o.text, at: S.t });
+    S.answers ||= []; S.answers.push({ caseId: PC.id, step: PC.step, grade: o.grade, text: o.text, at: S.t, next: o.next || PC.step, consequence: o.consequence || o.say || '', attempt: PC.attempt || 1 });
     PC.decisions.push({ step: PC.step, grade: o.grade, skill: o.skill || 'assessment', text: o.text, why: o.why || o.say || '', at: S.t });
-    PC.feedback = o.why || o.say || null;
+    PC.feedback = c.branching ? (o.consequence || o.say || '處置已執行，繼續確認病況。') : (o.why || o.say || null);
     const began = S.t;
     S.t += o.min || 0;
     // blood taken at the start of the choice: with a choice as long as LAB_WAIT, the report is
@@ -1553,14 +1555,15 @@ async function boot() {
     if (o.draw) { publicDraw(began); labsArrive(); }
     if (o.cpr) { startCpr(); return; }
     if (o.death) { publicDeath(o.death); return; }
-    if (o.say) say('nurse', o.say);
+    if (o.consequence) say('course', o.consequence);
+    else if (o.say) say('nurse', o.say);
     if (o.state) PC.state = o.state;
     if (o.grade !== 'best') {
-      PC.off.add(o.id);
+      PC.off.add(`${PC.step}:${o.id}`);
       PC.danger += o.grade === 'ok' ? 1 : 2;
-      if (o.why) say('why', o.why);
+      if (o.why && !c.branching) say('why', o.why);
     }
-    if (o.next === 'arrest' || PC.danger >= 5) { publicArrest(); return; }
+    if (o.next === 'arrest' || (!c.branching && PC.danger >= 5)) { publicArrest(); return; }
     // the first warning that this is going badly (not mid-choke, which is its own question)
     if (o.grade !== 'best' && PC.danger >= 3 && !PC.warned && !o.quiet) {
       PC.warned = true;
@@ -1570,8 +1573,8 @@ async function boot() {
     if (o.next === 'done') {
       S.reviews ||= {}; S.reviews[PC.id] = { decisions: [...PC.decisions], supported: PC.supported, late: !!S.late[PC.id] };
       PC.done = true; PC.outcome = o.outcome; S.outcome[PC.id] = o.outcome;
-      resolve(PC.id, true); $('pcNurse').src = IMG('nurse_thankful');
-      plog(c.results[o.outcome], 'best');
+      resolve(PC.id, !c.unfavorable && c.outcomeMeta?.[o.outcome]?.quality !== 'adverse'); $('pcNurse').src = IMG(c.outcomeMeta?.[o.outcome]?.quality === 'adverse' || c.unfavorable ? 'nurse_caring' : 'nurse_thankful');
+      plog(c.results[o.outcome], c.outcomeMeta?.[o.outcome]?.quality === 'adverse' || c.unfavorable ? 'warn' : 'best');
     } else if (o.next) PC.step = o.next;
     renderPublicCase();
   }
@@ -1668,7 +1671,7 @@ async function boot() {
       ['床邊再確認', st.wentFine, '次'], ['完成處理／交接', seen.length, `/ ${tonight.length}`], ['從床邊重來', S.pretries || 0, '次'],
     ].map(([k, v, u]) => `<div class="stat"><small>${k}</small><b>${v}<span>${u}</span></b></div>`).join('');
     const cards = tonight.filter(c => S.calls[c.id]);
-    $('hCases').innerHTML = `<li class="tiphead">你的決策回顧</li>` + seen.map(c => { const r = S.reviews?.[c.id]; return r ? `<li class="tip"><b>${CASES[c.id].bed}</b> 本次完成路徑：${r.decisions.filter(d => d.grade === 'best').length}/${r.decisions.length} 次符合情境的選擇 · ${r.supported ? '主動請資深醫師支援' : '獨立完成推理'}${r.late ? ' · 回應延遲，需回顧' : ''}</li>` + r.decisions.filter(d => d.grade !== 'best').map(d => `<li class="tip miss">${esc(d.text)}<br>${esc(d.why)}</li>`).join('') : ''; }).join('') + seen.map(c => `<li class="tip ${c.unfavorable ? 'miss' : ''}"><b>${CASES[c.id].bed}</b> ${esc(c.results[S.outcome[c.id]])}${c.unfavorable ? '<br>病人結局與決策品質分開評估；此病程為預先編寫的虛構情境。' : ''}</li>`).join('')
+    $('hCases').innerHTML = `<li class="tiphead">你的決策回顧</li>` + seen.map(c => { const r = S.reviews?.[c.id]; return r ? `<li class="tip"><b>${CASES[c.id].bed}</b> 本次完成路徑：${r.decisions.filter(d => d.grade === 'best').length}/${r.decisions.length} 次符合情境的選擇 · ${r.supported ? '主動請資深醫師支援' : '獨立完成推理'}${r.late ? ' · 回應延遲，需回顧' : ''}</li>` + r.decisions.filter(d => d.grade !== 'best').map(d => `<li class="tip miss">${esc(d.text)}<br>${esc(d.why)}</li>`).join('') : ''; }).join('') + seen.map(c => `<li class="tip ${c.unfavorable || c.outcomeMeta?.[S.outcome[c.id]]?.quality === 'adverse' ? 'miss' : ''}"><b>${CASES[c.id].bed}</b> ${c.outcomeMeta?.[S.outcome[c.id]] ? `<strong>${esc(c.outcomeMeta[S.outcome[c.id]].label)}</strong><br>` : ''}${esc(c.results[S.outcome[c.id]])}${c.unfavorable ? '<br>病人結局與決策品質分開評估；此病程為預先編寫的虛構情境。' : ''}</li>`).join('')
       + left.map(c => `<li class="tip miss"><b>${CASES[c.id].bed}</b> ${esc(c.name)}${S.calls[c.id].opened ? '還沒處理好，就交給白班了' : '等到早上，都沒有醫師去看'}</li>`).join('')
       + cards.map(c => `<li class="tiphead">${esc(c.card.title)}</li>` + c.card.points.map(p => `<li class="tip">${esc(p)}</li>`).join('')).join('')
       + cards.map(c => `<li class="tip">${(c.sources || []).map(s => `<a href="${esc(s.url)}" target="_blank" rel="noopener">${esc(s.title)}</a>`).join(' · ')}</li>`).join('') + selfCare();
@@ -1913,21 +1916,28 @@ async function boot() {
     let storage; try { storage = localStorage; } catch { storage = { getItem: () => null }; }
     const p = readProgress(storage, $('gName').value.trim() || 'R2', PUBLIC_CASES);
     $('practiceProgress').textContent = `本輪已遇過 ${p.seen.length}/${PUBLIC_CASES.length} 病例 · 第 ${p.round} 輪。手選可重練；隨機優先未遇過。`;
-    $('practiceSearch').value = '';
-    $('practiceList').innerHTML = PUBLIC_CASES.map(c => `<button type="button" data-practice="${c.id}"><b>${esc(c.short)}</b><span>${esc(c.who)} · ${p.seen.includes(c.id) ? '已遇過，可重練' : '本輪未遇過'}</span></button>`).join('');
+    $('practiceSearch').value = ''; $('practiceType').value = 'all';
+    $('practiceList').innerHTML = PUBLIC_CASES.map(c => `<button type="button" data-practice="${c.id}"><b>${esc(c.short)}</b><span>${c.branching ? '分支挑戰 · ' : '基礎演練 · '}${esc(c.who)} · ${p.seen.includes(c.id) ? '已遇過，可重練' : '本輪未遇過'}</span></button>`).join('');
   }
   $('practiceRandom').addEventListener('click', () => {
     let storage; try { storage = localStorage; } catch { storage = { getItem: () => null }; }
     const p = readProgress(storage, $('gName').value.trim() || 'R2', PUBLIC_CASES);
-    practiceId = rankUnseen(PUBLIC_CASES, p)[0].id; $('practice').hidden = true; prepareShift();
+    const available = rankUnseen(PUBLIC_CASES, p).filter(practiceMatches);
+    if (!available.length) { $('practiceProgress').textContent = '此範圍沒有本輪未遇病例。請換篩選條件，或手選病例重練。'; return; }
+    practiceId = available[0].id; $('practice').hidden = true; prepareShift();
   });
-  $('practiceSearch').addEventListener('input', () => {
+  function practiceMatches(c) {
     const term = $('practiceSearch').value.trim().toLocaleLowerCase();
+    const type = $('practiceType').value;
+    return (type === 'all' || (type === 'branch') === !!c.branching) && (c.short + c.who + c.baseline + Object.values(c.steps).map(s => s.ask + ' ' + s.rationale).join(' ')).toLocaleLowerCase().includes(term);
+  }
+  function filterPracticeList() {
     document.querySelectorAll('#practiceList [data-practice]').forEach(b => {
-      const c = PUBLIC_CASES.find(c => c.id === b.dataset.practice);
-      b.hidden = !(c.short + c.who + c.baseline + Object.values(c.steps).map(s => s.ask + ' ' + s.rationale).join(' ')).toLocaleLowerCase().includes(term);
+      b.hidden = !practiceMatches(PUBLIC_CASES.find(c => c.id === b.dataset.practice));
     });
-  });
+  }
+  $('practiceSearch').addEventListener('input', filterPracticeList);
+  $('practiceType').addEventListener('change', filterPracticeList);
   renderPracticeList();
   $('practiceList').addEventListener('click', e => { const b = e.target.closest('[data-practice]'); if (!b) return; practiceId = b.dataset.practice; $('practice').hidden = true; prepareShift(); });
 

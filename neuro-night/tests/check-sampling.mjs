@@ -24,6 +24,6 @@ while(roundIds.length<PUBLIC_CASES.length){
  assert.ok(plan.length>0&&plan.length<=8);assert.equal(new Set(plan.map(p=>p.c.id)).size,plan.length);
  for(const {c} of plan){assert.ok(!roundIds.includes(c.id));roundIds.push(c.id);nightProgress=encounter(nightProgress,c.id,PUBLIC_CASES);}
 }
-assert.equal(roundIds.length,60);
+assert.equal(roundIds.length,120);
 assert.equal(planNight(PUBLIC_CASES,{seen:PUBLIC_CASES.slice(1).map(c=>c.id),recent:[],round:1},slots,8,random).length,1);
-console.log('✓ Real night planner covers all 60 before repeats and keeps a one-case cycle tail.');
+console.log('✓ Real night planner covers all 120 before repeats and keeps a one-case cycle tail.');

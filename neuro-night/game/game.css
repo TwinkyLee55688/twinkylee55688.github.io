@@ -661,3 +661,10 @@ body.game-page .frame {top:38px}
 .practice-search {display:grid;gap:8px;font-size:15px;margin-top:16px}
 .practice-search input {font:16px var(--font-ui);padding:10px;background:#0a192b;color:#f1f5f9;border:1px solid #60768c;border-radius:6px}
 #practiceList button[hidden] {display:none}
+
+.course-feedback {background:#172c45;border-color:#6388b1;color:#edf5ff}
+.decision-trail {padding:16px;background:#10263a;border:1px solid #3b627e;border-radius:8px;margin:20px 0}
+.decision-trail h4 {margin:0 0 8px;font-size:18px}.decision-trail>p {font-size:14px;color:#b9cddb;line-height:1.7}
+.decision-trail ol {padding-left:22px;line-height:1.8}.decision-trail li{margin:16px 0}.decision-trail small,.decision-trail b{display:block}.decision-trail small{color:#96bbd7}.decision-trail li p{font-size:14px;color:#d2e3ed;margin:6px 0}
+
+.practice-search select {font:16px var(--font-ui);padding:10px;background:#0a192b;color:#f1f5f9;border:1px solid #60768c;border-radius:6px}

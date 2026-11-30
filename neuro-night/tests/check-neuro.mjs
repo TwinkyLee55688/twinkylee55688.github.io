@@ -1,8 +1,8 @@
 import assert from 'node:assert/strict';
 import { PUBLIC_CASES, PUBLIC_CALLS, DEEP_CALLS, DAWN_CALLS } from '../game/public-cases.js';
-assert.equal(PUBLIC_CASES.length, 60);
-assert.equal(new Set(PUBLIC_CASES.map(c => c.id)).size, 60);
-assert.equal(new Set(PUBLIC_CASES.map(c => c.short)).size, 60);
+assert.equal(PUBLIC_CASES.length, 120);
+assert.equal(new Set(PUBLIC_CASES.map(c => c.id)).size, 120);
+assert.equal(new Set(PUBLIC_CASES.map(c => c.short)).size, 120);
 assert.equal(PUBLIC_CASES.filter(c => c.unfavorable).length, 4);
 let decisions = 0;
 for (const c of PUBLIC_CASES) {
@@ -18,7 +18,14 @@ for (const c of PUBLIC_CASES) {
     assert.ok(['assessment','escalation','handover'].includes(best[0].skill));
     decisions++; step = best[0].next;
   }
-  assert.equal(visited.size, Object.keys(c.steps).length, `${c.id}: unreachable teaching step`);
+  const reached = new Set(), queue = ['first'];
+  while(queue.length){const key=queue.pop();if(reached.has(key))continue;reached.add(key);for(const o of c.steps[key].options)if(o.next&&o.next!=='done')queue.push(o.next);}
+  assert.equal(reached.size,Object.keys(c.steps).length,`${c.id}: unreachable story node`);
+  if(c.branching){
+    const outcomes=new Set();
+    const walk=(key,trail=[])=>{assert.ok(!trail.includes(key),`${c.id}: branch loop`);for(const o of c.steps[key].options){assert.ok(o.next,`${c.id}: committed choice needs next`);assert.ok(o.consequence?.trim());if(o.next==='done')outcomes.add(o.outcome);else walk(o.next,[...trail,key]);}};
+    walk('first');assert.deepEqual([...outcomes].sort(),Object.keys(c.results).sort());
+  }
   for (const step of Object.values(c.steps)) {
     assert.ok(step.rationale?.trim(), `${c.id}: answer rationale`);
     assert.ok(step.references?.length, `${c.id}: per-question evidence`);
@@ -32,6 +39,8 @@ for (const c of PUBLIC_CASES) {
     if (o.grade !== 'best') { assert.ok(o.why); assert.ok(!o.death); }
   }
 }
-assert.equal(decisions, 137);
+assert.equal(decisions, 257);
+assert.equal(PUBLIC_CASES.reduce((n,c)=>n+Object.keys(c.steps).length,0),317);
+assert.equal(PUBLIC_CASES.filter(c=>c.branching).length,60);
 for (const call of [...PUBLIC_CALLS,...DEEP_CALLS,...DAWN_CALLS]) assert.equal(call.need, 'phone', 'Do not reward ignoring nursing calls.');
-console.log(`✓ 60 neuro cases, ${decisions} decisions, sources, support and all completion paths validated.`);
+console.log(`✓ 120 neuro cases, ${decisions} optimal-route decisions; 317 total nodes, evidence and every story branch validated.`);
