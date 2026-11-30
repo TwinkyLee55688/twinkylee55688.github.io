@@ -98,3 +98,61 @@
 CDI 案設定為多年前確診而非新近腦下垂體術後，以符合所引用住院指引的適用範圍。陰性 CT 的 SAH 路徑採 NICE 條件，不代表所有國家／醫院都採相同檢查策略；本版未教 LP 技術。病例中的溝通、交接及人物反應是情境推論，不是來源逐字建議。
 
 抗凝案例的正常 INR 限制另核對 [Thrombosis Canada DOAC 凝血檢驗指引](https://thrombosiscanada.ca/hcp/practice/clinical_guides?guideID=USEANDINTERPRETATIONOFLABORATO&language=en-ca)，已加入該題逐題來源。
+
+
+## 60 案擴充清單與範圍（2026-11-30）
+
+新增四十八個原創病例，各兩個決策點，合計六十案／一百三十七節點。不是換姓名年齡充數，也未聲稱為國考原題或經校準 R2 難度。下列依據需連同逐題 scope 閱讀；外國制度不直接等於台灣院內規範。
+
+| ID | 情境 | 主要來源 |
+|---|---|---|
+| `b13` | 跌倒是上個月，現在走路越來越慢 | [NICE NG232｜頭傷觀察、影像與出院](https://www.nice.org.uk/guidance/ng232/chapter/recommendations) |
+| `b14` | 聞得到酒味，也要解釋 GCS 下降 | [NICE NG232｜頭傷觀察、影像與出院](https://www.nice.org.uk/guidance/ng232/chapter/recommendations) |
+| `b15` | 頭部 CT 正常，但今晚沒有人陪 | [NICE NG232｜頭傷觀察、影像與出院](https://www.nice.org.uk/guidance/ng232/chapter/recommendations) |
+| `b16` | 頭傷後鼻子流透明水 | [NICE NG232｜頭傷觀察、影像與出院](https://www.nice.org.uk/guidance/ng232/chapter/recommendations)、[AAST Critical Care Committee 2024｜外傷抗菌預防共識](https://pmc.ncbi.nlm.nih.gov/articles/PMC11149135/) |
+| `b17` | 小腦出血，現在連坐都坐不穩 | [Canadian Stroke Best Practices｜腦出血急性處理](https://www.strokebestpractices.ca/recommendations/management-of-intracerebral-hemorrhage/emergency-management-of-intracerebral-hemorrhage) |
+| `b18` | 右手無力，同時血糖偏低 | [NICE NG128｜急性中風辨識與初期處理](https://www.nice.org.uk/guidance/ng128/chapter/recommendations) |
+| `b19` | 開顱後說不出句子 | [NICE CG50｜成人住院病況惡化](https://www.nice.org.uk/guidance/cg50/chapter/recommendations) |
+| `b20` | 止痛後睡沉，呼吸也慢了 | [Neurocritical Care Society｜ENLS 神經急症與氣道資源](https://www.neurocriticalcare.org/NCS-Learning-Center/ENLS/Protocols) |
+| `b21` | 突然頭痛，眼睛也看不清楚 | [Endocrine Society｜Hypopituitarism 2016](https://www.endocrine.org/clinical-practice-guidelines/hormone-replacement-in-hypopituitarism) |
+| `b22` | 腦下垂體術後幾天，今天反胃又頭昏 | [Society for Endocrinology｜症狀性低血鈉急症 2022](https://www.endocrinology.org/media/xhrhxhxm/emergency-management-of-severe-and-moderately-severely-symptomatic-hyponatraemia-in-adult-patients-2022.pdf) |
+| `b23` | 長期類固醇的病人，今天吐到吃不下 | [Society for Endocrinology｜Adrenal crisis](https://www.endocrinology.org/clinical-practice/clinical-guidance/adrenal-crisis/) |
+| `b24` | 尿量少了，但鈉也一路往下 | [Society for Endocrinology｜已知 CDI 住院管理](https://pmc.ncbi.nlm.nih.gov/articles/PMC6013691/) |
+| `b25` | 有 shunt，這次腦室看起來差不多 | [IDSA 2017｜Healthcare-Associated Ventriculitis and Meningitis](https://www.idsociety.org/practice-guideline/healthcare-associated-ventriculitis-and-meningitis/)、[Riyadh 2021｜分流故障與腦室大小未變的觀察研究](https://pmc.ncbi.nlm.nih.gov/articles/PMC8015495/) |
+| `b26` | 分流後站起就痛，躺下好一些 | [日本 iNPH 指引第三版 2021](https://pmc.ncbi.nlm.nih.gov/articles/PMC7905302/) |
+| `b27` | EVD 接頭鬆開，床單有液體 | [NHS GGC｜EVD 管理](https://rightdecisions.scot.nhs.uk/media/u2jpggxh/external-ventricular-drain-management-neurosurgery-v5-311.pdf) |
+| `b28` | 帶著 EVD 去檢查，誰接手？ | [NHS GGC｜EVD 管理](https://rightdecisions.scot.nhs.uk/media/u2jpggxh/external-ventricular-drain-management-neurosurgery-v5-311.pdf) |
+| `b29` | EVD 病人發燒，Gram stain 陰性 | [IDSA 2017｜Healthcare-Associated Ventriculitis and Meningitis](https://www.idsociety.org/practice-guideline/healthcare-associated-ventriculitis-and-meningitis/) |
+| `b30` | aSAH 第八天，說話突然變慢 | [AHA/ASA 2023｜aSAH 指引重點](https://professional.heart.org/en/science-news/2023-guideline-for-the-management-of-patients-with-aneurysmal-subarachnoid-hemorrhage/top-things-to-know) |
+| `b31` | aSAH 低鈉，先限水嗎 | [Society for Endocrinology｜症狀性低血鈉急症 2022](https://www.endocrinology.org/media/xhrhxhxm/emergency-management-of-severe-and-moderately-severely-symptomatic-hyponatraemia-in-adult-patients-2022.pdf) |
+| `b32` | 檢查發現小動脈瘤，這次頭痛一定是它？ | [AHA/ASA 2023｜aSAH 指引重點](https://professional.heart.org/en/science-news/2023-guideline-for-the-management-of-patients-with-aneurysmal-subarachnoid-hemorrhage/top-things-to-know)、[ESO 2022｜未破裂顱內動脈瘤指引](https://academic.oup.com/esj/article/7/3/LXXXI/8273738) |
+| `b33` | 禁食之後，原本的抗發作藥不見了 | [NICE NG217｜重積、反覆與持續發作](https://www.nice.org.uk/guidance/ng217/chapter/treating-status-epilepticus-repeated-or-cluster-seizures-and-prolonged-seizures) |
+| `b34` | 嘴角一直抽，卻沒有全身抽搐 | [NICE MIB279｜持續 EEG 適用資訊](https://www.nice.org.uk/advice/mib279/chapter/The-technology) |
+| `b35` | 抽搐後一邊無力，是 Todd 嗎 | [NICE NG128｜急性中風辨識與初期處理](https://www.nice.org.uk/guidance/ng128/chapter/recommendations) |
+| `b36` | 腦瘤病人的第一次發作 | [NICE NG217｜重積、反覆與持續發作](https://www.nice.org.uk/guidance/ng217/chapter/treating-status-epilepticus-repeated-or-cluster-seizures-and-prolonged-seizures) |
+| `b37` | 反覆發作，氣道也開始不安全 | [NICE NG217｜重積、反覆與持續發作](https://www.nice.org.uk/guidance/ng217/chapter/treating-status-epilepticus-repeated-or-cluster-seizures-and-prolonged-seizures) |
+| `b38` | 背痛之外，會陰感覺也變了 | [NICE NG127 §1.7.3｜疑似馬尾症候群轉介](https://www.nice.org.uk/guidance/ng127/chapter/Recommendations-for-adults-aged-over-16) |
+| `b39` | 發燒背痛，現在腳也軟 | [IDSA 2015｜Native Vertebral Osteomyelitis](https://www.idsociety.org/practice-guideline/vertebral-osteomyelitis/) |
+| `b40` | 椎間盤感染疑慮，但現在穩定 | [IDSA 2015｜Native Vertebral Osteomyelitis](https://www.idsociety.org/practice-guideline/vertebral-osteomyelitis/) |
+| `b41` | 手笨腳慢，今天突然退步 | [NICE CG50｜成人住院病況惡化](https://www.nice.org.uk/guidance/cg50/chapter/recommendations) |
+| `b42` | Tap test 沒改善，就一定不是 NPH？ | [日本 iNPH 指引第三版 2021](https://pmc.ncbi.nlm.nih.gov/articles/PMC7905302/) |
+| `b43` | NPH 家屬期待「做了就回到以前」 | [日本 iNPH 指引第三版 2021](https://pmc.ncbi.nlm.nih.gov/articles/PMC7905302/) |
+| `b44` | 脊椎術後傷口有液體，也開始腳麻 | [Belgian Society of Neurosurgery 2024｜術後硬膜外血腫共識](https://pmc.ncbi.nlm.nih.gov/articles/PMC11456791/) |
+| `b45` | 頸部術後聲音變了，呼吸有雜音 | [Neurocritical Care Society｜ENLS 神經急症與氣道資源](https://www.neurocriticalcare.org/NCS-Learning-Center/ENLS/Protocols) |
+| `b46` | 開顱後突然喘，不能只說焦慮 | [NICE NG158｜DVT 與 PE 診斷處理](https://www.nice.org.uk/guidance/ng158/chapter/recommendations) |
+| `b47` | 小腿腫，剛出過腦出血又怎麼辦 | [NICE NG158｜DVT 與 PE 診斷處理](https://www.nice.org.uk/guidance/ng158/chapter/recommendations) |
+| `b48` | 半夜躁動，別急著貼譫妄標籤 | [NICE CG103｜譫妄評估與處理](https://www.nice.org.uk/guidance/cg103/chapter/Recommendations) |
+| `b49` | 腰椎術後解不出尿，只有藥物影響？ | [Belgian Society of Neurosurgery 2024｜術後硬膜外血腫共識](https://pmc.ncbi.nlm.nih.gov/articles/PMC11456791/) |
+| `b50` | 新中風病人喝水一直咳 | [NICE NG128｜急性中風辨識與初期處理](https://www.nice.org.uk/guidance/ng128/chapter/recommendations) |
+| `b51` | 腦轉移病人新無力，仍要找可逆因素 | [NICE NG99｜腦腫瘤支持照護與追蹤](https://www.nice.org.uk/guidance/ng99/chapter/recommendations) |
+| `b52` | 類固醇後口渴頻尿，先看什麼 | [NICE CG50｜成人住院病況惡化](https://www.nice.org.uk/guidance/cg50/chapter/recommendations) |
+| `b53` | 開顱傷口紅腫，病人說頭更痛 | [IDSA 2017｜Healthcare-Associated Ventriculitis and Meningitis](https://www.idsociety.org/practice-guideline/healthcare-associated-ventriculitis-and-meningitis/) |
+| `b54` | DNR 病人正在發作，該不該處理 | [AHRQ TeamSTEPPS｜溝通與責任交接](https://www.ahrq.gov/teamstepps-program/curriculum/communication/overview/index.html)、[NICE NG217｜重積、反覆與持續發作](https://www.nice.org.uk/guidance/ng217/chapter/treating-status-epilepticus-repeated-or-cluster-seizures-and-prolonged-seizures) |
+| `b55` | 末期膠母細胞瘤，家屬怕他在受苦 | [NICE NG31｜成人臨終照護](https://www.nice.org.uk/guidance/ng31/chapter/recommendations) |
+| `b56` | 嚴重再出血後，照護目標已確認 | [NICE NG31｜成人臨終照護](https://www.nice.org.uk/guidance/ng31/chapter/recommendations) |
+| `b57` | 腦轉移臨終期，家屬擔心沒打點滴 | [NICE NG31｜成人臨終照護](https://www.nice.org.uk/guidance/ng31/chapter/recommendations) |
+| `b58` | 重度腦出血第一晚，別急著說一定沒救 | [Canadian Stroke Best Practices｜腦出血急性處理](https://www.strokebestpractices.ca/recommendations/management-of-intracerebral-hemorrhage/emergency-management-of-intracerebral-hemorrhage)、[Neurocritical Care 2024｜成人 ICH 神經預後評估指引](https://link.springer.com/article/10.1007/s12028-023-01854-7) |
+| `b59` | 壓迫處理了，腳卻沒有立刻恢復 | [NICE CG50｜成人住院病況惡化](https://www.nice.org.uk/guidance/cg50/chapter/recommendations) |
+| `b60` | 新發作後恢復，卻漏了回報的變化 | [AHRQ TeamSTEPPS｜溝通與責任交接](https://www.ahrq.gov/teamstepps-program/curriculum/communication/overview/index.html) |
+
+`b55–b57` 為已經多專科評估且事先確認舒適照護目標的臨終故事，死亡為虛構預設病程；`b59` 為持續功能缺損。不用年齡、DNR、一次分數或一個症狀決定無救。`b58` 專門討論急性期預後不確定性。這些結局不作為醫療預測模型或答錯機率。日本 iNPH 指引僅作連結與原創情境推理來源，未重製原文圖表。分流故障影像來源之一為小型單中心研究，不把樣本比例當成人群風險。

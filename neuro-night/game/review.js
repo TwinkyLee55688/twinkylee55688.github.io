@@ -9,7 +9,7 @@ export function feedbackIssueUrl(c, stepId, vote, note = '') {
 
 - 題目 ID：${c.id}.${stepId}
 - 案例：${c.short}
-- 內容版本：20261130-bank12
+- 內容版本：20261130-bank60
 - 意見：${vote}
 
 ### 題目
@@ -42,7 +42,7 @@ ${(step.references || c.sources).map(r => `- ${r.title} ${r.url}`).join('\n')}
 export function renderCaseReview(c, answers = []) {
   const esc = escapeHtml;
   const caseAnswers = answers.filter(a => a.caseId === c.id);
-  return `<section class="review-case"><h3>${esc(c.bed)} · ${esc(c.short)}</h3><p class="review-context">${esc(c.who)}<br>${esc(c.baseline)}</p>${Object.entries(c.steps).map(([id, step], index) => {
+  return `<section class="review-case"><h3>${esc(c.bed)} · ${esc(c.short)}</h3><p class="review-context">${c.unfavorable ? '此情境包含不良結局；請分開看待決策品質與疾病結果。<br>' : ''}${esc(c.who)}<br>${esc(c.baseline)}</p>${Object.entries(c.steps).map(([id, step], index) => {
     const picked = caseAnswers.filter(a => a.step === id);
     const best = step.options.find(o => o.grade === 'best');
     const refs = step.references || c.sources || [];

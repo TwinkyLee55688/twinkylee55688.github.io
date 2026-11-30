@@ -1,6 +1,9 @@
 import assert from 'node:assert/strict';
 import { PUBLIC_CASES, PUBLIC_CALLS, DEEP_CALLS, DAWN_CALLS } from '../game/public-cases.js';
-assert.equal(PUBLIC_CASES.length, 12);
+assert.equal(PUBLIC_CASES.length, 60);
+assert.equal(new Set(PUBLIC_CASES.map(c => c.id)).size, 60);
+assert.equal(new Set(PUBLIC_CASES.map(c => c.short)).size, 60);
+assert.equal(PUBLIC_CASES.filter(c => c.unfavorable).length, 4);
 let decisions = 0;
 for (const c of PUBLIC_CASES) {
   for (const key of ['baseline','support','examInspiration']) assert.ok(c[key]?.trim(), `${c.id}: ${key}`);
@@ -29,5 +32,6 @@ for (const c of PUBLIC_CASES) {
     if (o.grade !== 'best') { assert.ok(o.why); assert.ok(!o.death); }
   }
 }
+assert.equal(decisions, 137);
 for (const call of [...PUBLIC_CALLS,...DEEP_CALLS,...DAWN_CALLS]) assert.equal(call.need, 'phone', 'Do not reward ignoring nursing calls.');
-console.log(`✓ 12 neuro cases, ${decisions} decisions, sources, support and all completion paths validated.`);
+console.log(`✓ 60 neuro cases, ${decisions} decisions, sources, support and all completion paths validated.`);

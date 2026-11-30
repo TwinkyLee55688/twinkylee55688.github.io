@@ -12,9 +12,10 @@ import { RenderPass } from './vendor/three/addons/postprocessing/RenderPass.js';
 import { UnrealBloomPass } from './vendor/three/addons/postprocessing/UnrealBloomPass.js';
 import { OutputPass } from './vendor/three/addons/postprocessing/OutputPass.js';
 import { mergeGeometries } from './vendor/three/addons/utils/BufferGeometryUtils.js';
-import { PUBLIC_CALLS, DEEP_CALLS, DAWN_CALLS, AFTER_PHONE, PUBLIC_CASES, CPR } from './public-cases.js?v=20261130-bank12';
+import { PUBLIC_CALLS, DEEP_CALLS, DAWN_CALLS, AFTER_PHONE, PUBLIC_CASES, CPR } from './public-cases.js?v=20261130-bank60';
+import { shuffle, profileKey, readProgress, rankUnseen, encounter, optionOrder, planNight } from './sampling.js?v=20261130-bank60';
 import { CHATTER } from './chatter.js';
-import { renderCaseReview, reviewText, feedbackIssueUrl } from './review.js?v=20261130-bank12';
+import { renderCaseReview, reviewText, feedbackIssueUrl } from './review.js?v=20261130-bank60';
 
 // game.css hangs off this class; set it here too so a host page that owns <body> still gets it
 document.body.classList.add('game-page');
@@ -863,7 +864,7 @@ async function boot() {
   // CASES holds every bed that can ring tonight. The patients and the corridor arrest are added
   // when the night is drawn (startPublicNight); the entries here are the small calls' scenes, for a
   // doctor who walks over anyway.
-  const pickN = (list, n) => list.map(v => [Math.random(), v]).sort((a, b) => a[0] - b[0]).slice(0, n).map(x => x[1]);
+  const pickN = (list, n) => shuffle(list).slice(0, n);
   const CASES = {
     // the patient was fine all along: walking over only costs sleep. The nurse is kind about it
     // (players read a smirk or a blank stare as the nurse mocking them)
@@ -1289,19 +1290,17 @@ async function boot() {
     { name: 'more', seq: 5, dark: true, at: [25 * 60, 25 * 60 + 50] },
   ];
   // 17:00, once the doctor has read the handover: draw the night
+  let nightPlan = [];
+  let progress;
+  let progressStorage;
+  function createNightPlan() {
+    const wanted = (S.shift === 'hard' ? 6 : 4) + Math.floor(Math.random() * 3);
+    return planNight(PUBLIC_CASES, progress, NIGHT_SLOTS, wanted);
+  }
+
   function startPublicNight() {
-    PUBLIC_CASES.forEach(c => { CASES[c.id] = { bed: wb(c.bed), kind: 'public', level: 'red', nurse: c.nurse, short: c.short }; });
-    const want = (S.shift === 'hard' ? 6 : 4) + Math.floor(Math.random() * 3);
-    // each slot takes a bed it can ring at, in a random order; a dark slot takes a 半夜 bed first
-    const left = pickN(PUBLIC_CASES, PUBLIC_CASES.length), filled = [];
-    for (const slot of NIGHT_SLOTS) {
-      if (filled.length >= want) break;
-      const fits = left.filter(c => slot.dark || !c.night);
-      const c = (slot.dark && fits.find(x => x.night)) || fits[0];
-      if (!c) continue;
-      left.splice(left.indexOf(c), 1);
-      filled.push({ ...slot, c });
-    }
+    Object.values(PCASE).forEach(c => { CASES[c.id] = { bed: wb(c.bed), kind: 'public', level: 'red', nurse: c.nurse, short: c.short }; });
+    const filled = nightPlan;
     const of = name => filled.find(f => f.name === name)?.c;
     // tonight's beds in the order they ring, for the summary
     const tonight = [...filled].sort((a, b) => a.seq - b.seq).map(f => f.c);
@@ -1415,6 +1414,11 @@ async function boot() {
   function openPublicCase(id) {
     const c = CASES[id];
     S.mode = 'pcase'; S.current = id; prompt.hidden = true; keys.clear();
+    if (!S.calls[id].opened) {
+      progress = encounter(progress, id, PUBLIC_CASES);
+      try { progressStorage.setItem(profileKey(S.nick), JSON.stringify(progress)); }
+      catch { toast('此瀏覽器無法儲存進度；關閉後可能重複抽題。', 5); }
+    }
     S.calls[id].opened = true;
     document.body.classList.add('at-bedside');
     place(player, ...SPOT.approach(BED[c.bed]), Math.PI);
@@ -1475,7 +1479,7 @@ async function boot() {
     $('pcQ').textContent = (step.askBy?.[PC.state] || ([c.warn.state, c.late].includes(PC.state) && step.askWarn) || step.ask).replace('{sugar}', PC.extra ?? '');
     // the data lists the best answer first; each new question deals its choices in a fresh random
     // order, and keeps it while the question stays, so a crossed-out choice does not move
-    if (PC.orderFor !== step) { PC.orderFor = step; PC.order = pickN(step.options.map((o, i) => i), step.options.length); }
+    if (PC.orderFor !== step) { PC.orderFor = step; S.answerPositions ||= []; PC.order = optionOrder(step.options, S.answerPositions); S.answerPositions.push(PC.order.findIndex(i => step.options[i].grade === 'best')); }
     $('pcOpts').innerHTML = PC.order.map((oi, pos) => {
       const o = step.options[oi];
       return `<button class="btn pc-opt" type="button" data-i="${pos}"${PC.off.has(o.id) ? ' disabled' : ''}><span class="key">${pos + 1}</span><span>${esc(o.text)}</span></button>`;
@@ -1664,7 +1668,7 @@ async function boot() {
       ['床邊再確認', st.wentFine, '次'], ['完成處理／交接', seen.length, `/ ${tonight.length}`], ['從床邊重來', S.pretries || 0, '次'],
     ].map(([k, v, u]) => `<div class="stat"><small>${k}</small><b>${v}<span>${u}</span></b></div>`).join('');
     const cards = tonight.filter(c => S.calls[c.id]);
-    $('hCases').innerHTML = `<li class="tiphead">你的決策回顧</li>` + seen.map(c => { const r = S.reviews?.[c.id]; return r ? `<li class="tip"><b>${CASES[c.id].bed}</b> 本次完成路徑：${r.decisions.filter(d => d.grade === 'best').length}/${r.decisions.length} 次符合情境的選擇 · ${r.supported ? '主動請資深醫師支援' : '獨立完成推理'}${r.late ? ' · 回應延遲，需回顧' : ''}</li>` + r.decisions.filter(d => d.grade !== 'best').map(d => `<li class="tip miss">${esc(d.text)}<br>${esc(d.why)}</li>`).join('') : ''; }).join('') + seen.map(c => `<li class="tip"><b>${CASES[c.id].bed}</b> ${esc(c.results[S.outcome[c.id]])}</li>`).join('')
+    $('hCases').innerHTML = `<li class="tiphead">你的決策回顧</li>` + seen.map(c => { const r = S.reviews?.[c.id]; return r ? `<li class="tip"><b>${CASES[c.id].bed}</b> 本次完成路徑：${r.decisions.filter(d => d.grade === 'best').length}/${r.decisions.length} 次符合情境的選擇 · ${r.supported ? '主動請資深醫師支援' : '獨立完成推理'}${r.late ? ' · 回應延遲，需回顧' : ''}</li>` + r.decisions.filter(d => d.grade !== 'best').map(d => `<li class="tip miss">${esc(d.text)}<br>${esc(d.why)}</li>`).join('') : ''; }).join('') + seen.map(c => `<li class="tip ${c.unfavorable ? 'miss' : ''}"><b>${CASES[c.id].bed}</b> ${esc(c.results[S.outcome[c.id]])}${c.unfavorable ? '<br>病人結局與決策品質分開評估；此病程為預先編寫的虛構情境。' : ''}</li>`).join('')
       + left.map(c => `<li class="tip miss"><b>${CASES[c.id].bed}</b> ${esc(c.name)}${S.calls[c.id].opened ? '還沒處理好，就交給白班了' : '等到早上，都沒有醫師去看'}</li>`).join('')
       + cards.map(c => `<li class="tiphead">${esc(c.card.title)}</li>` + c.card.points.map(p => `<li class="tip">${esc(p)}</li>`).join('')).join('')
       + cards.map(c => `<li class="tip">${(c.sources || []).map(s => `<a href="${esc(s.url)}" target="_blank" rel="noopener">${esc(s.title)}</a>`).join(' · ')}</li>`).join('') + selfCare();
@@ -1890,12 +1894,41 @@ async function boot() {
     player = players[k]; playerSit = sitters[k];
     $('start').hidden = true;
     document.body.classList.remove('before-shift');
+    try { progressStorage = localStorage; } catch { progressStorage = { getItem: () => null, setItem: () => { throw new Error('Storage unavailable'); } }; }
+    progress = readProgress(progressStorage, S.nick, PUBLIC_CASES);
+    nightPlan = practiceId ? [{ ...NIGHT_SLOTS[0], c: PUBLIC_CASES.find(c => c.id === practiceId) }] : createNightPlan();
+    // Allocate beds per shift so the content bank can grow beyond the physical ward.
+    const available = shuffle(CASE_ROOMS.flatMap(n => ['A','B','C'].map(l => n + l)).filter(b => !['03A','03B','08A','11A'].includes(b)));
+    for (const [i, entry] of nightPlan.entries()) {
+      const runtime = { ...entry.c, bed: available[i] };
+      entry.c = runtime; PCASE[runtime.id] = runtime;
+      CASES[runtime.id] = { bed: wb(runtime.bed), kind: 'public', level: 'red', nurse: runtime.nurse, short: runtime.short };
+    }
     showBrief();
   }
   $('gBegin').addEventListener('click', () => { practiceId = null; prepareShift(); });
-  $('gPractice').addEventListener('click', () => { $('practice').hidden = false; $('practiceClose').focus(); });
+  $('gPractice').addEventListener('click', () => { renderPracticeList(); $('practice').hidden = false; $('practiceClose').focus(); });
   $('practiceClose').addEventListener('click', () => { $('practice').hidden = true; $('gPractice').focus(); });
-  $('practiceList').innerHTML = PUBLIC_CASES.map(c => `<button type="button" data-practice="${c.id}"><b>${esc(c.short)}</b><span>${esc(c.who)}</span></button>`).join('');
+  function renderPracticeList() {
+    let storage; try { storage = localStorage; } catch { storage = { getItem: () => null }; }
+    const p = readProgress(storage, $('gName').value.trim() || 'R2', PUBLIC_CASES);
+    $('practiceProgress').textContent = `本輪已遇過 ${p.seen.length}/${PUBLIC_CASES.length} 病例 · 第 ${p.round} 輪。手選可重練；隨機優先未遇過。`;
+    $('practiceSearch').value = '';
+    $('practiceList').innerHTML = PUBLIC_CASES.map(c => `<button type="button" data-practice="${c.id}"><b>${esc(c.short)}</b><span>${esc(c.who)} · ${p.seen.includes(c.id) ? '已遇過，可重練' : '本輪未遇過'}</span></button>`).join('');
+  }
+  $('practiceRandom').addEventListener('click', () => {
+    let storage; try { storage = localStorage; } catch { storage = { getItem: () => null }; }
+    const p = readProgress(storage, $('gName').value.trim() || 'R2', PUBLIC_CASES);
+    practiceId = rankUnseen(PUBLIC_CASES, p)[0].id; $('practice').hidden = true; prepareShift();
+  });
+  $('practiceSearch').addEventListener('input', () => {
+    const term = $('practiceSearch').value.trim().toLocaleLowerCase();
+    document.querySelectorAll('#practiceList [data-practice]').forEach(b => {
+      const c = PUBLIC_CASES.find(c => c.id === b.dataset.practice);
+      b.hidden = !(c.short + c.who + c.baseline + Object.values(c.steps).map(s => s.ask + ' ' + s.rationale).join(' ')).toLocaleLowerCase().includes(term);
+    });
+  });
+  renderPracticeList();
   $('practiceList').addEventListener('click', e => { const b = e.target.closest('[data-practice]'); if (!b) return; practiceId = b.dataset.practice; $('practice').hidden = true; prepareShift(); });
 
   // ---------- 17:00 handover ----------
@@ -1915,7 +1948,7 @@ async function boot() {
     $('briefMe').src = ME('confident');
     $('briefLevel').textContent = `${S.nick ? `${S.nick}醫師` : '你'} · 神外 R2`;
     $('briefFrom').textContent = `白班 R1 ${pickN(['陳', '黃', '張', '李', '吳', '蔡'], 1)[0]}醫師 → 你`;
-    const briefingCases = practiceId ? PUBLIC_CASES.filter(c => c.id === practiceId) : PUBLIC_CASES;
+    const briefingCases = nightPlan.map(f => f.c);
     $('briefList').innerHTML = briefingCases.map(c => `<div class="pt"><b>${wb(c.bed)}</b><strong>${esc(c.who)}</strong><span>${esc(c.baseline || c.intro)}</span></div>`).join('');
     if (practiceId) { $('briefTitle').textContent = '先把這一床交清楚'; document.querySelector('.brief-head .sub').textContent = '單床演練。讀完基準狀態，再進入床邊評估。'; $('briefGo').textContent = '開始這床演練'; }
     $('briefTeam').innerHTML = [['怡君', 'nurse_neutral', '01', '04'], ['小雯', 'nurse_caring', '05', '08'], ['佳穎', 'nurse_thankful', '09', '12']]

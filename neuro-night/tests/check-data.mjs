@@ -141,8 +141,7 @@ for (const c of PUBLIC_CASES) {
   if (smallIds.has(c?.id)) fail(c.id, 'id 和某一通小事的 id 重複了');
   checkBed(c);
 }
-const rooms = new Map();
-for (const c of PUBLIC_CASES) { if (rooms.has(c.bed)) fail(c.id, `床號 ${c.bed} 和 ${rooms.get(c.bed)} 重複了`); else rooms.set(c.bed, c.id); }
+// Catalog beds are practice defaults; nights allocate unique physical beds dynamically.
 if (!(CPR.presses > 0 && CPR.slowest < CPR.fastest && CPR.maxGap > 0)) fail('CPR', 'presses、slowest、fastest、maxGap 的數字不合理');
 
 // ---------- the credit line the license asks for ----------
@@ -170,7 +169,7 @@ else {
 const slotsSrc = game.match(/const NIGHT_SLOTS = (\[[\s\S]*?\n {2}\]);/);
 if (!slotsSrc) throw new Error('game.js 裡找不到 NIGHT_SLOTS');
 const NIGHT_SLOTS = Function(`return ${slotsSrc[1]};`)();
-const shuffle = a => a.map(v => [Math.random(), v]).sort((x, y) => x[0] - y[0]).map(x => x[1]);
+const { shuffle } = await import('../game/sampling.js');
 function draw(shift) {
   const want = (shift === 'hard' ? 6 : 4) + Math.floor(Math.random() * 3);
   const left = shuffle(PUBLIC_CASES), filled = [];

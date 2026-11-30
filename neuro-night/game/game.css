@@ -657,3 +657,7 @@ body.game-page {box-sizing:border-box;padding-top:38px}
 @media(max-width:600px){.review-warning{font-size:12px;gap:6px}.review-warning strong{font-size:14px}}
 
 body.game-page .frame {top:38px}
+
+.practice-search {display:grid;gap:8px;font-size:15px;margin-top:16px}
+.practice-search input {font:16px var(--font-ui);padding:10px;background:#0a192b;color:#f1f5f9;border:1px solid #60768c;border-radius:6px}
+#practiceList button[hidden] {display:none}
