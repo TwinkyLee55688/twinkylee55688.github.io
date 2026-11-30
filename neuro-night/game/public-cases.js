@@ -15,6 +15,7 @@
 // step.rationale: the scenario-specific reason for the preferred answer.
 // step.references: [{ title, url, scope }] evidence and its applicability limits.
 // Non-preferred options each include why; the debrief can explain every choice.
+// case.vitalsMode: narrative hides template numerical vitals that do not track the story.
 // All vitals, labs, names, times and clinical courses are fictional game data.
 
 export const PUBLIC_CALLS = [
@@ -3411,7 +3412,8 @@ export const PUBLIC_CASES = [
         "head": "團隊接手",
         "calm": false
       }
-    }
+    },
+    "vitalsMode": "narrative"
   },
   {
     "id": "b14",
@@ -3600,7 +3602,8 @@ export const PUBLIC_CASES = [
         "head": "團隊接手",
         "calm": false
       }
-    }
+    },
+    "vitalsMode": "narrative"
   },
   {
     "id": "b15",
@@ -3789,7 +3792,8 @@ export const PUBLIC_CASES = [
         "head": "團隊接手",
         "calm": false
       }
-    }
+    },
+    "vitalsMode": "narrative"
   },
   {
     "id": "b16",
@@ -3982,7 +3986,8 @@ export const PUBLIC_CASES = [
         "head": "團隊接手",
         "calm": false
       }
-    }
+    },
+    "vitalsMode": "narrative"
   },
   {
     "id": "b17",
@@ -4171,7 +4176,8 @@ export const PUBLIC_CASES = [
         "head": "團隊接手",
         "calm": false
       }
-    }
+    },
+    "vitalsMode": "narrative"
   },
   {
     "id": "b18",
@@ -4360,7 +4366,8 @@ export const PUBLIC_CASES = [
         "head": "團隊接手",
         "calm": false
       }
-    }
+    },
+    "vitalsMode": "narrative"
   },
   {
     "id": "b19",
@@ -4549,7 +4556,8 @@ export const PUBLIC_CASES = [
         "head": "團隊接手",
         "calm": false
       }
-    }
+    },
+    "vitalsMode": "narrative"
   },
   {
     "id": "b20",
@@ -4738,7 +4746,8 @@ export const PUBLIC_CASES = [
         "head": "團隊接手",
         "calm": false
       }
-    }
+    },
+    "vitalsMode": "narrative"
   },
   {
     "id": "b21",
@@ -4927,7 +4936,8 @@ export const PUBLIC_CASES = [
         "head": "團隊接手",
         "calm": false
       }
-    }
+    },
+    "vitalsMode": "narrative"
   },
   {
     "id": "b22",
@@ -5116,7 +5126,8 @@ export const PUBLIC_CASES = [
         "head": "團隊接手",
         "calm": false
       }
-    }
+    },
+    "vitalsMode": "narrative"
   },
   {
     "id": "b23",
@@ -5305,7 +5316,8 @@ export const PUBLIC_CASES = [
         "head": "團隊接手",
         "calm": false
       }
-    }
+    },
+    "vitalsMode": "narrative"
   },
   {
     "id": "b24",
@@ -5494,7 +5506,8 @@ export const PUBLIC_CASES = [
         "head": "團隊接手",
         "calm": false
       }
-    }
+    },
+    "vitalsMode": "narrative"
   },
   {
     "id": "b25",
@@ -5697,7 +5710,8 @@ export const PUBLIC_CASES = [
         "head": "團隊接手",
         "calm": false
       }
-    }
+    },
+    "vitalsMode": "narrative"
   },
   {
     "id": "b26",
@@ -5886,7 +5900,8 @@ export const PUBLIC_CASES = [
         "head": "團隊接手",
         "calm": false
       }
-    }
+    },
+    "vitalsMode": "narrative"
   },
   {
     "id": "b27",
@@ -6075,7 +6090,8 @@ export const PUBLIC_CASES = [
         "head": "團隊接手",
         "calm": false
       }
-    }
+    },
+    "vitalsMode": "narrative"
   },
   {
     "id": "b28",
@@ -6264,7 +6280,8 @@ export const PUBLIC_CASES = [
         "head": "團隊接手",
         "calm": false
       }
-    }
+    },
+    "vitalsMode": "narrative"
   },
   {
     "id": "b29",
@@ -6453,7 +6470,8 @@ export const PUBLIC_CASES = [
         "head": "團隊接手",
         "calm": false
       }
-    }
+    },
+    "vitalsMode": "narrative"
   },
   {
     "id": "b30",
@@ -6642,7 +6660,8 @@ export const PUBLIC_CASES = [
         "head": "團隊接手",
         "calm": false
       }
-    }
+    },
+    "vitalsMode": "narrative"
   },
   {
     "id": "b31",
@@ -6831,7 +6850,8 @@ export const PUBLIC_CASES = [
         "head": "團隊接手",
         "calm": false
       }
-    }
+    },
+    "vitalsMode": "narrative"
   },
   {
     "id": "b32",
@@ -7034,7 +7054,8 @@ export const PUBLIC_CASES = [
         "head": "團隊接手",
         "calm": false
       }
-    }
+    },
+    "vitalsMode": "narrative"
   },
   {
     "id": "b33",
@@ -7223,7 +7244,8 @@ export const PUBLIC_CASES = [
         "head": "團隊接手",
         "calm": false
       }
-    }
+    },
+    "vitalsMode": "narrative"
   },
   {
     "id": "b34",
@@ -7412,7 +7434,8 @@ export const PUBLIC_CASES = [
         "head": "團隊接手",
         "calm": false
       }
-    }
+    },
+    "vitalsMode": "narrative"
   },
   {
     "id": "b35",
@@ -7601,7 +7624,8 @@ export const PUBLIC_CASES = [
         "head": "團隊接手",
         "calm": false
       }
-    }
+    },
+    "vitalsMode": "narrative"
   },
   {
     "id": "b36",
@@ -7790,7 +7814,8 @@ export const PUBLIC_CASES = [
         "head": "團隊接手",
         "calm": false
       }
-    }
+    },
+    "vitalsMode": "narrative"
   },
   {
     "id": "b37",
@@ -7979,7 +8004,8 @@ export const PUBLIC_CASES = [
         "head": "團隊接手",
         "calm": false
       }
-    }
+    },
+    "vitalsMode": "narrative"
   },
   {
     "id": "b38",
@@ -8168,7 +8194,8 @@ export const PUBLIC_CASES = [
         "head": "團隊接手",
         "calm": false
       }
-    }
+    },
+    "vitalsMode": "narrative"
   },
   {
     "id": "b39",
@@ -8357,7 +8384,8 @@ export const PUBLIC_CASES = [
         "head": "團隊接手",
         "calm": false
       }
-    }
+    },
+    "vitalsMode": "narrative"
   },
   {
     "id": "b40",
@@ -8546,7 +8574,8 @@ export const PUBLIC_CASES = [
         "head": "團隊接手",
         "calm": false
       }
-    }
+    },
+    "vitalsMode": "narrative"
   },
   {
     "id": "b41",
@@ -8735,7 +8764,8 @@ export const PUBLIC_CASES = [
         "head": "團隊接手",
         "calm": false
       }
-    }
+    },
+    "vitalsMode": "narrative"
   },
   {
     "id": "b42",
@@ -8924,7 +8954,8 @@ export const PUBLIC_CASES = [
         "head": "團隊接手",
         "calm": false
       }
-    }
+    },
+    "vitalsMode": "narrative"
   },
   {
     "id": "b43",
@@ -9113,7 +9144,8 @@ export const PUBLIC_CASES = [
         "head": "團隊接手",
         "calm": false
       }
-    }
+    },
+    "vitalsMode": "narrative"
   },
   {
     "id": "b44",
@@ -9302,7 +9334,8 @@ export const PUBLIC_CASES = [
         "head": "團隊接手",
         "calm": false
       }
-    }
+    },
+    "vitalsMode": "narrative"
   },
   {
     "id": "b45",
@@ -9491,7 +9524,8 @@ export const PUBLIC_CASES = [
         "head": "團隊接手",
         "calm": false
       }
-    }
+    },
+    "vitalsMode": "narrative"
   },
   {
     "id": "b46",
@@ -9680,7 +9714,8 @@ export const PUBLIC_CASES = [
         "head": "團隊接手",
         "calm": false
       }
-    }
+    },
+    "vitalsMode": "narrative"
   },
   {
     "id": "b47",
@@ -9869,7 +9904,8 @@ export const PUBLIC_CASES = [
         "head": "團隊接手",
         "calm": false
       }
-    }
+    },
+    "vitalsMode": "narrative"
   },
   {
     "id": "b48",
@@ -10058,7 +10094,8 @@ export const PUBLIC_CASES = [
         "head": "團隊接手",
         "calm": false
       }
-    }
+    },
+    "vitalsMode": "narrative"
   },
   {
     "id": "b49",
@@ -10247,7 +10284,8 @@ export const PUBLIC_CASES = [
         "head": "團隊接手",
         "calm": false
       }
-    }
+    },
+    "vitalsMode": "narrative"
   },
   {
     "id": "b50",
@@ -10436,7 +10474,8 @@ export const PUBLIC_CASES = [
         "head": "團隊接手",
         "calm": false
       }
-    }
+    },
+    "vitalsMode": "narrative"
   },
   {
     "id": "b51",
@@ -10625,7 +10664,8 @@ export const PUBLIC_CASES = [
         "head": "團隊接手",
         "calm": false
       }
-    }
+    },
+    "vitalsMode": "narrative"
   },
   {
     "id": "b52",
@@ -10814,7 +10854,8 @@ export const PUBLIC_CASES = [
         "head": "團隊接手",
         "calm": false
       }
-    }
+    },
+    "vitalsMode": "narrative"
   },
   {
     "id": "b53",
@@ -11003,7 +11044,8 @@ export const PUBLIC_CASES = [
         "head": "團隊接手",
         "calm": false
       }
-    }
+    },
+    "vitalsMode": "narrative"
   },
   {
     "id": "b54",
@@ -11201,7 +11243,8 @@ export const PUBLIC_CASES = [
         "head": "團隊接手",
         "calm": false
       }
-    }
+    },
+    "vitalsMode": "narrative"
   },
   {
     "id": "b55",
@@ -11391,7 +11434,8 @@ export const PUBLIC_CASES = [
         "head": "團隊接手",
         "calm": false
       }
-    }
+    },
+    "vitalsMode": "narrative"
   },
   {
     "id": "b56",
@@ -11581,7 +11625,8 @@ export const PUBLIC_CASES = [
         "head": "團隊接手",
         "calm": false
       }
-    }
+    },
+    "vitalsMode": "narrative"
   },
   {
     "id": "b57",
@@ -11771,7 +11816,8 @@ export const PUBLIC_CASES = [
         "head": "團隊接手",
         "calm": false
       }
-    }
+    },
+    "vitalsMode": "narrative"
   },
   {
     "id": "b58",
@@ -11974,7 +12020,8 @@ export const PUBLIC_CASES = [
         "head": "團隊接手",
         "calm": false
       }
-    }
+    },
+    "vitalsMode": "narrative"
   },
   {
     "id": "b59",
@@ -12164,7 +12211,8 @@ export const PUBLIC_CASES = [
         "head": "團隊接手",
         "calm": false
       }
-    }
+    },
+    "vitalsMode": "narrative"
   },
   {
     "id": "b60",
@@ -12353,15 +12401,16 @@ export const PUBLIC_CASES = [
         "head": "團隊接手",
         "calm": false
       }
-    }
+    },
+    "vitalsMode": "narrative"
   },
   {
     "id": "b61",
     "bed": "08B",
     "nurse": "小雯",
     "name": "林女士",
-    "short": "清醒開顱後，預期的短暫變化還沒恢復",
-    "who": "林女士 · 44 歲 · 清醒開顱後，預期的短暫變化還沒恢復",
+    "short": "清醒開顱後曾恢復，語言卻再度變差",
+    "who": "林女士 · 44 歲 · 清醒開顱後曾恢復，語言卻再度變差",
     "baseline": "44 歲，清醒開顱腫瘤切除後，交班註明術中有短暫語言變化但離開手術室前恢復；現在語言再度變差並伴右手動作下降。",
     "support": "資深醫師：「先說目前最重要的條件；檢查結果改變後，原計畫是否仍成立？讓資料和接續責任能被下一個人接住。」",
     "examInspiration": "原創國際來源延伸的分支病例，不是已核實國考原題；難度未經正式校準，仍待神外醫師審閱。",
@@ -12535,11 +12584,11 @@ export const PUBLIC_CASES = [
             "min": 5,
             "next": "done",
             "state": "handoffRisk",
-            "consequence": "部分安排已完成，但尚未充分回應新條件；團隊接續檢視，當班仍有未解決事項。",
-            "say": "部分安排已完成，但尚未充分回應新條件；團隊接續檢視，當班仍有未解決事項。",
+            "consequence": "後續安排採用了「影像沒出血，直接回到原本例行觀察頻率」。本段仍需重新檢視：監測強度仍應依持續新缺損判斷。團隊接續處理尚未解除的風險；先前已完成的評估與紀錄仍保留，不據此推定新增病情或永久損傷。",
+            "say": "後續安排採用了「影像沒出血，直接回到原本例行觀察頻率」。本段仍需重新檢視：監測強度仍應依持續新缺損判斷。團隊接續處理尚未解除的風險；先前已完成的評估與紀錄仍保留，不據此推定新增病情或永久損傷。",
             "skill": "handover",
             "why": "監測強度仍應依持續新缺損判斷。",
-            "outcome": "partial"
+            "outcome": "plan_alt1"
           },
           {
             "id": "alt2",
@@ -12548,11 +12597,11 @@ export const PUBLIC_CASES = [
             "min": 5,
             "next": "done",
             "state": "handoffRisk",
-            "consequence": "這條病程中語言更不流利，右手缺損仍未被解釋。 本段未能充分完成補救，已交由資深團隊接續處理，並保留尚未釐清的風險。",
-            "say": "這條病程中語言更不流利，右手缺損仍未被解釋。 本段未能充分完成補救，已交由資深團隊接續處理，並保留尚未釐清的風險。",
+            "consequence": "後續安排採用了「先固定當作永久手術損傷，停止急症評估」。本段仍需重新檢視：尚有可處理病因需要釐清，不能提前固定結論。團隊接續處理尚未解除的風險；先前已完成的評估與紀錄仍保留，不據此推定新增病情或永久損傷。",
+            "say": "後續安排採用了「先固定當作永久手術損傷，停止急症評估」。本段仍需重新檢視：尚有可處理病因需要釐清，不能提前固定結論。團隊接續處理尚未解除的風險；先前已完成的評估與紀錄仍保留，不據此推定新增病情或永久損傷。",
             "skill": "handover",
             "why": "尚有可處理病因需要釐清，不能提前固定結論。",
-            "outcome": "adverse"
+            "outcome": "plan_alt2"
           }
         ]
       },
@@ -12613,8 +12662,9 @@ export const PUBLIC_CASES = [
     "results": {
       "planned": "保持監測，與團隊評估缺血、發作及手術相關因素的進一步檢查；完成本段評估與交接，後續仍需按團隊計畫追蹤。",
       "recovered": "立即重新定位、核對時點與 ABC／血糖，通知團隊加速急症檢查及監測；已啟動補救並交接，先前未解決的風險仍需接續確認，不保證恢復。",
-      "partial": "部分安排已完成，但尚未充分回應新條件；團隊接續檢視，當班仍有未解決事項。",
-      "adverse": "這條病程中語言更不流利，右手缺損仍未被解釋。 本段未能充分完成補救，已交由資深團隊接續處理，並保留尚未釐清的風險。"
+      "adverse": "這條病程中語言更不流利，右手缺損仍未被解釋。 本段未能充分完成補救，已交由資深團隊接續處理，並保留尚未釐清的風險。",
+      "plan_alt1": "後續安排採用了「影像沒出血，直接回到原本例行觀察頻率」。本段仍需重新檢視：監測強度仍應依持續新缺損判斷。團隊接續處理尚未解除的風險；先前已完成的評估與紀錄仍保留，不據此推定新增病情或永久損傷。",
+      "plan_alt2": "後續安排採用了「先固定當作永久手術損傷，停止急症評估」。本段仍需重新檢視：尚有可處理病因需要釐清，不能提前固定結論。團隊接續處理尚未解除的風險；先前已完成的評估與紀錄仍保留，不據此推定新增病情或永久損傷。"
     },
     "outcomeMeta": {
       "planned": {
@@ -12625,12 +12675,16 @@ export const PUBLIC_CASES = [
         "label": "補救後仍需追蹤",
         "quality": "recovery"
       },
-      "partial": {
-        "label": "交接仍有缺口",
-        "quality": "adverse"
-      },
       "adverse": {
         "label": "不良病程／待辦升級",
+        "quality": "adverse"
+      },
+      "plan_alt1": {
+        "label": "後續處置風險未解除",
+        "quality": "adverse"
+      },
+      "plan_alt2": {
+        "label": "後續處置風險未解除",
         "quality": "adverse"
       }
     },
@@ -12655,14 +12709,15 @@ export const PUBLIC_CASES = [
       "note": "本案檢驗與影像資訊於病程中提供，不把抽血按鈕當作可排除所有急症的通用套組。"
     },
     "card": {
-      "title": "清醒開顱後，預期的短暫變化還沒恢復｜分支復盤",
+      "title": "清醒開顱後曾恢復，語言卻再度變差｜分支復盤",
       "points": [
         "曾經恢復後再次變差是新的時間點，不能直接當作預期術後反應。",
         "陰性初步影像不等於缺損已被解釋，應延續鑑別。",
         "要回到新缺損與可逆病因，不繼續沿用已過時的「術中反應」假設。",
         "本案可走即時處理、補救與風險未解除等路徑；情境後果不代表真實發生機率。"
       ]
-    }
+    },
+    "vitalsMode": "narrative"
   },
   {
     "id": "b62",
@@ -12844,11 +12899,11 @@ export const PUBLIC_CASES = [
             "min": 5,
             "next": "done",
             "state": "handoffRisk",
-            "consequence": "部分安排已完成，但尚未充分回應新條件；團隊接續檢視，當班仍有未解決事項。",
-            "say": "部分安排已完成，但尚未充分回應新條件；團隊接續檢視，當班仍有未解決事項。",
+            "consequence": "後續安排採用了「既有可能藥物暴露就記成已確診」。本段仍需重新檢視：可能性不是確認，紀錄應保留不確定性。團隊接續處理尚未解除的風險；先前已完成的評估與紀錄仍保留，不據此推定新增病情或永久損傷。",
+            "say": "後續安排採用了「既有可能藥物暴露就記成已確診」。本段仍需重新檢視：可能性不是確認，紀錄應保留不確定性。團隊接續處理尚未解除的風險；先前已完成的評估與紀錄仍保留，不據此推定新增病情或永久損傷。",
             "skill": "handover",
             "why": "可能性不是確認，紀錄應保留不確定性。",
-            "outcome": "partial"
+            "outcome": "plan_alt1"
           },
           {
             "id": "alt2",
@@ -12857,11 +12912,11 @@ export const PUBLIC_CASES = [
             "min": 5,
             "next": "done",
             "state": "handoffRisk",
-            "consequence": "這條病程中開始出現更難喚醒的變化，單純藥物解釋更不充分。 本段未能充分完成補救，已交由資深團隊接續處理，並保留尚未釐清的風險。",
-            "say": "這條病程中開始出現更難喚醒的變化，單純藥物解釋更不充分。 本段未能充分完成補救，已交由資深團隊接續處理，並保留尚未釐清的風險。",
+            "consequence": "後續安排採用了「瞳孔外觀嚇人就直接承諾需要手術」。本段仍需重新檢視：缺乏足以支持該承諾的病因資料。團隊接續處理尚未解除的風險；先前已完成的評估與紀錄仍保留，不據此推定新增病情或永久損傷。",
+            "say": "後續安排採用了「瞳孔外觀嚇人就直接承諾需要手術」。本段仍需重新檢視：缺乏足以支持該承諾的病因資料。團隊接續處理尚未解除的風險；先前已完成的評估與紀錄仍保留，不據此推定新增病情或永久損傷。",
             "skill": "handover",
             "why": "缺乏足以支持該承諾的病因資料。",
-            "outcome": "adverse"
+            "outcome": "plan_alt2"
           }
         ]
       },
@@ -12922,8 +12977,9 @@ export const PUBLIC_CASES = [
     "results": {
       "planned": "依團隊計畫追蹤瞳孔與神經趨勢，確認眼部／藥物因素，不作過早保證；完成本段評估與交接，後續仍需按團隊計畫追蹤。",
       "recovered": "立即升級神經急症評估，兼顧氣道與團隊支援，不再等待藥物自然消退；已啟動補救並交接，先前未解決的風險仍需接續確認，不保證恢復。",
-      "partial": "部分安排已完成，但尚未充分回應新條件；團隊接續檢視，當班仍有未解決事項。",
-      "adverse": "這條病程中開始出現更難喚醒的變化，單純藥物解釋更不充分。 本段未能充分完成補救，已交由資深團隊接續處理，並保留尚未釐清的風險。"
+      "adverse": "這條病程中開始出現更難喚醒的變化，單純藥物解釋更不充分。 本段未能充分完成補救，已交由資深團隊接續處理，並保留尚未釐清的風險。",
+      "plan_alt1": "後續安排採用了「既有可能藥物暴露就記成已確診」。本段仍需重新檢視：可能性不是確認，紀錄應保留不確定性。團隊接續處理尚未解除的風險；先前已完成的評估與紀錄仍保留，不據此推定新增病情或永久損傷。",
+      "plan_alt2": "後續安排採用了「瞳孔外觀嚇人就直接承諾需要手術」。本段仍需重新檢視：缺乏足以支持該承諾的病因資料。團隊接續處理尚未解除的風險；先前已完成的評估與紀錄仍保留，不據此推定新增病情或永久損傷。"
     },
     "outcomeMeta": {
       "planned": {
@@ -12934,12 +12990,16 @@ export const PUBLIC_CASES = [
         "label": "補救後仍需追蹤",
         "quality": "recovery"
       },
-      "partial": {
-        "label": "交接仍有缺口",
-        "quality": "adverse"
-      },
       "adverse": {
         "label": "不良病程／待辦升級",
+        "quality": "adverse"
+      },
+      "plan_alt1": {
+        "label": "後續處置風險未解除",
+        "quality": "adverse"
+      },
+      "plan_alt2": {
+        "label": "後續處置風險未解除",
         "quality": "adverse"
       }
     },
@@ -12971,7 +13031,8 @@ export const PUBLIC_CASES = [
         "新增意識變化改變了條件，應重新決策。",
         "本案可走即時處理、補救與風險未解除等路徑；情境後果不代表真實發生機率。"
       ]
-    }
+    },
+    "vitalsMode": "narrative"
   },
   {
     "id": "b63",
@@ -13167,11 +13228,11 @@ export const PUBLIC_CASES = [
             "min": 5,
             "next": "done",
             "state": "handoffRisk",
-            "consequence": "部分安排已完成，但尚未充分回應新條件；團隊接續檢視，當班仍有未解決事項。",
-            "say": "部分安排已完成，但尚未充分回應新條件；團隊接續檢視，當班仍有未解決事項。",
+            "consequence": "後續安排採用了「只把藥物刪掉，避免下班再有問題」。本段仍需重新檢視：缺少復評責任，會造成治療中斷風險。團隊接續處理尚未解除的風險；先前已完成的評估與紀錄仍保留，不據此推定新增病情或永久損傷。",
+            "say": "後續安排採用了「只把藥物刪掉，避免下班再有問題」。本段仍需重新檢視：缺少復評責任，會造成治療中斷風險。團隊接續處理尚未解除的風險；先前已完成的評估與紀錄仍保留，不據此推定新增病情或永久損傷。",
             "skill": "handover",
             "why": "缺少復評責任，會造成治療中斷風險。",
-            "outcome": "partial"
+            "outcome": "plan_alt1"
           },
           {
             "id": "alt2",
@@ -13180,11 +13241,11 @@ export const PUBLIC_CASES = [
             "min": 5,
             "next": "done",
             "state": "handoffRisk",
-            "consequence": "這條病程中用藥計畫未交接，接班者發現出血與抗凝醫囑彼此不一致。 本段未能充分完成補救，已交由資深團隊接續處理，並保留尚未釐清的風險。",
-            "say": "這條病程中用藥計畫未交接，接班者發現出血與抗凝醫囑彼此不一致。 本段未能充分完成補救，已交由資深團隊接續處理，並保留尚未釐清的風險。",
+            "consequence": "後續安排採用了「要求每班依個人習慣自由決定」。本段仍需重新檢視：缺乏一致、可追蹤的個別計畫。團隊接續處理尚未解除的風險；先前已完成的評估與紀錄仍保留，不據此推定新增病情或永久損傷。",
+            "say": "後續安排採用了「要求每班依個人習慣自由決定」。本段仍需重新檢視：缺乏一致、可追蹤的個別計畫。團隊接續處理尚未解除的風險；先前已完成的評估與紀錄仍保留，不據此推定新增病情或永久損傷。",
             "skill": "handover",
             "why": "缺乏一致、可追蹤的個別計畫。",
-            "outcome": "adverse"
+            "outcome": "plan_alt2"
           }
         ]
       },
@@ -13250,8 +13311,9 @@ export const PUBLIC_CASES = [
     "results": {
       "planned": "交代暫停理由、重新評估時點、所需資料與誰負責決策；完成本段評估與交接，後續仍需按團隊計畫追蹤。",
       "recovered": "立即核對最後實際給藥與病況，請團隊重新確認統一醫囑及監測；已啟動補救並交接，先前未解決的風險仍需接續確認，不保證恢復。",
-      "partial": "部分安排已完成，但尚未充分回應新條件；團隊接續檢視，當班仍有未解決事項。",
-      "adverse": "這條病程中用藥計畫未交接，接班者發現出血與抗凝醫囑彼此不一致。 本段未能充分完成補救，已交由資深團隊接續處理，並保留尚未釐清的風險。"
+      "adverse": "這條病程中用藥計畫未交接，接班者發現出血與抗凝醫囑彼此不一致。 本段未能充分完成補救，已交由資深團隊接續處理，並保留尚未釐清的風險。",
+      "plan_alt1": "後續安排採用了「只把藥物刪掉，避免下班再有問題」。本段仍需重新檢視：缺少復評責任，會造成治療中斷風險。團隊接續處理尚未解除的風險；先前已完成的評估與紀錄仍保留，不據此推定新增病情或永久損傷。",
+      "plan_alt2": "後續安排採用了「要求每班依個人習慣自由決定」。本段仍需重新檢視：缺乏一致、可追蹤的個別計畫。團隊接續處理尚未解除的風險；先前已完成的評估與紀錄仍保留，不據此推定新增病情或永久損傷。"
     },
     "outcomeMeta": {
       "planned": {
@@ -13262,12 +13324,16 @@ export const PUBLIC_CASES = [
         "label": "補救後仍需追蹤",
         "quality": "recovery"
       },
-      "partial": {
-        "label": "交接仍有缺口",
-        "quality": "adverse"
-      },
       "adverse": {
         "label": "不良病程／待辦升級",
+        "quality": "adverse"
+      },
+      "plan_alt1": {
+        "label": "後續處置風險未解除",
+        "quality": "adverse"
+      },
+      "plan_alt2": {
+        "label": "後續處置風險未解除",
         "quality": "adverse"
       }
     },
@@ -13299,7 +13365,8 @@ export const PUBLIC_CASES = [
         "先確認已發生的暴露與病人風險，再修補資訊與責任缺口。",
         "本案可走即時處理、補救與風險未解除等路徑；情境後果不代表真實發生機率。"
       ]
-    }
+    },
+    "vitalsMode": "narrative"
   },
   {
     "id": "b64",
@@ -13481,11 +13548,11 @@ export const PUBLIC_CASES = [
             "min": 5,
             "next": "done",
             "state": "handoffRisk",
-            "consequence": "部分安排已完成，但尚未充分回應新條件；團隊接續檢視，當班仍有未解決事項。",
-            "say": "部分安排已完成，但尚未充分回應新條件；團隊接續檢視，當班仍有未解決事項。",
+            "consequence": "後續安排採用了「血氧血壓穩定即取消升級監測」。本段仍需重新檢視：單一穩定指標不等於神經病況安全。團隊接續處理尚未解除的風險；先前已完成的評估與紀錄仍保留，不據此推定新增病情或永久損傷。",
+            "say": "後續安排採用了「血氧血壓穩定即取消升級監測」。本段仍需重新檢視：單一穩定指標不等於神經病況安全。團隊接續處理尚未解除的風險；先前已完成的評估與紀錄仍保留，不據此推定新增病情或永久損傷。",
             "skill": "handover",
             "why": "單一穩定指標不等於神經病況安全。",
-            "outcome": "partial"
+            "outcome": "plan_alt1"
           },
           {
             "id": "alt2",
@@ -13494,11 +13561,11 @@ export const PUBLIC_CASES = [
             "min": 5,
             "next": "done",
             "state": "handoffRisk",
-            "consequence": "這條病程中病人變得更嗜睡，原先檢查排程已不足以回應。 本段未能充分完成補救，已交由資深團隊接續處理，並保留尚未釐清的風險。",
-            "say": "這條病程中病人變得更嗜睡，原先檢查排程已不足以回應。 本段未能充分完成補救，已交由資深團隊接續處理，並保留尚未釐清的風險。",
+            "consequence": "後續安排採用了「只傳影像不說神經時間軸」。本段仍需重新檢視：接收者會缺少決策所需的重要臨床脈絡。團隊接續處理尚未解除的風險；先前已完成的評估與紀錄仍保留，不據此推定新增病情或永久損傷。",
+            "say": "後續安排採用了「只傳影像不說神經時間軸」。本段仍需重新檢視：接收者會缺少決策所需的重要臨床脈絡。團隊接續處理尚未解除的風險；先前已完成的評估與紀錄仍保留，不據此推定新增病情或永久損傷。",
             "skill": "handover",
             "why": "接收者會缺少決策所需的重要臨床脈絡。",
-            "outcome": "adverse"
+            "outcome": "plan_alt2"
           }
         ]
       },
@@ -13559,8 +13626,9 @@ export const PUBLIC_CASES = [
     "results": {
       "planned": "整合影像與 GCS 趨勢，即時由神外決定監測層級與處置；完成本段評估與交接，後續仍需按團隊計畫追蹤。",
       "recovered": "立即啟動重新評估與支援，交代延後過程與現在基準並加速安全檢查；已啟動補救並交接，先前未解決的風險仍需接續確認，不保證恢復。",
-      "partial": "部分安排已完成，但尚未充分回應新條件；團隊接續檢視，當班仍有未解決事項。",
-      "adverse": "這條病程中病人變得更嗜睡，原先檢查排程已不足以回應。 本段未能充分完成補救，已交由資深團隊接續處理，並保留尚未釐清的風險。"
+      "adverse": "這條病程中病人變得更嗜睡，原先檢查排程已不足以回應。 本段未能充分完成補救，已交由資深團隊接續處理，並保留尚未釐清的風險。",
+      "plan_alt1": "後續安排採用了「血氧血壓穩定即取消升級監測」。本段仍需重新檢視：單一穩定指標不等於神經病況安全。團隊接續處理尚未解除的風險；先前已完成的評估與紀錄仍保留，不據此推定新增病情或永久損傷。",
+      "plan_alt2": "後續安排採用了「只傳影像不說神經時間軸」。本段仍需重新檢視：接收者會缺少決策所需的重要臨床脈絡。團隊接續處理尚未解除的風險；先前已完成的評估與紀錄仍保留，不據此推定新增病情或永久損傷。"
     },
     "outcomeMeta": {
       "planned": {
@@ -13571,12 +13639,16 @@ export const PUBLIC_CASES = [
         "label": "補救後仍需追蹤",
         "quality": "recovery"
       },
-      "partial": {
-        "label": "交接仍有缺口",
-        "quality": "adverse"
-      },
       "adverse": {
         "label": "不良病程／待辦升級",
+        "quality": "adverse"
+      },
+      "plan_alt1": {
+        "label": "後續處置風險未解除",
+        "quality": "adverse"
+      },
+      "plan_alt2": {
+        "label": "後續處置風險未解除",
         "quality": "adverse"
       }
     },
@@ -13608,7 +13680,8 @@ export const PUBLIC_CASES = [
         "補救需重排優先順序，不只是把原排程再催一次。",
         "本案可走即時處理、補救與風險未解除等路徑；情境後果不代表真實發生機率。"
       ]
-    }
+    },
+    "vitalsMode": "narrative"
   },
   {
     "id": "b65",
@@ -13790,11 +13863,11 @@ export const PUBLIC_CASES = [
             "min": 5,
             "next": "done",
             "state": "handoffRisk",
-            "consequence": "部分安排已完成，但尚未充分回應新條件；團隊接續檢視，當班仍有未解決事項。",
-            "say": "部分安排已完成，但尚未充分回應新條件；團隊接續檢視，當班仍有未解決事項。",
+            "consequence": "後續安排採用了「由未受訓人員先自行引流」。本段仍需重新檢視：操作需專業人員及適當設施。團隊接續處理尚未解除的風險；先前已完成的評估與紀錄仍保留，不據此推定新增病情或永久損傷。",
+            "say": "後續安排採用了「由未受訓人員先自行引流」。本段仍需重新檢視：操作需專業人員及適當設施。團隊接續處理尚未解除的風險；先前已完成的評估與紀錄仍保留，不據此推定新增病情或永久損傷。",
             "skill": "handover",
             "why": "操作需專業人員及適當設施。",
-            "outcome": "partial"
+            "outcome": "plan_alt1"
           },
           {
             "id": "alt2",
@@ -13803,11 +13876,11 @@ export const PUBLIC_CASES = [
             "min": 5,
             "next": "done",
             "state": "handoffRisk",
-            "consequence": "這條病程中喚醒反應持續變差，尚未完成適當照護層級安排。 本段未能充分完成補救，已交由資深團隊接續處理，並保留尚未釐清的風險。",
-            "say": "這條病程中喚醒反應持續變差，尚未完成適當照護層級安排。 本段未能充分完成補救，已交由資深團隊接續處理，並保留尚未釐清的風險。",
+            "consequence": "後續安排採用了「等病人完全不醒才告知主治」。本段仍需重新檢視：已有臨床與影像變化，應及時處理。團隊接續處理尚未解除的風險；先前已完成的評估與紀錄仍保留，不據此推定新增病情或永久損傷。",
+            "say": "後續安排採用了「等病人完全不醒才告知主治」。本段仍需重新檢視：已有臨床與影像變化，應及時處理。團隊接續處理尚未解除的風險；先前已完成的評估與紀錄仍保留，不據此推定新增病情或永久損傷。",
             "skill": "handover",
             "why": "已有臨床與影像變化，應及時處理。",
-            "outcome": "adverse"
+            "outcome": "plan_alt2"
           }
         ]
       },
@@ -13868,8 +13941,9 @@ export const PUBLIC_CASES = [
     "results": {
       "planned": "準備神經與用藥資料、監測和轉送承接，由受訓團隊決定引流；完成本段評估與交接，後續仍需按團隊計畫追蹤。",
       "recovered": "立即升級監測與神外／加護協調，重評氣道並確認接收者；已啟動補救並交接，先前未解決的風險仍需接續確認，不保證恢復。",
-      "partial": "部分安排已完成，但尚未充分回應新條件；團隊接續檢視，當班仍有未解決事項。",
-      "adverse": "這條病程中喚醒反應持續變差，尚未完成適當照護層級安排。 本段未能充分完成補救，已交由資深團隊接續處理，並保留尚未釐清的風險。"
+      "adverse": "這條病程中喚醒反應持續變差，尚未完成適當照護層級安排。 本段未能充分完成補救，已交由資深團隊接續處理，並保留尚未釐清的風險。",
+      "plan_alt1": "後續安排採用了「由未受訓人員先自行引流」。本段仍需重新檢視：操作需專業人員及適當設施。團隊接續處理尚未解除的風險；先前已完成的評估與紀錄仍保留，不據此推定新增病情或永久損傷。",
+      "plan_alt2": "後續安排採用了「等病人完全不醒才告知主治」。本段仍需重新檢視：已有臨床與影像變化，應及時處理。團隊接續處理尚未解除的風險；先前已完成的評估與紀錄仍保留，不據此推定新增病情或永久損傷。"
     },
     "outcomeMeta": {
       "planned": {
@@ -13880,12 +13954,16 @@ export const PUBLIC_CASES = [
         "label": "補救後仍需追蹤",
         "quality": "recovery"
       },
-      "partial": {
-        "label": "交接仍有缺口",
-        "quality": "adverse"
-      },
       "adverse": {
         "label": "不良病程／待辦升級",
+        "quality": "adverse"
+      },
+      "plan_alt1": {
+        "label": "後續處置風險未解除",
+        "quality": "adverse"
+      },
+      "plan_alt2": {
+        "label": "後續處置風險未解除",
         "quality": "adverse"
       }
     },
@@ -13917,7 +13995,8 @@ export const PUBLIC_CASES = [
         "進行性惡化需要明確承接與持續支持。",
         "本案可走即時處理、補救與風險未解除等路徑；情境後果不代表真實發生機率。"
       ]
-    }
+    },
+    "vitalsMode": "narrative"
   },
   {
     "id": "b66",
@@ -14099,11 +14178,11 @@ export const PUBLIC_CASES = [
             "min": 5,
             "next": "done",
             "state": "handoffRisk",
-            "consequence": "部分安排已完成，但尚未充分回應新條件；團隊接續檢視，當班仍有未解決事項。",
-            "say": "部分安排已完成，但尚未充分回應新條件；團隊接續檢視，當班仍有未解決事項。",
+            "consequence": "後續安排採用了「CT 沒出血就按眩暈結案」。本段仍需重新檢視：陰性出血檢查不等於排除缺血。團隊接續處理尚未解除的風險；先前已完成的評估與紀錄仍保留，不據此推定新增病情或永久損傷。",
+            "say": "後續安排採用了「CT 沒出血就按眩暈結案」。本段仍需重新檢視：陰性出血檢查不等於排除缺血。團隊接續處理尚未解除的風險；先前已完成的評估與紀錄仍保留，不據此推定新增病情或永久損傷。",
             "skill": "handover",
             "why": "陰性出血檢查不等於排除缺血。",
-            "outcome": "partial"
+            "outcome": "plan_alt1"
           },
           {
             "id": "alt2",
@@ -14112,11 +14191,11 @@ export const PUBLIC_CASES = [
             "min": 5,
             "next": "done",
             "state": "handoffRisk",
-            "consequence": "這條病程中吞嚥與坐穩能力更差，家屬開始餵水引起咳嗽。 本段未能充分完成補救，已交由資深團隊接續處理，並保留尚未釐清的風險。",
-            "say": "這條病程中吞嚥與坐穩能力更差，家屬開始餵水引起咳嗽。 本段未能充分完成補救，已交由資深團隊接續處理，並保留尚未釐清的風險。",
+            "consequence": "後續安排採用了「症狀不典型就不必記最後正常時間」。本段仍需重新檢視：時間資訊仍可影響後續處理選擇。團隊接續處理尚未解除的風險；先前已完成的評估與紀錄仍保留，不據此推定新增病情或永久損傷。",
+            "say": "後續安排採用了「症狀不典型就不必記最後正常時間」。本段仍需重新檢視：時間資訊仍可影響後續處理選擇。團隊接續處理尚未解除的風險；先前已完成的評估與紀錄仍保留，不據此推定新增病情或永久損傷。",
             "skill": "handover",
             "why": "時間資訊仍可影響後續處理選擇。",
-            "outcome": "adverse"
+            "outcome": "plan_alt2"
           }
         ]
       },
@@ -14177,8 +14256,9 @@ export const PUBLIC_CASES = [
     "results": {
       "planned": "由中風團隊依症狀與時程規劃血管／其他影像，維持吞嚥與氣道安全；完成本段評估與交接，後續仍需按團隊計畫追蹤。",
       "recovered": "停止未評估口服，重新評估氣道與神經，立即聯絡中風團隊加速檢查；已啟動補救並交接，先前未解決的風險仍需接續確認，不保證恢復。",
-      "partial": "部分安排已完成，但尚未充分回應新條件；團隊接續檢視，當班仍有未解決事項。",
-      "adverse": "這條病程中吞嚥與坐穩能力更差，家屬開始餵水引起咳嗽。 本段未能充分完成補救，已交由資深團隊接續處理，並保留尚未釐清的風險。"
+      "adverse": "這條病程中吞嚥與坐穩能力更差，家屬開始餵水引起咳嗽。 本段未能充分完成補救，已交由資深團隊接續處理，並保留尚未釐清的風險。",
+      "plan_alt1": "後續安排採用了「CT 沒出血就按眩暈結案」。本段仍需重新檢視：陰性出血檢查不等於排除缺血。團隊接續處理尚未解除的風險；先前已完成的評估與紀錄仍保留，不據此推定新增病情或永久損傷。",
+      "plan_alt2": "後續安排採用了「症狀不典型就不必記最後正常時間」。本段仍需重新檢視：時間資訊仍可影響後續處理選擇。團隊接續處理尚未解除的風險；先前已完成的評估與紀錄仍保留，不據此推定新增病情或永久損傷。"
     },
     "outcomeMeta": {
       "planned": {
@@ -14189,12 +14269,16 @@ export const PUBLIC_CASES = [
         "label": "補救後仍需追蹤",
         "quality": "recovery"
       },
-      "partial": {
-        "label": "交接仍有缺口",
-        "quality": "adverse"
-      },
       "adverse": {
         "label": "不良病程／待辦升級",
+        "quality": "adverse"
+      },
+      "plan_alt1": {
+        "label": "後續處置風險未解除",
+        "quality": "adverse"
+      },
+      "plan_alt2": {
+        "label": "後續處置風險未解除",
         "quality": "adverse"
       }
     },
@@ -14226,7 +14310,8 @@ export const PUBLIC_CASES = [
         "現在同時需要處理神經急症與吸入風險。",
         "本案可走即時處理、補救與風險未解除等路徑；情境後果不代表真實發生機率。"
       ]
-    }
+    },
+    "vitalsMode": "narrative"
   },
   {
     "id": "b67",
@@ -14408,11 +14493,11 @@ export const PUBLIC_CASES = [
             "min": 5,
             "next": "done",
             "state": "handoffRisk",
-            "consequence": "部分安排已完成，但尚未充分回應新條件；團隊接續檢視，當班仍有未解決事項。",
-            "say": "部分安排已完成，但尚未充分回應新條件；團隊接續檢視，當班仍有未解決事項。",
+            "consequence": "後續安排採用了「用不知道時間直接排除所有治療」。本段仍需重新檢視：會省略個別影像與臨床評估。團隊接續處理尚未解除的風險；先前已完成的評估與紀錄仍保留，不據此推定新增病情或永久損傷。",
+            "say": "後續安排採用了「用不知道時間直接排除所有治療」。本段仍需重新檢視：會省略個別影像與臨床評估。團隊接續處理尚未解除的風險；先前已完成的評估與紀錄仍保留，不據此推定新增病情或永久損傷。",
             "skill": "handover",
             "why": "會省略個別影像與臨床評估。",
-            "outcome": "partial"
+            "outcome": "plan_alt1"
           },
           {
             "id": "alt2",
@@ -14421,11 +14506,11 @@ export const PUBLIC_CASES = [
             "min": 5,
             "next": "done",
             "state": "handoffRisk",
-            "consequence": "這條病程中不一致的時間紀錄讓接收團隊無法判斷資格，缺損仍在。 本段未能充分完成補救，已交由資深團隊接續處理，並保留尚未釐清的風險。",
-            "say": "這條病程中不一致的時間紀錄讓接收團隊無法判斷資格，缺損仍在。 本段未能充分完成補救，已交由資深團隊接續處理，並保留尚未釐清的風險。",
+            "consequence": "後續安排採用了「為了讓治療可行修改病史時間」。本段仍需重新檢視：不能為了路徑結果而改寫事實。團隊接續處理尚未解除的風險；先前已完成的評估與紀錄仍保留，不據此推定新增病情或永久損傷。",
+            "say": "後續安排採用了「為了讓治療可行修改病史時間」。本段仍需重新檢視：不能為了路徑結果而改寫事實。團隊接續處理尚未解除的風險；先前已完成的評估與紀錄仍保留，不據此推定新增病情或永久損傷。",
             "skill": "handover",
             "why": "不能為了路徑結果而改寫事實。",
-            "outcome": "adverse"
+            "outcome": "plan_alt2"
           }
         ]
       },
@@ -14486,8 +14571,9 @@ export const PUBLIC_CASES = [
     "results": {
       "planned": "明確交代時間不確定性、功能基準與檢查結果，由團隊決定資格；完成本段評估與交接，後續仍需按團隊計畫追蹤。",
       "recovered": "立即重新訪談目擊者並標明已知與未知，保留原紀錄更正軌跡並與團隊共同決策；已啟動補救並交接，先前未解決的風險仍需接續確認，不保證恢復。",
-      "partial": "部分安排已完成，但尚未充分回應新條件；團隊接續檢視，當班仍有未解決事項。",
-      "adverse": "這條病程中不一致的時間紀錄讓接收團隊無法判斷資格，缺損仍在。 本段未能充分完成補救，已交由資深團隊接續處理，並保留尚未釐清的風險。"
+      "adverse": "這條病程中不一致的時間紀錄讓接收團隊無法判斷資格，缺損仍在。 本段未能充分完成補救，已交由資深團隊接續處理，並保留尚未釐清的風險。",
+      "plan_alt1": "後續安排採用了「用不知道時間直接排除所有治療」。本段仍需重新檢視：會省略個別影像與臨床評估。團隊接續處理尚未解除的風險；先前已完成的評估與紀錄仍保留，不據此推定新增病情或永久損傷。",
+      "plan_alt2": "後續安排採用了「為了讓治療可行修改病史時間」。本段仍需重新檢視：不能為了路徑結果而改寫事實。團隊接續處理尚未解除的風險；先前已完成的評估與紀錄仍保留，不據此推定新增病情或永久損傷。"
     },
     "outcomeMeta": {
       "planned": {
@@ -14498,12 +14584,16 @@ export const PUBLIC_CASES = [
         "label": "補救後仍需追蹤",
         "quality": "recovery"
       },
-      "partial": {
-        "label": "交接仍有缺口",
-        "quality": "adverse"
-      },
       "adverse": {
         "label": "不良病程／待辦升級",
+        "quality": "adverse"
+      },
+      "plan_alt1": {
+        "label": "後續處置風險未解除",
+        "quality": "adverse"
+      },
+      "plan_alt2": {
+        "label": "後續處置風險未解除",
         "quality": "adverse"
       }
     },
@@ -14535,7 +14625,8 @@ export const PUBLIC_CASES = [
         "補救在恢復可信資料，不是選一個最方便的時間。",
         "本案可走即時處理、補救與風險未解除等路徑；情境後果不代表真實發生機率。"
       ]
-    }
+    },
+    "vitalsMode": "narrative"
   },
   {
     "id": "b68",
@@ -14717,11 +14808,11 @@ export const PUBLIC_CASES = [
             "min": 5,
             "next": "done",
             "state": "handoffRisk",
-            "consequence": "部分安排已完成，但尚未充分回應新條件；團隊接續檢視，當班仍有未解決事項。",
-            "say": "部分安排已完成，但尚未充分回應新條件；團隊接續檢視，當班仍有未解決事項。",
+            "consequence": "後續安排採用了「只交班目前 GCS15」。本段仍需重新檢視：會丟掉原來真正影響決策的局部症狀。團隊接續處理尚未解除的風險；先前已完成的評估與紀錄仍保留，不據此推定新增病情或永久損傷。",
+            "say": "後續安排採用了「只交班目前 GCS15」。本段仍需重新檢視：會丟掉原來真正影響決策的局部症狀。團隊接續處理尚未解除的風險；先前已完成的評估與紀錄仍保留，不據此推定新增病情或永久損傷。",
             "skill": "handover",
             "why": "會丟掉原來真正影響決策的局部症狀。",
-            "outcome": "partial"
+            "outcome": "plan_alt1"
           },
           {
             "id": "alt2",
@@ -14730,11 +14821,11 @@ export const PUBLIC_CASES = [
             "min": 5,
             "next": "done",
             "state": "handoffRisk",
-            "consequence": "這條病程中相同語言障礙再發，第一次事件的紀錄不完整。 本段未能充分完成補救，已交由資深團隊接續處理，並保留尚未釐清的風險。",
-            "say": "這條病程中相同語言障礙再發，第一次事件的紀錄不完整。 本段未能充分完成補救，已交由資深團隊接續處理，並保留尚未釐清的風險。",
+            "consequence": "後續安排採用了「先以年齡歸類為正常健忘」。本段仍需重新檢視：短暫語言變化不宜只用年齡解釋。團隊接續處理尚未解除的風險；先前已完成的評估與紀錄仍保留，不據此推定新增病情或永久損傷。",
+            "say": "後續安排採用了「先以年齡歸類為正常健忘」。本段仍需重新檢視：短暫語言變化不宜只用年齡解釋。團隊接續處理尚未解除的風險；先前已完成的評估與紀錄仍保留，不據此推定新增病情或永久損傷。",
             "skill": "handover",
             "why": "短暫語言變化不宜只用年齡解釋。",
-            "outcome": "adverse"
+            "outcome": "plan_alt2"
           }
         ]
       },
@@ -14795,8 +14886,9 @@ export const PUBLIC_CASES = [
     "results": {
       "planned": "記錄目擊症狀與持續時間、恢復情形、待檢查與承接責任；完成本段評估與交接，後續仍需按團隊計畫追蹤。",
       "recovered": "立即重啟急性神經評估，補整兩次時間軸及中間恢復狀態並通知團隊；已啟動補救並交接，先前未解決的風險仍需接續確認，不保證恢復。",
-      "partial": "部分安排已完成，但尚未充分回應新條件；團隊接續檢視，當班仍有未解決事項。",
-      "adverse": "這條病程中相同語言障礙再發，第一次事件的紀錄不完整。 本段未能充分完成補救，已交由資深團隊接續處理，並保留尚未釐清的風險。"
+      "adverse": "這條病程中相同語言障礙再發，第一次事件的紀錄不完整。 本段未能充分完成補救，已交由資深團隊接續處理，並保留尚未釐清的風險。",
+      "plan_alt1": "後續安排採用了「只交班目前 GCS15」。本段仍需重新檢視：會丟掉原來真正影響決策的局部症狀。團隊接續處理尚未解除的風險；先前已完成的評估與紀錄仍保留，不據此推定新增病情或永久損傷。",
+      "plan_alt2": "後續安排採用了「先以年齡歸類為正常健忘」。本段仍需重新檢視：短暫語言變化不宜只用年齡解釋。團隊接續處理尚未解除的風險；先前已完成的評估與紀錄仍保留，不據此推定新增病情或永久損傷。"
     },
     "outcomeMeta": {
       "planned": {
@@ -14807,12 +14899,16 @@ export const PUBLIC_CASES = [
         "label": "補救後仍需追蹤",
         "quality": "recovery"
       },
-      "partial": {
-        "label": "交接仍有缺口",
-        "quality": "adverse"
-      },
       "adverse": {
         "label": "不良病程／待辦升級",
+        "quality": "adverse"
+      },
+      "plan_alt1": {
+        "label": "後續處置風險未解除",
+        "quality": "adverse"
+      },
+      "plan_alt2": {
+        "label": "後續處置風險未解除",
         "quality": "adverse"
       }
     },
@@ -14844,7 +14940,8 @@ export const PUBLIC_CASES = [
         "再發不該被當作早先無事的證明，應重估風險。",
         "本案可走即時處理、補救與風險未解除等路徑；情境後果不代表真實發生機率。"
       ]
-    }
+    },
+    "vitalsMode": "narrative"
   },
   {
     "id": "b69",
@@ -15026,11 +15123,11 @@ export const PUBLIC_CASES = [
             "min": 5,
             "next": "done",
             "state": "handoffRisk",
-            "consequence": "部分安排已完成，但尚未充分回應新條件；團隊接續檢視，當班仍有未解決事項。",
-            "say": "部分安排已完成，但尚未充分回應新條件；團隊接續檢視，當班仍有未解決事項。",
+            "consequence": "後續安排採用了「血壓正常就停止中風／顱內評估」。本段仍需重新檢視：可能仍有需要處理的神經病因。團隊接續處理尚未解除的風險；先前已完成的評估與紀錄仍保留，不據此推定新增病情或永久損傷。",
+            "say": "後續安排採用了「血壓正常就停止中風／顱內評估」。本段仍需重新檢視：可能仍有需要處理的神經病因。團隊接續處理尚未解除的風險；先前已完成的評估與紀錄仍保留，不據此推定新增病情或永久損傷。",
             "skill": "handover",
             "why": "可能仍有需要處理的神經病因。",
-            "outcome": "partial"
+            "outcome": "plan_alt1"
           },
           {
             "id": "alt2",
@@ -15039,11 +15136,11 @@ export const PUBLIC_CASES = [
             "min": 5,
             "next": "done",
             "state": "handoffRisk",
-            "consequence": "這條病程中循環不穩持續，神經缺損也加重。 本段未能充分完成補救，已交由資深團隊接續處理，並保留尚未釐清的風險。",
-            "say": "這條病程中循環不穩持續，神經缺損也加重。 本段未能充分完成補救，已交由資深團隊接續處理，並保留尚未釐清的風險。",
+            "consequence": "後續安排採用了「只追補液總量，不看呼吸與灌流反應」。本段仍需重新檢視：支持過程需動態監測利益與負擔。團隊接續處理尚未解除的風險；先前已完成的評估與紀錄仍保留，不據此推定新增病情或永久損傷。",
+            "say": "後續安排採用了「只追補液總量，不看呼吸與灌流反應」。本段仍需重新檢視：支持過程需動態監測利益與負擔。團隊接續處理尚未解除的風險；先前已完成的評估與紀錄仍保留，不據此推定新增病情或永久損傷。",
             "skill": "handover",
             "why": "支持過程需動態監測利益與負擔。",
-            "outcome": "adverse"
+            "outcome": "plan_alt2"
           }
         ]
       },
@@ -15104,8 +15201,9 @@ export const PUBLIC_CASES = [
     "results": {
       "planned": "持續神經與循環評估，追查低血壓原因並完成急症檢查；完成本段評估與交接，後續仍需按團隊計畫追蹤。",
       "recovered": "立即升級團隊支持與監測，檢視既往用藥和出血／感染等病因；已啟動補救並交接，先前未解決的風險仍需接續確認，不保證恢復。",
-      "partial": "部分安排已完成，但尚未充分回應新條件；團隊接續檢視，當班仍有未解決事項。",
-      "adverse": "這條病程中循環不穩持續，神經缺損也加重。 本段未能充分完成補救，已交由資深團隊接續處理，並保留尚未釐清的風險。"
+      "adverse": "這條病程中循環不穩持續，神經缺損也加重。 本段未能充分完成補救，已交由資深團隊接續處理，並保留尚未釐清的風險。",
+      "plan_alt1": "後續安排採用了「血壓正常就停止中風／顱內評估」。本段仍需重新檢視：可能仍有需要處理的神經病因。團隊接續處理尚未解除的風險；先前已完成的評估與紀錄仍保留，不據此推定新增病情或永久損傷。",
+      "plan_alt2": "後續安排採用了「只追補液總量，不看呼吸與灌流反應」。本段仍需重新檢視：支持過程需動態監測利益與負擔。團隊接續處理尚未解除的風險；先前已完成的評估與紀錄仍保留，不據此推定新增病情或永久損傷。"
     },
     "outcomeMeta": {
       "planned": {
@@ -15116,12 +15214,16 @@ export const PUBLIC_CASES = [
         "label": "補救後仍需追蹤",
         "quality": "recovery"
       },
-      "partial": {
-        "label": "交接仍有缺口",
-        "quality": "adverse"
-      },
       "adverse": {
         "label": "不良病程／待辦升級",
+        "quality": "adverse"
+      },
+      "plan_alt1": {
+        "label": "後續處置風險未解除",
+        "quality": "adverse"
+      },
+      "plan_alt2": {
+        "label": "後續處置風險未解除",
         "quality": "adverse"
       }
     },
@@ -15153,7 +15255,8 @@ export const PUBLIC_CASES = [
         "不能繼續沿用原慢性病醫囑來應對急變。",
         "本案可走即時處理、補救與風險未解除等路徑；情境後果不代表真實發生機率。"
       ]
-    }
+    },
+    "vitalsMode": "narrative"
   },
   {
     "id": "b70",
@@ -15335,11 +15438,11 @@ export const PUBLIC_CASES = [
             "min": 5,
             "next": "done",
             "state": "handoffRisk",
-            "consequence": "部分安排已完成，但尚未充分回應新條件；團隊接續檢視，當班仍有未解決事項。",
-            "say": "部分安排已完成，但尚未充分回應新條件；團隊接續檢視，當班仍有未解決事項。",
+            "consequence": "後續安排採用了「只看梗塞日期，認為已超過所有處理窗口」。本段仍需重新檢視：不同併發症有不同處理考量，不能以發作日數概括。團隊接續處理尚未解除的風險；先前已完成的評估與紀錄仍保留，不據此推定新增病情或永久損傷。",
+            "say": "後續安排採用了「只看梗塞日期，認為已超過所有處理窗口」。本段仍需重新檢視：不同併發症有不同處理考量，不能以發作日數概括。團隊接續處理尚未解除的風險；先前已完成的評估與紀錄仍保留，不據此推定新增病情或永久損傷。",
             "skill": "handover",
             "why": "不同併發症有不同處理考量，不能以發作日數概括。",
-            "outcome": "partial"
+            "outcome": "plan_alt1"
           },
           {
             "id": "alt2",
@@ -15348,11 +15451,11 @@ export const PUBLIC_CASES = [
             "min": 5,
             "next": "done",
             "state": "handoffRisk",
-            "consequence": "這條病程中意識持續下降，轉送前尚未確認適當監測與接收者。 本段未能充分完成補救，已交由資深團隊接續處理，並保留尚未釐清的風險。",
-            "say": "這條病程中意識持續下降，轉送前尚未確認適當監測與接收者。 本段未能充分完成補救，已交由資深團隊接續處理，並保留尚未釐清的風險。",
+            "consequence": "後續安排採用了「等正式報告簽完再通知神外」。本段仍需重新檢視：已有臨床與影像警訊時，簽核不應延遲聯絡。團隊接續處理尚未解除的風險；先前已完成的評估與紀錄仍保留，不據此推定新增病情或永久損傷。",
+            "say": "後續安排採用了「等正式報告簽完再通知神外」。本段仍需重新檢視：已有臨床與影像警訊時，簽核不應延遲聯絡。團隊接續處理尚未解除的風險；先前已完成的評估與紀錄仍保留，不據此推定新增病情或永久損傷。",
             "skill": "handover",
             "why": "已有臨床與影像警訊時，簽核不應延遲聯絡。",
-            "outcome": "adverse"
+            "outcome": "plan_alt2"
           }
         ]
       },
@@ -15413,8 +15516,9 @@ export const PUBLIC_CASES = [
     "results": {
       "planned": "立即請專科判斷減壓／引流等選項與監測轉送，保持臨床資料完整；完成本段評估與交接，後續仍需按團隊計畫追蹤。",
       "recovered": "重評氣道並立即組織安全轉送與專科承接，交代病況趨勢；已啟動補救並交接，先前未解決的風險仍需接續確認，不保證恢復。",
-      "partial": "部分安排已完成，但尚未充分回應新條件；團隊接續檢視，當班仍有未解決事項。",
-      "adverse": "這條病程中意識持續下降，轉送前尚未確認適當監測與接收者。 本段未能充分完成補救，已交由資深團隊接續處理，並保留尚未釐清的風險。"
+      "adverse": "這條病程中意識持續下降，轉送前尚未確認適當監測與接收者。 本段未能充分完成補救，已交由資深團隊接續處理，並保留尚未釐清的風險。",
+      "plan_alt1": "後續安排採用了「只看梗塞日期，認為已超過所有處理窗口」。本段仍需重新檢視：不同併發症有不同處理考量，不能以發作日數概括。團隊接續處理尚未解除的風險；先前已完成的評估與紀錄仍保留，不據此推定新增病情或永久損傷。",
+      "plan_alt2": "後續安排採用了「等正式報告簽完再通知神外」。本段仍需重新檢視：已有臨床與影像警訊時，簽核不應延遲聯絡。團隊接續處理尚未解除的風險；先前已完成的評估與紀錄仍保留，不據此推定新增病情或永久損傷。"
     },
     "outcomeMeta": {
       "planned": {
@@ -15425,12 +15529,16 @@ export const PUBLIC_CASES = [
         "label": "補救後仍需追蹤",
         "quality": "recovery"
       },
-      "partial": {
-        "label": "交接仍有缺口",
-        "quality": "adverse"
-      },
       "adverse": {
         "label": "不良病程／待辦升級",
+        "quality": "adverse"
+      },
+      "plan_alt1": {
+        "label": "後續處置風險未解除",
+        "quality": "adverse"
+      },
+      "plan_alt2": {
+        "label": "後續處置風險未解除",
         "quality": "adverse"
       }
     },
@@ -15462,7 +15570,8 @@ export const PUBLIC_CASES = [
         "補救要同時顧及正在變化的病人與移動風險。",
         "本案可走即時處理、補救與風險未解除等路徑；情境後果不代表真實發生機率。"
       ]
-    }
+    },
+    "vitalsMode": "narrative"
   },
   {
     "id": "b71",
@@ -15644,11 +15753,11 @@ export const PUBLIC_CASES = [
             "min": 5,
             "next": "done",
             "state": "handoffRisk",
-            "consequence": "部分安排已完成，但尚未充分回應新條件；團隊接續檢視，當班仍有未解決事項。",
-            "say": "部分安排已完成，但尚未充分回應新條件；團隊接續檢視，當班仍有未解決事項。",
+            "consequence": "後續安排採用了「單純補到固定血紅素即可，不追出血原因」。本段仍需重新檢視：支持不能代替出血來源與持續風險評估。團隊接續處理尚未解除的風險；先前已完成的評估與紀錄仍保留，不據此推定新增病情或永久損傷。",
+            "say": "後續安排採用了「單純補到固定血紅素即可，不追出血原因」。本段仍需重新檢視：支持不能代替出血來源與持續風險評估。團隊接續處理尚未解除的風險；先前已完成的評估與紀錄仍保留，不據此推定新增病情或永久損傷。",
             "skill": "handover",
             "why": "支持不能代替出血來源與持續風險評估。",
-            "outcome": "partial"
+            "outcome": "plan_alt1"
           },
           {
             "id": "alt2",
@@ -15657,11 +15766,11 @@ export const PUBLIC_CASES = [
             "min": 5,
             "next": "done",
             "state": "handoffRisk",
-            "consequence": "這條病程中血壓再次下降、腰背痛持續，外部傷口仍不明顯。 本段未能充分完成補救，已交由資深團隊接續處理，並保留尚未釐清的風險。",
-            "say": "這條病程中血壓再次下降、腰背痛持續，外部傷口仍不明顯。 本段未能充分完成補救，已交由資深團隊接續處理，並保留尚未釐清的風險。",
+            "consequence": "後續安排採用了「等下一輪血紅素下降確認兩次才回報」。本段仍需重新檢視：目前已有足夠臨床疑慮，不應延後。團隊接續處理尚未解除的風險；先前已完成的評估與紀錄仍保留，不據此推定新增病情或永久損傷。",
+            "say": "後續安排採用了「等下一輪血紅素下降確認兩次才回報」。本段仍需重新檢視：目前已有足夠臨床疑慮，不應延後。團隊接續處理尚未解除的風險；先前已完成的評估與紀錄仍保留，不據此推定新增病情或永久損傷。",
             "skill": "handover",
             "why": "目前已有足夠臨床疑慮，不應延後。",
-            "outcome": "adverse"
+            "outcome": "plan_alt2"
           }
         ]
       },
@@ -15722,8 +15831,9 @@ export const PUBLIC_CASES = [
     "results": {
       "planned": "依急症計畫支持循環，協調介入／影像與血品評估並確認責任；完成本段評估與交接，後續仍需按團隊計畫追蹤。",
       "recovered": "立即按隱匿出血等急症升級處理，帶齊介入與藥物時間軸；已啟動補救並交接，先前未解決的風險仍需接續確認，不保證恢復。",
-      "partial": "部分安排已完成，但尚未充分回應新條件；團隊接續檢視，當班仍有未解決事項。",
-      "adverse": "這條病程中血壓再次下降、腰背痛持續，外部傷口仍不明顯。 本段未能充分完成補救，已交由資深團隊接續處理，並保留尚未釐清的風險。"
+      "adverse": "這條病程中血壓再次下降、腰背痛持續，外部傷口仍不明顯。 本段未能充分完成補救，已交由資深團隊接續處理，並保留尚未釐清的風險。",
+      "plan_alt1": "後續安排採用了「單純補到固定血紅素即可，不追出血原因」。本段仍需重新檢視：支持不能代替出血來源與持續風險評估。團隊接續處理尚未解除的風險；先前已完成的評估與紀錄仍保留，不據此推定新增病情或永久損傷。",
+      "plan_alt2": "後續安排採用了「等下一輪血紅素下降確認兩次才回報」。本段仍需重新檢視：目前已有足夠臨床疑慮，不應延後。團隊接續處理尚未解除的風險；先前已完成的評估與紀錄仍保留，不據此推定新增病情或永久損傷。"
     },
     "outcomeMeta": {
       "planned": {
@@ -15734,12 +15844,16 @@ export const PUBLIC_CASES = [
         "label": "補救後仍需追蹤",
         "quality": "recovery"
       },
-      "partial": {
-        "label": "交接仍有缺口",
-        "quality": "adverse"
-      },
       "adverse": {
         "label": "不良病程／待辦升級",
+        "quality": "adverse"
+      },
+      "plan_alt1": {
+        "label": "後續處置風險未解除",
+        "quality": "adverse"
+      },
+      "plan_alt2": {
+        "label": "後續處置風險未解除",
         "quality": "adverse"
       }
     },
@@ -15771,7 +15885,8 @@ export const PUBLIC_CASES = [
         "沒有外部變化不能使正在惡化的循環問題降級。",
         "本案可走即時處理、補救與風險未解除等路徑；情境後果不代表真實發生機率。"
       ]
-    }
+    },
+    "vitalsMode": "narrative"
   },
   {
     "id": "b72",
@@ -15953,11 +16068,11 @@ export const PUBLIC_CASES = [
             "min": 5,
             "next": "done",
             "state": "handoffRisk",
-            "consequence": "部分安排已完成，但尚未充分回應新條件；團隊接續檢視，當班仍有未解決事項。",
-            "say": "部分安排已完成，但尚未充分回應新條件；團隊接續檢視，當班仍有未解決事項。",
+            "consequence": "後續安排採用了「等腳完全不能動再增加急迫性」。本段仍需重新檢視：感覺與活動改變可能是進展線索，不應等待晚期表現。團隊接續處理尚未解除的風險；先前已完成的評估與紀錄仍保留，不據此推定新增病情或永久損傷。",
+            "say": "後續安排採用了「等腳完全不能動再增加急迫性」。本段仍需重新檢視：感覺與活動改變可能是進展線索，不應等待晚期表現。團隊接續處理尚未解除的風險；先前已完成的評估與紀錄仍保留，不據此推定新增病情或永久損傷。",
             "skill": "handover",
             "why": "感覺與活動改變可能是進展線索，不應等待晚期表現。",
-            "outcome": "partial"
+            "outcome": "plan_alt1"
           },
           {
             "id": "alt2",
@@ -15966,11 +16081,11 @@ export const PUBLIC_CASES = [
             "min": 5,
             "next": "done",
             "state": "handoffRisk",
-            "consequence": "這條病程中疼痛與感覺異常持續，遠端循環疑慮加深。 本段未能充分完成補救，已交由資深團隊接續處理，並保留尚未釐清的風險。",
-            "say": "這條病程中疼痛與感覺異常持續，遠端循環疑慮加深。 本段未能充分完成補救，已交由資深團隊接續處理，並保留尚未釐清的風險。",
+            "consequence": "後續安排採用了「自行給固定抗栓方案，不核對顱內病況」。本段仍需重新檢視：抗栓取捨須結合顱內出血與介入條件。團隊接續處理尚未解除的風險；先前已完成的評估與紀錄仍保留，不據此推定新增病情或永久損傷。",
+            "say": "後續安排採用了「自行給固定抗栓方案，不核對顱內病況」。本段仍需重新檢視：抗栓取捨須結合顱內出血與介入條件。團隊接續處理尚未解除的風險；先前已完成的評估與紀錄仍保留，不據此推定新增病情或永久損傷。",
             "skill": "handover",
             "why": "抗栓取捨須結合顱內出血與介入條件。",
-            "outcome": "adverse"
+            "outcome": "plan_alt2"
           }
         ]
       },
@@ -16031,8 +16146,9 @@ export const PUBLIC_CASES = [
     "results": {
       "planned": "立即由團隊協調適當血管檢查與處理，持續記錄感覺肌力及灌流；完成本段評估與交接，後續仍需按團隊計畫追蹤。",
       "recovered": "即時升級介入／血管團隊處理，重新記錄神經與灌流並確認承接；已啟動補救並交接，先前未解決的風險仍需接續確認，不保證恢復。",
-      "partial": "部分安排已完成，但尚未充分回應新條件；團隊接續檢視，當班仍有未解決事項。",
-      "adverse": "這條病程中疼痛與感覺異常持續，遠端循環疑慮加深。 本段未能充分完成補救，已交由資深團隊接續處理，並保留尚未釐清的風險。"
+      "adverse": "這條病程中疼痛與感覺異常持續，遠端循環疑慮加深。 本段未能充分完成補救，已交由資深團隊接續處理，並保留尚未釐清的風險。",
+      "plan_alt1": "後續安排採用了「等腳完全不能動再增加急迫性」。本段仍需重新檢視：感覺與活動改變可能是進展線索，不應等待晚期表現。團隊接續處理尚未解除的風險；先前已完成的評估與紀錄仍保留，不據此推定新增病情或永久損傷。",
+      "plan_alt2": "後續安排採用了「自行給固定抗栓方案，不核對顱內病況」。本段仍需重新檢視：抗栓取捨須結合顱內出血與介入條件。團隊接續處理尚未解除的風險；先前已完成的評估與紀錄仍保留，不據此推定新增病情或永久損傷。"
     },
     "outcomeMeta": {
       "planned": {
@@ -16043,12 +16159,16 @@ export const PUBLIC_CASES = [
         "label": "補救後仍需追蹤",
         "quality": "recovery"
       },
-      "partial": {
-        "label": "交接仍有缺口",
-        "quality": "adverse"
-      },
       "adverse": {
         "label": "不良病程／待辦升級",
+        "quality": "adverse"
+      },
+      "plan_alt1": {
+        "label": "後續處置風險未解除",
+        "quality": "adverse"
+      },
+      "plan_alt2": {
+        "label": "後續處置風險未解除",
         "quality": "adverse"
       }
     },
@@ -16080,7 +16200,8 @@ export const PUBLIC_CASES = [
         "補救重點是回到肢體威脅而不是只追加止痛。",
         "本案可走即時處理、補救與風險未解除等路徑；情境後果不代表真實發生機率。"
       ]
-    }
+    },
+    "vitalsMode": "narrative"
   },
   {
     "id": "b73",
@@ -16262,11 +16383,11 @@ export const PUBLIC_CASES = [
             "min": 5,
             "next": "done",
             "state": "handoffRisk",
-            "consequence": "部分安排已完成，但尚未充分回應新條件；團隊接續檢視，當班仍有未解決事項。",
-            "say": "部分安排已完成，但尚未充分回應新條件；團隊接續檢視，當班仍有未解決事項。",
+            "consequence": "後續安排採用了「一張片子不清楚就直接確診顯影劑腦病變」。本段仍需重新檢視：需要排除其他原因並綜合判斷。團隊接續處理尚未解除的風險；先前已完成的評估與紀錄仍保留，不據此推定新增病情或永久損傷。",
+            "say": "後續安排採用了「一張片子不清楚就直接確診顯影劑腦病變」。本段仍需重新檢視：需要排除其他原因並綜合判斷。團隊接續處理尚未解除的風險；先前已完成的評估與紀錄仍保留，不據此推定新增病情或永久損傷。",
             "skill": "handover",
             "why": "需要排除其他原因並綜合判斷。",
-            "outcome": "partial"
+            "outcome": "plan_alt1"
           },
           {
             "id": "alt2",
@@ -16275,11 +16396,11 @@ export const PUBLIC_CASES = [
             "min": 5,
             "next": "done",
             "state": "handoffRisk",
-            "consequence": "這條病程中語言缺損沒有恢復，還新增局部無力。 本段未能充分完成補救，已交由資深團隊接續處理，並保留尚未釐清的風險。",
-            "say": "這條病程中語言缺損沒有恢復，還新增局部無力。 本段未能充分完成補救，已交由資深團隊接續處理，並保留尚未釐清的風險。",
+            "consequence": "後續安排採用了「為避免承認不確定性直接保證會恢復」。本段仍需重新檢視：不應用過度確定的承諾替代解釋。團隊接續處理尚未解除的風險；先前已完成的評估與紀錄仍保留，不據此推定新增病情或永久損傷。",
+            "say": "後續安排採用了「為避免承認不確定性直接保證會恢復」。本段仍需重新檢視：不應用過度確定的承諾替代解釋。團隊接續處理尚未解除的風險；先前已完成的評估與紀錄仍保留，不據此推定新增病情或永久損傷。",
             "skill": "handover",
             "why": "不應用過度確定的承諾替代解釋。",
-            "outcome": "adverse"
+            "outcome": "plan_alt2"
           }
         ]
       },
@@ -16340,8 +16461,9 @@ export const PUBLIC_CASES = [
     "results": {
       "planned": "由介入與中風團隊整合影像及病程，必要時追加檢查並監測；完成本段評估與交接，後續仍需按團隊計畫追蹤。",
       "recovered": "立即重評與加速專科檢查，向接收團隊說清楚新變化而非延續藥物假設；已啟動補救並交接，先前未解決的風險仍需接續確認，不保證恢復。",
-      "partial": "部分安排已完成，但尚未充分回應新條件；團隊接續檢視，當班仍有未解決事項。",
-      "adverse": "這條病程中語言缺損沒有恢復，還新增局部無力。 本段未能充分完成補救，已交由資深團隊接續處理，並保留尚未釐清的風險。"
+      "adverse": "這條病程中語言缺損沒有恢復，還新增局部無力。 本段未能充分完成補救，已交由資深團隊接續處理，並保留尚未釐清的風險。",
+      "plan_alt1": "後續安排採用了「一張片子不清楚就直接確診顯影劑腦病變」。本段仍需重新檢視：需要排除其他原因並綜合判斷。團隊接續處理尚未解除的風險；先前已完成的評估與紀錄仍保留，不據此推定新增病情或永久損傷。",
+      "plan_alt2": "後續安排採用了「為避免承認不確定性直接保證會恢復」。本段仍需重新檢視：不應用過度確定的承諾替代解釋。團隊接續處理尚未解除的風險；先前已完成的評估與紀錄仍保留，不據此推定新增病情或永久損傷。"
     },
     "outcomeMeta": {
       "planned": {
@@ -16352,12 +16474,16 @@ export const PUBLIC_CASES = [
         "label": "補救後仍需追蹤",
         "quality": "recovery"
       },
-      "partial": {
-        "label": "交接仍有缺口",
-        "quality": "adverse"
-      },
       "adverse": {
         "label": "不良病程／待辦升級",
+        "quality": "adverse"
+      },
+      "plan_alt1": {
+        "label": "後續處置風險未解除",
+        "quality": "adverse"
+      },
+      "plan_alt2": {
+        "label": "後續處置風險未解除",
         "quality": "adverse"
       }
     },
@@ -16389,7 +16515,8 @@ export const PUBLIC_CASES = [
         "新缺損代表原先解釋不足，需更新計畫。",
         "本案可走即時處理、補救與風險未解除等路徑；情境後果不代表真實發生機率。"
       ]
-    }
+    },
+    "vitalsMode": "narrative"
   },
   {
     "id": "b74",
@@ -16571,11 +16698,11 @@ export const PUBLIC_CASES = [
             "min": 5,
             "next": "done",
             "state": "handoffRisk",
-            "consequence": "部分安排已完成，但尚未充分回應新條件；團隊接續檢視，當班仍有未解決事項。",
-            "say": "部分安排已完成，但尚未充分回應新條件；團隊接續檢視，當班仍有未解決事項。",
+            "consequence": "後續安排採用了「只寫曾低血壓，其他讓下一班猜」。本段仍需重新檢視：缺少可執行醫囑與復評責任。團隊接續處理尚未解除的風險；先前已完成的評估與紀錄仍保留，不據此推定新增病情或永久損傷。",
+            "say": "後續安排採用了「只寫曾低血壓，其他讓下一班猜」。本段仍需重新檢視：缺少可執行醫囑與復評責任。團隊接續處理尚未解除的風險；先前已完成的評估與紀錄仍保留，不據此推定新增病情或永久損傷。",
             "skill": "handover",
             "why": "缺少可執行醫囑與復評責任。",
-            "outcome": "partial"
+            "outcome": "plan_alt1"
           },
           {
             "id": "alt2",
@@ -16584,11 +16711,11 @@ export const PUBLIC_CASES = [
             "min": 5,
             "next": "done",
             "state": "handoffRisk",
-            "consequence": "這條病程中低血壓反覆，給藥計畫在不同人之間說法不一致。 本段未能充分完成補救，已交由資深團隊接續處理，並保留尚未釐清的風險。",
-            "say": "這條病程中低血壓反覆，給藥計畫在不同人之間說法不一致。 本段未能充分完成補救，已交由資深團隊接續處理，並保留尚未釐清的風險。",
+            "consequence": "後續安排採用了「血壓回升後直接刪掉整段事件」。本段仍需重新檢視：病程與用藥反應仍需保留。團隊接續處理尚未解除的風險；先前已完成的評估與紀錄仍保留，不據此推定新增病情或永久損傷。",
+            "say": "後續安排採用了「血壓回升後直接刪掉整段事件」。本段仍需重新檢視：病程與用藥反應仍需保留。團隊接續處理尚未解除的風險；先前已完成的評估與紀錄仍保留，不據此推定新增病情或永久損傷。",
             "skill": "handover",
             "why": "病程與用藥反應仍需保留。",
-            "outcome": "adverse"
+            "outcome": "plan_alt2"
           }
         ]
       },
@@ -16649,8 +16776,9 @@ export const PUBLIC_CASES = [
     "results": {
       "planned": "交代低血壓時間、已調整內容、後續給藥與重評條件及負責者；完成本段評估與交接，後續仍需按團隊計畫追蹤。",
       "recovered": "立即核對實際用藥與循環反應，請團隊統一計畫並提升監測；已啟動補救並交接，先前未解決的風險仍需接續確認，不保證恢復。",
-      "partial": "部分安排已完成，但尚未充分回應新條件；團隊接續檢視，當班仍有未解決事項。",
-      "adverse": "這條病程中低血壓反覆，給藥計畫在不同人之間說法不一致。 本段未能充分完成補救，已交由資深團隊接續處理，並保留尚未釐清的風險。"
+      "adverse": "這條病程中低血壓反覆，給藥計畫在不同人之間說法不一致。 本段未能充分完成補救，已交由資深團隊接續處理，並保留尚未釐清的風險。",
+      "plan_alt1": "後續安排採用了「只寫曾低血壓，其他讓下一班猜」。本段仍需重新檢視：缺少可執行醫囑與復評責任。團隊接續處理尚未解除的風險；先前已完成的評估與紀錄仍保留，不據此推定新增病情或永久損傷。",
+      "plan_alt2": "後續安排採用了「血壓回升後直接刪掉整段事件」。本段仍需重新檢視：病程與用藥反應仍需保留。團隊接續處理尚未解除的風險；先前已完成的評估與紀錄仍保留，不據此推定新增病情或永久損傷。"
     },
     "outcomeMeta": {
       "planned": {
@@ -16661,12 +16789,16 @@ export const PUBLIC_CASES = [
         "label": "補救後仍需追蹤",
         "quality": "recovery"
       },
-      "partial": {
-        "label": "交接仍有缺口",
-        "quality": "adverse"
-      },
       "adverse": {
         "label": "不良病程／待辦升級",
+        "quality": "adverse"
+      },
+      "plan_alt1": {
+        "label": "後續處置風險未解除",
+        "quality": "adverse"
+      },
+      "plan_alt2": {
+        "label": "後續處置風險未解除",
         "quality": "adverse"
       }
     },
@@ -16698,7 +16830,8 @@ export const PUBLIC_CASES = [
         "先釐清暴露與反應，再修補用藥決策與責任缺口。",
         "本案可走即時處理、補救與風險未解除等路徑；情境後果不代表真實發生機率。"
       ]
-    }
+    },
+    "vitalsMode": "narrative"
   },
   {
     "id": "b75",
@@ -16880,11 +17013,11 @@ export const PUBLIC_CASES = [
             "min": 5,
             "next": "done",
             "state": "handoffRisk",
-            "consequence": "部分安排已完成，但尚未充分回應新條件；團隊接續檢視，當班仍有未解決事項。",
-            "say": "部分安排已完成，但尚未充分回應新條件；團隊接續檢視，當班仍有未解決事項。",
+            "consequence": "後續安排採用了「只追單次心肌指標，不看病人」。本段仍需重新檢視：趨勢與臨床表現仍重要。團隊接續處理尚未解除的風險；先前已完成的評估與紀錄仍保留，不據此推定新增病情或永久損傷。",
+            "say": "後續安排採用了「只追單次心肌指標，不看病人」。本段仍需重新檢視：趨勢與臨床表現仍重要。團隊接續處理尚未解除的風險；先前已完成的評估與紀錄仍保留，不據此推定新增病情或永久損傷。",
             "skill": "handover",
             "why": "趨勢與臨床表現仍重要。",
-            "outcome": "partial"
+            "outcome": "plan_alt1"
           },
           {
             "id": "alt2",
@@ -16893,11 +17026,11 @@ export const PUBLIC_CASES = [
             "min": 5,
             "next": "done",
             "state": "handoffRisk",
-            "consequence": "這條病程中呼吸困難與循環變化加重，原本的單系統解釋不足。 本段未能充分完成補救，已交由資深團隊接續處理，並保留尚未釐清的風險。",
-            "say": "這條病程中呼吸困難與循環變化加重，原本的單系統解釋不足。 本段未能充分完成補救，已交由資深團隊接續處理，並保留尚未釐清的風險。",
+            "consequence": "後續安排採用了「任何胸痛消失就停止循環監測」。本段仍需重新檢視：症狀改善不能單獨證明風險解除。團隊接續處理尚未解除的風險；先前已完成的評估與紀錄仍保留，不據此推定新增病情或永久損傷。",
+            "say": "後續安排採用了「任何胸痛消失就停止循環監測」。本段仍需重新檢視：症狀改善不能單獨證明風險解除。團隊接續處理尚未解除的風險；先前已完成的評估與紀錄仍保留，不據此推定新增病情或永久損傷。",
             "skill": "handover",
             "why": "症狀改善不能單獨證明風險解除。",
-            "outcome": "adverse"
+            "outcome": "plan_alt2"
           }
         ]
       },
@@ -16958,8 +17091,9 @@ export const PUBLIC_CASES = [
     "results": {
       "planned": "交代症狀、心臟與神經趨勢，按共同計畫追蹤並明確再評估條件；完成本段評估與交接，後續仍需按團隊計畫追蹤。",
       "recovered": "立即升級加護與跨科評估，重新衡量支持、檢查及出血風險；已啟動補救並交接，先前未解決的風險仍需接續確認，不保證恢復。",
-      "partial": "部分安排已完成，但尚未充分回應新條件；團隊接續檢視，當班仍有未解決事項。",
-      "adverse": "這條病程中呼吸困難與循環變化加重，原本的單系統解釋不足。 本段未能充分完成補救，已交由資深團隊接續處理，並保留尚未釐清的風險。"
+      "adverse": "這條病程中呼吸困難與循環變化加重，原本的單系統解釋不足。 本段未能充分完成補救，已交由資深團隊接續處理，並保留尚未釐清的風險。",
+      "plan_alt1": "後續安排採用了「只追單次心肌指標，不看病人」。本段仍需重新檢視：趨勢與臨床表現仍重要。團隊接續處理尚未解除的風險；先前已完成的評估與紀錄仍保留，不據此推定新增病情或永久損傷。",
+      "plan_alt2": "後續安排採用了「任何胸痛消失就停止循環監測」。本段仍需重新檢視：症狀改善不能單獨證明風險解除。團隊接續處理尚未解除的風險；先前已完成的評估與紀錄仍保留，不據此推定新增病情或永久損傷。"
     },
     "outcomeMeta": {
       "planned": {
@@ -16970,12 +17104,16 @@ export const PUBLIC_CASES = [
         "label": "補救後仍需追蹤",
         "quality": "recovery"
       },
-      "partial": {
-        "label": "交接仍有缺口",
-        "quality": "adverse"
-      },
       "adverse": {
         "label": "不良病程／待辦升級",
+        "quality": "adverse"
+      },
+      "plan_alt1": {
+        "label": "後續處置風險未解除",
+        "quality": "adverse"
+      },
+      "plan_alt2": {
+        "label": "後續處置風險未解除",
         "quality": "adverse"
       }
     },
@@ -17007,7 +17145,8 @@ export const PUBLIC_CASES = [
         "補救須同時處理心肺威脅與神經背景。",
         "本案可走即時處理、補救與風險未解除等路徑；情境後果不代表真實發生機率。"
       ]
-    }
+    },
+    "vitalsMode": "narrative"
   },
   {
     "id": "b76",
@@ -17203,11 +17342,11 @@ export const PUBLIC_CASES = [
             "min": 5,
             "next": "done",
             "state": "handoffRisk",
-            "consequence": "部分安排已完成，但尚未充分回應新條件；團隊接續檢視，當班仍有未解決事項。",
-            "say": "部分安排已完成，但尚未充分回應新條件；團隊接續檢視，當班仍有未解決事項。",
+            "consequence": "後續安排採用了「沒抽搐就完全取消 EEG 可能性」。本段仍需重新檢視：發作不一定有明顯動作。團隊接續處理尚未解除的風險；先前已完成的評估與紀錄仍保留，不據此推定新增病情或永久損傷。",
+            "say": "後續安排採用了「沒抽搐就完全取消 EEG 可能性」。本段仍需重新檢視：發作不一定有明顯動作。團隊接續處理尚未解除的風險；先前已完成的評估與紀錄仍保留，不據此推定新增病情或永久損傷。",
             "skill": "handover",
             "why": "發作不一定有明顯動作。",
-            "outcome": "partial"
+            "outcome": "plan_alt1"
           },
           {
             "id": "alt2",
@@ -17216,11 +17355,11 @@ export const PUBLIC_CASES = [
             "min": 5,
             "next": "done",
             "state": "handoffRisk",
-            "consequence": "這條病程中意識持續波動，沒有可靠的藥物與神經時間軸。 本段未能充分完成補救，已交由資深團隊接續處理，並保留尚未釐清的風險。",
-            "say": "這條病程中意識持續波動，沒有可靠的藥物與神經時間軸。 本段未能充分完成補救，已交由資深團隊接續處理，並保留尚未釐清的風險。",
+            "consequence": "後續安排採用了「只要有一張陰性影像就結束鑑別」。本段仍需重新檢視：仍未回基準時，陰性初步檢查不足以結案。團隊接續處理尚未解除的風險；先前已完成的評估與紀錄仍保留，不據此推定新增病情或永久損傷。",
+            "say": "後續安排採用了「只要有一張陰性影像就結束鑑別」。本段仍需重新檢視：仍未回基準時，陰性初步檢查不足以結案。團隊接續處理尚未解除的風險；先前已完成的評估與紀錄仍保留，不據此推定新增病情或永久損傷。",
             "skill": "handover",
             "why": "仍未回基準時，陰性初步檢查不足以結案。",
-            "outcome": "adverse"
+            "outcome": "plan_alt2"
           }
         ]
       },
@@ -17286,8 +17425,9 @@ export const PUBLIC_CASES = [
     "results": {
       "planned": "依持續疑慮與團隊討論 EEG、灌流或其他檢查，保持神經與循環監測；完成本段評估與交接，後續仍需按團隊計畫追蹤。",
       "recovered": "立即重整用藥與神經資料，升級團隊評估並針對未解釋部分安排檢查；已啟動補救並交接，先前未解決的風險仍需接續確認，不保證恢復。",
-      "partial": "部分安排已完成，但尚未充分回應新條件；團隊接續檢視，當班仍有未解決事項。",
-      "adverse": "這條病程中意識持續波動，沒有可靠的藥物與神經時間軸。 本段未能充分完成補救，已交由資深團隊接續處理，並保留尚未釐清的風險。"
+      "adverse": "這條病程中意識持續波動，沒有可靠的藥物與神經時間軸。 本段未能充分完成補救，已交由資深團隊接續處理，並保留尚未釐清的風險。",
+      "plan_alt1": "後續安排採用了「沒抽搐就完全取消 EEG 可能性」。本段仍需重新檢視：發作不一定有明顯動作。團隊接續處理尚未解除的風險；先前已完成的評估與紀錄仍保留，不據此推定新增病情或永久損傷。",
+      "plan_alt2": "後續安排採用了「只要有一張陰性影像就結束鑑別」。本段仍需重新檢視：仍未回基準時，陰性初步檢查不足以結案。團隊接續處理尚未解除的風險；先前已完成的評估與紀錄仍保留，不據此推定新增病情或永久損傷。"
     },
     "outcomeMeta": {
       "planned": {
@@ -17298,12 +17438,16 @@ export const PUBLIC_CASES = [
         "label": "補救後仍需追蹤",
         "quality": "recovery"
       },
-      "partial": {
-        "label": "交接仍有缺口",
-        "quality": "adverse"
-      },
       "adverse": {
         "label": "不良病程／待辦升級",
+        "quality": "adverse"
+      },
+      "plan_alt1": {
+        "label": "後續處置風險未解除",
+        "quality": "adverse"
+      },
+      "plan_alt2": {
+        "label": "後續處置風險未解除",
         "quality": "adverse"
       }
     },
@@ -17335,7 +17479,8 @@ export const PUBLIC_CASES = [
         "補救需要恢復可比較的資料並持續處理，而非再等一輪。",
         "本案可走即時處理、補救與風險未解除等路徑；情境後果不代表真實發生機率。"
       ]
-    }
+    },
+    "vitalsMode": "narrative"
   },
   {
     "id": "b77",
@@ -17517,11 +17662,11 @@ export const PUBLIC_CASES = [
             "min": 5,
             "next": "done",
             "state": "handoffRisk",
-            "consequence": "部分安排已完成，但尚未充分回應新條件；團隊接續檢視，當班仍有未解決事項。",
-            "say": "部分安排已完成，但尚未充分回應新條件；團隊接續檢視，當班仍有未解決事項。",
+            "consequence": "後續安排採用了「沒有高燒便取消所有後續觀察」。本段仍需重新檢視：結構性問題與早期感染可能尚無高燒。團隊接續處理尚未解除的風險；先前已完成的評估與紀錄仍保留，不據此推定新增病情或永久損傷。",
+            "say": "後續安排採用了「沒有高燒便取消所有後續觀察」。本段仍需重新檢視：結構性問題與早期感染可能尚無高燒。團隊接續處理尚未解除的風險；先前已完成的評估與紀錄仍保留，不據此推定新增病情或永久損傷。",
             "skill": "handover",
             "why": "結構性問題與早期感染可能尚無高燒。",
-            "outcome": "partial"
+            "outcome": "plan_alt1"
           },
           {
             "id": "alt2",
@@ -17530,11 +17675,11 @@ export const PUBLIC_CASES = [
             "min": 5,
             "next": "done",
             "state": "handoffRisk",
-            "consequence": "這條病程中滲液持續並開始出現更明顯頭痛與嗜睡。 本段未能充分完成補救，已交由資深團隊接續處理，並保留尚未釐清的風險。",
-            "say": "這條病程中滲液持續並開始出現更明顯頭痛與嗜睡。 本段未能充分完成補救，已交由資深團隊接續處理，並保留尚未釐清的風險。",
+            "consequence": "後續安排採用了「自行重放引流管以解決漏液」。本段仍需重新檢視：侵入處置需專科與適當環境，不由此情境自行決定。團隊接續處理尚未解除的風險；先前已完成的評估與紀錄仍保留，不據此推定新增病情或永久損傷。",
+            "say": "後續安排採用了「自行重放引流管以解決漏液」。本段仍需重新檢視：侵入處置需專科與適當環境，不由此情境自行決定。團隊接續處理尚未解除的風險；先前已完成的評估與紀錄仍保留，不據此推定新增病情或永久損傷。",
             "skill": "handover",
             "why": "侵入處置需專科與適當環境，不由此情境自行決定。",
-            "outcome": "adverse"
+            "outcome": "plan_alt2"
           }
         ]
       },
@@ -17595,8 +17740,9 @@ export const PUBLIC_CASES = [
     "results": {
       "planned": "記錄滲液與神經趨勢、處理與待檢查責任，出現變化立即回報；完成本段評估與交接，後續仍需按團隊計畫追蹤。",
       "recovered": "重新評估 ABC／神經與感染，立即升級神外檢視及安全監測；已啟動補救並交接，先前未解決的風險仍需接續確認，不保證恢復。",
-      "partial": "部分安排已完成，但尚未充分回應新條件；團隊接續檢視，當班仍有未解決事項。",
-      "adverse": "這條病程中滲液持續並開始出現更明顯頭痛與嗜睡。 本段未能充分完成補救，已交由資深團隊接續處理，並保留尚未釐清的風險。"
+      "adverse": "這條病程中滲液持續並開始出現更明顯頭痛與嗜睡。 本段未能充分完成補救，已交由資深團隊接續處理，並保留尚未釐清的風險。",
+      "plan_alt1": "後續安排採用了「沒有高燒便取消所有後續觀察」。本段仍需重新檢視：結構性問題與早期感染可能尚無高燒。團隊接續處理尚未解除的風險；先前已完成的評估與紀錄仍保留，不據此推定新增病情或永久損傷。",
+      "plan_alt2": "後續安排採用了「自行重放引流管以解決漏液」。本段仍需重新檢視：侵入處置需專科與適當環境，不由此情境自行決定。團隊接續處理尚未解除的風險；先前已完成的評估與紀錄仍保留，不據此推定新增病情或永久損傷。"
     },
     "outcomeMeta": {
       "planned": {
@@ -17607,12 +17753,16 @@ export const PUBLIC_CASES = [
         "label": "補救後仍需追蹤",
         "quality": "recovery"
       },
-      "partial": {
-        "label": "交接仍有缺口",
-        "quality": "adverse"
-      },
       "adverse": {
         "label": "不良病程／待辦升級",
+        "quality": "adverse"
+      },
+      "plan_alt1": {
+        "label": "後續處置風險未解除",
+        "quality": "adverse"
+      },
+      "plan_alt2": {
+        "label": "後續處置風險未解除",
         "quality": "adverse"
       }
     },
@@ -17644,7 +17794,8 @@ export const PUBLIC_CASES = [
         "新意識變化使情況更急迫，不能只反覆換敷料。",
         "本案可走即時處理、補救與風險未解除等路徑；情境後果不代表真實發生機率。"
       ]
-    }
+    },
+    "vitalsMode": "narrative"
   },
   {
     "id": "b78",
@@ -17826,11 +17977,11 @@ export const PUBLIC_CASES = [
             "min": 5,
             "next": "done",
             "state": "handoffRisk",
-            "consequence": "部分安排已完成，但尚未充分回應新條件；團隊接續檢視，當班仍有未解決事項。",
-            "say": "部分安排已完成，但尚未充分回應新條件；團隊接續檢視，當班仍有未解決事項。",
+            "consequence": "後續安排採用了「流量正常就不必再問頭痛」。本段仍需重新檢視：症狀與數字需一起追蹤。團隊接續處理尚未解除的風險；先前已完成的評估與紀錄仍保留，不據此推定新增病情或永久損傷。",
+            "say": "後續安排採用了「流量正常就不必再問頭痛」。本段仍需重新檢視：症狀與數字需一起追蹤。團隊接續處理尚未解除的風險；先前已完成的評估與紀錄仍保留，不據此推定新增病情或永久損傷。",
             "skill": "handover",
             "why": "症狀與數字需一起追蹤。",
-            "outcome": "partial"
+            "outcome": "plan_alt1"
           },
           {
             "id": "alt2",
@@ -17839,11 +17990,11 @@ export const PUBLIC_CASES = [
             "min": 5,
             "next": "done",
             "state": "handoffRisk",
-            "consequence": "這條病程中頭痛加劇，設備紀錄無法清楚重建移動與引流變化。 本段未能充分完成補救，已交由資深團隊接續處理，並保留尚未釐清的風險。",
-            "say": "這條病程中頭痛加劇，設備紀錄無法清楚重建移動與引流變化。 本段未能充分完成補救，已交由資深團隊接續處理，並保留尚未釐清的風險。",
+            "consequence": "後續安排採用了「只要曾引流多就直接宣布永久腦損傷」。本段仍需重新檢視：此資訊不足以做預後保證或定論。團隊接續處理尚未解除的風險；先前已完成的評估與紀錄仍保留，不據此推定新增病情或永久損傷。",
+            "say": "後續安排採用了「只要曾引流多就直接宣布永久腦損傷」。本段仍需重新檢視：此資訊不足以做預後保證或定論。團隊接續處理尚未解除的風險；先前已完成的評估與紀錄仍保留，不據此推定新增病情或永久損傷。",
             "skill": "handover",
             "why": "此資訊不足以做預後保證或定論。",
-            "outcome": "adverse"
+            "outcome": "plan_alt2"
           }
         ]
       },
@@ -17904,8 +18055,9 @@ export const PUBLIC_CASES = [
     "results": {
       "planned": "再評估神經與其他病因，依團隊安排監測或影像，不以流量恢復結案；完成本段評估與交接，後續仍需按團隊計畫追蹤。",
       "recovered": "立即重評病人並與受訓團隊重整醫囑、系統與事件時間，升級必要檢查；已啟動補救並交接，先前未解決的風險仍需接續確認，不保證恢復。",
-      "partial": "部分安排已完成，但尚未充分回應新條件；團隊接續檢視，當班仍有未解決事項。",
-      "adverse": "這條病程中頭痛加劇，設備紀錄無法清楚重建移動與引流變化。 本段未能充分完成補救，已交由資深團隊接續處理，並保留尚未釐清的風險。"
+      "adverse": "這條病程中頭痛加劇，設備紀錄無法清楚重建移動與引流變化。 本段未能充分完成補救，已交由資深團隊接續處理，並保留尚未釐清的風險。",
+      "plan_alt1": "後續安排採用了「流量正常就不必再問頭痛」。本段仍需重新檢視：症狀與數字需一起追蹤。團隊接續處理尚未解除的風險；先前已完成的評估與紀錄仍保留，不據此推定新增病情或永久損傷。",
+      "plan_alt2": "後續安排採用了「只要曾引流多就直接宣布永久腦損傷」。本段仍需重新檢視：此資訊不足以做預後保證或定論。團隊接續處理尚未解除的風險；先前已完成的評估與紀錄仍保留，不據此推定新增病情或永久損傷。"
     },
     "outcomeMeta": {
       "planned": {
@@ -17916,12 +18068,16 @@ export const PUBLIC_CASES = [
         "label": "補救後仍需追蹤",
         "quality": "recovery"
       },
-      "partial": {
-        "label": "交接仍有缺口",
-        "quality": "adverse"
-      },
       "adverse": {
         "label": "不良病程／待辦升級",
+        "quality": "adverse"
+      },
+      "plan_alt1": {
+        "label": "後續處置風險未解除",
+        "quality": "adverse"
+      },
+      "plan_alt2": {
+        "label": "後續處置風險未解除",
         "quality": "adverse"
       }
     },
@@ -17953,7 +18109,8 @@ export const PUBLIC_CASES = [
         "補救要恢復病人與設備的整體評估，而不是再自行調數字。",
         "本案可走即時處理、補救與風險未解除等路徑；情境後果不代表真實發生機率。"
       ]
-    }
+    },
+    "vitalsMode": "narrative"
   },
   {
     "id": "b79",
@@ -18135,11 +18292,11 @@ export const PUBLIC_CASES = [
             "min": 5,
             "next": "done",
             "state": "handoffRisk",
-            "consequence": "部分安排已完成，但尚未充分回應新條件；團隊接續檢視，當班仍有未解決事項。",
-            "say": "部分安排已完成，但尚未充分回應新條件；團隊接續檢視，當班仍有未解決事項。",
+            "consequence": "後續安排採用了「一份陰性血培養就排除分流感染」。本段仍需重新檢視：培養與病因需依檢體與臨床脈絡解讀。團隊接續處理尚未解除的風險；先前已完成的評估與紀錄仍保留，不據此推定新增病情或永久損傷。",
+            "say": "後續安排採用了「一份陰性血培養就排除分流感染」。本段仍需重新檢視：培養與病因需依檢體與臨床脈絡解讀。團隊接續處理尚未解除的風險；先前已完成的評估與紀錄仍保留，不據此推定新增病情或永久損傷。",
             "skill": "handover",
             "why": "培養與病因需依檢體與臨床脈絡解讀。",
-            "outcome": "partial"
+            "outcome": "plan_alt1"
           },
           {
             "id": "alt2",
@@ -18148,11 +18305,11 @@ export const PUBLIC_CASES = [
             "min": 5,
             "next": "done",
             "state": "handoffRisk",
-            "consequence": "這條病程中發燒與嗜睡持續，腹部疼痛沒有被完整評估。 本段未能充分完成補救，已交由資深團隊接續處理，並保留尚未釐清的風險。",
-            "say": "這條病程中發燒與嗜睡持續，腹部疼痛沒有被完整評估。 本段未能充分完成補救，已交由資深團隊接續處理，並保留尚未釐清的風險。",
+            "consequence": "後續安排採用了「自行以腹部按摩測試設備是否暢通」。本段仍需重新檢視：非標準測試不能取代專科評估。團隊接續處理尚未解除的風險；先前已完成的評估與紀錄仍保留，不據此推定新增病情或永久損傷。",
+            "say": "後續安排採用了「自行以腹部按摩測試設備是否暢通」。本段仍需重新檢視：非標準測試不能取代專科評估。團隊接續處理尚未解除的風險；先前已完成的評估與紀錄仍保留，不據此推定新增病情或永久損傷。",
             "skill": "handover",
             "why": "非標準測試不能取代專科評估。",
-            "outcome": "adverse"
+            "outcome": "plan_alt2"
           }
         ]
       },
@@ -18213,8 +18370,9 @@ export const PUBLIC_CASES = [
     "results": {
       "planned": "依專科安排合適影像與採檢，交代既有抗菌暴露、神經及循環趨勢；完成本段評估與交接，後續仍需按團隊計畫追蹤。",
       "recovered": "立即重評神經與敗血症風險，聯絡神外及相關團隊整合腹部／設備檢查；已啟動補救並交接，先前未解決的風險仍需接續確認，不保證恢復。",
-      "partial": "部分安排已完成，但尚未充分回應新條件；團隊接續檢視，當班仍有未解決事項。",
-      "adverse": "這條病程中發燒與嗜睡持續，腹部疼痛沒有被完整評估。 本段未能充分完成補救，已交由資深團隊接續處理，並保留尚未釐清的風險。"
+      "adverse": "這條病程中發燒與嗜睡持續，腹部疼痛沒有被完整評估。 本段未能充分完成補救，已交由資深團隊接續處理，並保留尚未釐清的風險。",
+      "plan_alt1": "後續安排採用了「一份陰性血培養就排除分流感染」。本段仍需重新檢視：培養與病因需依檢體與臨床脈絡解讀。團隊接續處理尚未解除的風險；先前已完成的評估與紀錄仍保留，不據此推定新增病情或永久損傷。",
+      "plan_alt2": "後續安排採用了「自行以腹部按摩測試設備是否暢通」。本段仍需重新檢視：非標準測試不能取代專科評估。團隊接續處理尚未解除的風險；先前已完成的評估與紀錄仍保留，不據此推定新增病情或永久損傷。"
     },
     "outcomeMeta": {
       "planned": {
@@ -18225,12 +18383,16 @@ export const PUBLIC_CASES = [
         "label": "補救後仍需追蹤",
         "quality": "recovery"
       },
-      "partial": {
-        "label": "交接仍有缺口",
-        "quality": "adverse"
-      },
       "adverse": {
         "label": "不良病程／待辦升級",
+        "quality": "adverse"
+      },
+      "plan_alt1": {
+        "label": "後續處置風險未解除",
+        "quality": "adverse"
+      },
+      "plan_alt2": {
+        "label": "後續處置風險未解除",
         "quality": "adverse"
       }
     },
@@ -18262,7 +18424,8 @@ export const PUBLIC_CASES = [
         "不能讓原先的單部位假設阻斷後續處理。",
         "本案可走即時處理、補救與風險未解除等路徑；情境後果不代表真實發生機率。"
       ]
-    }
+    },
+    "vitalsMode": "narrative"
   },
   {
     "id": "b80",
@@ -18458,11 +18621,11 @@ export const PUBLIC_CASES = [
             "min": 5,
             "next": "done",
             "state": "handoffRisk",
-            "consequence": "部分安排已完成，但尚未充分回應新條件；團隊接續檢視，當班仍有未解決事項。",
-            "say": "部分安排已完成，但尚未充分回應新條件；團隊接續檢視，當班仍有未解決事項。",
+            "consequence": "後續安排採用了「設定符合就停止所有追蹤」。本段仍需重新檢視：臨床症狀未解釋，不能單靠設備一項結案。團隊接續處理尚未解除的風險；先前已完成的評估與紀錄仍保留，不據此推定新增病情或永久損傷。",
+            "say": "後續安排採用了「設定符合就停止所有追蹤」。本段仍需重新檢視：臨床症狀未解釋，不能單靠設備一項結案。團隊接續處理尚未解除的風險；先前已完成的評估與紀錄仍保留，不據此推定新增病情或永久損傷。",
             "skill": "handover",
             "why": "臨床症狀未解釋，不能單靠設備一項結案。",
-            "outcome": "partial"
+            "outcome": "plan_alt1"
           },
           {
             "id": "alt2",
@@ -18471,11 +18634,11 @@ export const PUBLIC_CASES = [
             "min": 5,
             "next": "done",
             "state": "handoffRisk",
-            "consequence": "這條病程中頭痛持續，原始設定又因紀錄不全無法立即確認。 本段未能充分完成補救，已交由資深團隊接續處理，並保留尚未釐清的風險。",
-            "say": "這條病程中頭痛持續，原始設定又因紀錄不全無法立即確認。 本段未能充分完成補救，已交由資深團隊接續處理，並保留尚未釐清的風險。",
+            "consequence": "後續安排採用了「未立即改善就連續隨意調多次閥值」。本段仍需重新檢視：調整需專科策略與追蹤，不能用試錯取代評估。團隊接續處理尚未解除的風險；先前已完成的評估與紀錄仍保留，不據此推定新增病情或永久損傷。",
+            "say": "後續安排採用了「未立即改善就連續隨意調多次閥值」。本段仍需重新檢視：調整需專科策略與追蹤，不能用試錯取代評估。團隊接續處理尚未解除的風險；先前已完成的評估與紀錄仍保留，不據此推定新增病情或永久損傷。",
             "skill": "handover",
             "why": "調整需專科策略與追蹤，不能用試錯取代評估。",
-            "outcome": "adverse"
+            "outcome": "plan_alt2"
           }
         ]
       },
@@ -18541,8 +18704,9 @@ export const PUBLIC_CASES = [
     "results": {
       "planned": "延續神經與影像等鑑別，不把一次設定確認當成所有問題已排除；完成本段評估與交接，後續仍需按團隊計畫追蹤。",
       "recovered": "立即請設備與神外團隊核對可靠紀錄和型號，持續神經監測並評估其他病因；已啟動補救並交接，先前未解決的風險仍需接續確認，不保證恢復。",
-      "partial": "部分安排已完成，但尚未充分回應新條件；團隊接續檢視，當班仍有未解決事項。",
-      "adverse": "這條病程中頭痛持續，原始設定又因紀錄不全無法立即確認。 本段未能充分完成補救，已交由資深團隊接續處理，並保留尚未釐清的風險。"
+      "adverse": "這條病程中頭痛持續，原始設定又因紀錄不全無法立即確認。 本段未能充分完成補救，已交由資深團隊接續處理，並保留尚未釐清的風險。",
+      "plan_alt1": "後續安排採用了「設定符合就停止所有追蹤」。本段仍需重新檢視：臨床症狀未解釋，不能單靠設備一項結案。團隊接續處理尚未解除的風險；先前已完成的評估與紀錄仍保留，不據此推定新增病情或永久損傷。",
+      "plan_alt2": "後續安排採用了「未立即改善就連續隨意調多次閥值」。本段仍需重新檢視：調整需專科策略與追蹤，不能用試錯取代評估。團隊接續處理尚未解除的風險；先前已完成的評估與紀錄仍保留，不據此推定新增病情或永久損傷。"
     },
     "outcomeMeta": {
       "planned": {
@@ -18553,12 +18717,16 @@ export const PUBLIC_CASES = [
         "label": "補救後仍需追蹤",
         "quality": "recovery"
       },
-      "partial": {
-        "label": "交接仍有缺口",
-        "quality": "adverse"
-      },
       "adverse": {
         "label": "不良病程／待辦升級",
+        "quality": "adverse"
+      },
+      "plan_alt1": {
+        "label": "後續處置風險未解除",
+        "quality": "adverse"
+      },
+      "plan_alt2": {
+        "label": "後續處置風險未解除",
         "quality": "adverse"
       }
     },
@@ -18590,7 +18758,8 @@ export const PUBLIC_CASES = [
         "補救需建立可信設定與臨床基準，不再增加未記錄的調整。",
         "本案可走即時處理、補救與風險未解除等路徑；情境後果不代表真實發生機率。"
       ]
-    }
+    },
+    "vitalsMode": "narrative"
   },
   {
     "id": "b81",
@@ -18772,11 +18941,11 @@ export const PUBLIC_CASES = [
             "min": 5,
             "next": "done",
             "state": "handoffRisk",
-            "consequence": "部分安排已完成，但尚未充分回應新條件；團隊接續檢視，當班仍有未解決事項。",
-            "say": "部分安排已完成，但尚未充分回應新條件；團隊接續檢視，當班仍有未解決事項。",
+            "consequence": "後續安排採用了「只要病灶被稱為慢性就取消急性評估」。本段仍需重新檢視：名稱不能取代當下症狀與占位風險判斷。團隊接續處理尚未解除的風險；先前已完成的評估與紀錄仍保留，不據此推定新增病情或永久損傷。",
+            "say": "後續安排採用了「只要病灶被稱為慢性就取消急性評估」。本段仍需重新檢視：名稱不能取代當下症狀與占位風險判斷。團隊接續處理尚未解除的風險；先前已完成的評估與紀錄仍保留，不據此推定新增病情或永久損傷。",
             "skill": "handover",
             "why": "名稱不能取代當下症狀與占位風險判斷。",
-            "outcome": "partial"
+            "outcome": "plan_alt1"
           },
           {
             "id": "alt2",
@@ -18785,11 +18954,11 @@ export const PUBLIC_CASES = [
             "min": 5,
             "next": "done",
             "state": "handoffRisk",
-            "consequence": "這條病程中走路更差並開始嗜睡，原有單一解釋無法涵蓋變化。 本段未能充分完成補救，已交由資深團隊接續處理，並保留尚未釐清的風險。",
-            "say": "這條病程中走路更差並開始嗜睡，原有單一解釋無法涵蓋變化。 本段未能充分完成補救，已交由資深團隊接續處理，並保留尚未釐清的風險。",
+            "consequence": "後續安排採用了「家屬覺得有改善就自行恢復所有舊藥」。本段仍需重新檢視：用藥恢復須由團隊評估最新風險。團隊接續處理尚未解除的風險；先前已完成的評估與紀錄仍保留，不據此推定新增病情或永久損傷。",
+            "say": "後續安排採用了「家屬覺得有改善就自行恢復所有舊藥」。本段仍需重新檢視：用藥恢復須由團隊評估最新風險。團隊接續處理尚未解除的風險；先前已完成的評估與紀錄仍保留，不據此推定新增病情或永久損傷。",
             "skill": "handover",
             "why": "用藥恢復須由團隊評估最新風險。",
-            "outcome": "adverse"
+            "outcome": "plan_alt2"
           }
         ]
       },
@@ -18850,8 +19019,9 @@ export const PUBLIC_CASES = [
     "results": {
       "planned": "結合症狀、影像、抗栓與設定，由專科討論處置及追蹤；完成本段評估與交接，後續仍需按團隊計畫追蹤。",
       "recovered": "立即重評新神經缺損及 ABC，通知神外整合影像、外傷和用藥資料；已啟動補救並交接，先前未解決的風險仍需接續確認，不保證恢復。",
-      "partial": "部分安排已完成，但尚未充分回應新條件；團隊接續檢視，當班仍有未解決事項。",
-      "adverse": "這條病程中走路更差並開始嗜睡，原有單一解釋無法涵蓋變化。 本段未能充分完成補救，已交由資深團隊接續處理，並保留尚未釐清的風險。"
+      "adverse": "這條病程中走路更差並開始嗜睡，原有單一解釋無法涵蓋變化。 本段未能充分完成補救，已交由資深團隊接續處理，並保留尚未釐清的風險。",
+      "plan_alt1": "後續安排採用了「只要病灶被稱為慢性就取消急性評估」。本段仍需重新檢視：名稱不能取代當下症狀與占位風險判斷。團隊接續處理尚未解除的風險；先前已完成的評估與紀錄仍保留，不據此推定新增病情或永久損傷。",
+      "plan_alt2": "後續安排採用了「家屬覺得有改善就自行恢復所有舊藥」。本段仍需重新檢視：用藥恢復須由團隊評估最新風險。團隊接續處理尚未解除的風險；先前已完成的評估與紀錄仍保留，不據此推定新增病情或永久損傷。"
     },
     "outcomeMeta": {
       "planned": {
@@ -18862,12 +19032,16 @@ export const PUBLIC_CASES = [
         "label": "補救後仍需追蹤",
         "quality": "recovery"
       },
-      "partial": {
-        "label": "交接仍有缺口",
-        "quality": "adverse"
-      },
       "adverse": {
         "label": "不良病程／待辦升級",
+        "quality": "adverse"
+      },
+      "plan_alt1": {
+        "label": "後續處置風險未解除",
+        "quality": "adverse"
+      },
+      "plan_alt2": {
+        "label": "後續處置風險未解除",
         "quality": "adverse"
       }
     },
@@ -18899,7 +19073,8 @@ export const PUBLIC_CASES = [
         "需要重新建立當下病況，而不是只調整既有疾病標籤。",
         "本案可走即時處理、補救與風險未解除等路徑；情境後果不代表真實發生機率。"
       ]
-    }
+    },
+    "vitalsMode": "narrative"
   },
   {
     "id": "b82",
@@ -19081,11 +19256,11 @@ export const PUBLIC_CASES = [
             "min": 5,
             "next": "done",
             "state": "handoffRisk",
-            "consequence": "部分安排已完成，但尚未充分回應新條件；團隊接續檢視，當班仍有未解決事項。",
-            "say": "部分安排已完成，但尚未充分回應新條件；團隊接續檢視，當班仍有未解決事項。",
+            "consequence": "後續安排採用了「為了滿足家屬直接承諾手術能恢復」。本段仍需重新檢視：目前資料不足以保證。團隊接續處理尚未解除的風險；先前已完成的評估與紀錄仍保留，不據此推定新增病情或永久損傷。",
+            "say": "後續安排採用了「為了滿足家屬直接承諾手術能恢復」。本段仍需重新檢視：目前資料不足以保證。團隊接續處理尚未解除的風險；先前已完成的評估與紀錄仍保留，不據此推定新增病情或永久損傷。",
             "skill": "handover",
             "why": "目前資料不足以保證。",
-            "outcome": "partial"
+            "outcome": "plan_alt1"
           },
           {
             "id": "alt2",
@@ -19094,11 +19269,11 @@ export const PUBLIC_CASES = [
             "min": 5,
             "next": "done",
             "state": "handoffRisk",
-            "consequence": "這條病程中評估方式持續不一致，團隊無法判斷是否有真實功能變化。 本段未能充分完成補救，已交由資深團隊接續處理，並保留尚未釐清的風險。",
-            "say": "這條病程中評估方式持續不一致，團隊無法判斷是否有真實功能變化。 本段未能充分完成補救，已交由資深團隊接續處理，並保留尚未釐清的風險。",
+            "consequence": "後續安排採用了「只挑最好的一次走路成績，其他不記」。本段仍需重新檢視：選擇性紀錄會扭曲效益判斷。團隊接續處理尚未解除的風險；先前已完成的評估與紀錄仍保留，不據此推定新增病情或永久損傷。",
+            "say": "後續安排採用了「只挑最好的一次走路成績，其他不記」。本段仍需重新檢視：選擇性紀錄會扭曲效益判斷。團隊接續處理尚未解除的風險；先前已完成的評估與紀錄仍保留，不據此推定新增病情或永久損傷。",
             "skill": "handover",
             "why": "選擇性紀錄會扭曲效益判斷。",
-            "outcome": "adverse"
+            "outcome": "plan_alt2"
           }
         ]
       },
@@ -19159,8 +19334,9 @@ export const PUBLIC_CASES = [
     "results": {
       "planned": "解釋測試限制，整合影像與共病及功能目標決定下一步；完成本段評估與交接，後續仍需按團隊計畫追蹤。",
       "recovered": "重新建立可比較的功能資料與時點，向團隊明確說明限制，再討論適當後續；已啟動補救並交接，先前未解決的風險仍需接續確認，不保證恢復。",
-      "partial": "部分安排已完成，但尚未充分回應新條件；團隊接續檢視，當班仍有未解決事項。",
-      "adverse": "這條病程中評估方式持續不一致，團隊無法判斷是否有真實功能變化。 本段未能充分完成補救，已交由資深團隊接續處理，並保留尚未釐清的風險。"
+      "adverse": "這條病程中評估方式持續不一致，團隊無法判斷是否有真實功能變化。 本段未能充分完成補救，已交由資深團隊接續處理，並保留尚未釐清的風險。",
+      "plan_alt1": "後續安排採用了「為了滿足家屬直接承諾手術能恢復」。本段仍需重新檢視：目前資料不足以保證。團隊接續處理尚未解除的風險；先前已完成的評估與紀錄仍保留，不據此推定新增病情或永久損傷。",
+      "plan_alt2": "後續安排採用了「只挑最好的一次走路成績，其他不記」。本段仍需重新檢視：選擇性紀錄會扭曲效益判斷。團隊接續處理尚未解除的風險；先前已完成的評估與紀錄仍保留，不據此推定新增病情或永久損傷。"
     },
     "outcomeMeta": {
       "planned": {
@@ -19171,12 +19347,16 @@ export const PUBLIC_CASES = [
         "label": "補救後仍需追蹤",
         "quality": "recovery"
       },
-      "partial": {
-        "label": "交接仍有缺口",
-        "quality": "adverse"
-      },
       "adverse": {
         "label": "不良病程／待辦升級",
+        "quality": "adverse"
+      },
+      "plan_alt1": {
+        "label": "後續處置風險未解除",
+        "quality": "adverse"
+      },
+      "plan_alt2": {
+        "label": "後續處置風險未解除",
         "quality": "adverse"
       }
     },
@@ -19208,7 +19388,8 @@ export const PUBLIC_CASES = [
         "補救是修復資料品質，不是挑選符合期待的答案。",
         "本案可走即時處理、補救與風險未解除等路徑；情境後果不代表真實發生機率。"
       ]
-    }
+    },
+    "vitalsMode": "narrative"
   },
   {
     "id": "b83",
@@ -19390,11 +19571,11 @@ export const PUBLIC_CASES = [
             "min": 5,
             "next": "done",
             "state": "handoffRisk",
-            "consequence": "部分安排已完成，但尚未充分回應新條件；團隊接續檢視，當班仍有未解決事項。",
-            "say": "部分安排已完成，但尚未充分回應新條件；團隊接續檢視，當班仍有未解決事項。",
+            "consequence": "後續安排採用了「只寫腰穿後頭痛」。本段仍需重新檢視：會掩蓋最重要的新變化。團隊接續處理尚未解除的風險；先前已完成的評估與紀錄仍保留，不據此推定新增病情或永久損傷。",
+            "say": "後續安排採用了「只寫腰穿後頭痛」。本段仍需重新檢視：會掩蓋最重要的新變化。團隊接續處理尚未解除的風險；先前已完成的評估與紀錄仍保留，不據此推定新增病情或永久損傷。",
             "skill": "handover",
             "why": "會掩蓋最重要的新變化。",
-            "outcome": "partial"
+            "outcome": "plan_alt1"
           },
           {
             "id": "alt2",
@@ -19403,11 +19584,11 @@ export const PUBLIC_CASES = [
             "min": 5,
             "next": "done",
             "state": "handoffRisk",
-            "consequence": "這條病程中無力持續，頭痛也不再依原姿勢模式變動。 本段未能充分完成補救，已交由資深團隊接續處理，並保留尚未釐清的風險。",
-            "say": "這條病程中無力持續，頭痛也不再依原姿勢模式變動。 本段未能充分完成補救，已交由資深團隊接續處理，並保留尚未釐清的風險。",
+            "consequence": "後續安排採用了「等所有檢查定論才交班」。本段仍需重新檢視：未定論時更需清楚承接。團隊接續處理尚未解除的風險；先前已完成的評估與紀錄仍保留，不據此推定新增病情或永久損傷。",
+            "say": "後續安排採用了「等所有檢查定論才交班」。本段仍需重新檢視：未定論時更需清楚承接。團隊接續處理尚未解除的風險；先前已完成的評估與紀錄仍保留，不據此推定新增病情或永久損傷。",
             "skill": "handover",
             "why": "未定論時更需清楚承接。",
-            "outcome": "adverse"
+            "outcome": "plan_alt2"
           }
         ]
       },
@@ -19468,8 +19649,9 @@ export const PUBLIC_CASES = [
     "results": {
       "planned": "交代頭痛原型、何時轉變、新缺損與採取措施及待辦；完成本段評估與交接，後續仍需按團隊計畫追蹤。",
       "recovered": "立即把新病況升級評估並通知相關團隊，不繼續單一 PDPH 路徑；已啟動補救並交接，先前未解決的風險仍需接續確認，不保證恢復。",
-      "partial": "部分安排已完成，但尚未充分回應新條件；團隊接續檢視，當班仍有未解決事項。",
-      "adverse": "這條病程中無力持續，頭痛也不再依原姿勢模式變動。 本段未能充分完成補救，已交由資深團隊接續處理，並保留尚未釐清的風險。"
+      "adverse": "這條病程中無力持續，頭痛也不再依原姿勢模式變動。 本段未能充分完成補救，已交由資深團隊接續處理，並保留尚未釐清的風險。",
+      "plan_alt1": "後續安排採用了「只寫腰穿後頭痛」。本段仍需重新檢視：會掩蓋最重要的新變化。團隊接續處理尚未解除的風險；先前已完成的評估與紀錄仍保留，不據此推定新增病情或永久損傷。",
+      "plan_alt2": "後續安排採用了「等所有檢查定論才交班」。本段仍需重新檢視：未定論時更需清楚承接。團隊接續處理尚未解除的風險；先前已完成的評估與紀錄仍保留，不據此推定新增病情或永久損傷。"
     },
     "outcomeMeta": {
       "planned": {
@@ -19480,12 +19662,16 @@ export const PUBLIC_CASES = [
         "label": "補救後仍需追蹤",
         "quality": "recovery"
       },
-      "partial": {
-        "label": "交接仍有缺口",
-        "quality": "adverse"
-      },
       "adverse": {
         "label": "不良病程／待辦升級",
+        "quality": "adverse"
+      },
+      "plan_alt1": {
+        "label": "後續處置風險未解除",
+        "quality": "adverse"
+      },
+      "plan_alt2": {
+        "label": "後續處置風險未解除",
         "quality": "adverse"
       }
     },
@@ -19517,7 +19703,8 @@ export const PUBLIC_CASES = [
         "資料已不符合單純原假設，需更新決策。",
         "本案可走即時處理、補救與風險未解除等路徑；情境後果不代表真實發生機率。"
       ]
-    }
+    },
+    "vitalsMode": "narrative"
   },
   {
     "id": "b84",
@@ -19727,11 +19914,11 @@ export const PUBLIC_CASES = [
             "min": 5,
             "next": "done",
             "state": "handoffRisk",
-            "consequence": "部分安排已完成，但尚未充分回應新條件；團隊接續檢視，當班仍有未解決事項。",
-            "say": "部分安排已完成，但尚未充分回應新條件；團隊接續檢視，當班仍有未解決事項。",
+            "consequence": "後續安排採用了「沒有抽搐就排除所有 seizure 可能」。本段仍需重新檢視：臨床動作不是唯一判準。團隊接續處理尚未解除的風險；先前已完成的評估與紀錄仍保留，不據此推定新增病情或永久損傷。",
+            "say": "後續安排採用了「沒有抽搐就排除所有 seizure 可能」。本段仍需重新檢視：臨床動作不是唯一判準。團隊接續處理尚未解除的風險；先前已完成的評估與紀錄仍保留，不據此推定新增病情或永久損傷。",
             "skill": "handover",
             "why": "臨床動作不是唯一判準。",
-            "outcome": "partial"
+            "outcome": "plan_alt1"
           },
           {
             "id": "alt2",
@@ -19740,11 +19927,11 @@ export const PUBLIC_CASES = [
             "min": 5,
             "next": "done",
             "state": "handoffRisk",
-            "consequence": "這條病程中手部缺損擴大，先前未記錄可靠基準與時點。 本段未能充分完成補救，已交由資深團隊接續處理，並保留尚未釐清的風險。",
-            "say": "這條病程中手部缺損擴大，先前未記錄可靠基準與時點。 本段未能充分完成補救，已交由資深團隊接續處理，並保留尚未釐清的風險。",
+            "consequence": "後續安排採用了「波動就代表不是結構問題，停止影像討論」。本段仍需重新檢視：波動無法單獨排除結構或血流病因。團隊接續處理尚未解除的風險；先前已完成的評估與紀錄仍保留，不據此推定新增病情或永久損傷。",
+            "say": "後續安排採用了「波動就代表不是結構問題，停止影像討論」。本段仍需重新檢視：波動無法單獨排除結構或血流病因。團隊接續處理尚未解除的風險；先前已完成的評估與紀錄仍保留，不據此推定新增病情或永久損傷。",
             "skill": "handover",
             "why": "波動無法單獨排除結構或血流病因。",
-            "outcome": "adverse"
+            "outcome": "plan_alt2"
           }
         ]
       },
@@ -19815,8 +20002,9 @@ export const PUBLIC_CASES = [
     "results": {
       "planned": "依疑慮安排 EEG 或其他影像評估，記錄波動與藥物時間；完成本段評估與交接，後續仍需按團隊計畫追蹤。",
       "recovered": "重新完整定位並升級手術團隊評估，整理程序、用藥與神經時間軸；已啟動補救並交接，先前未解決的風險仍需接續確認，不保證恢復。",
-      "partial": "部分安排已完成，但尚未充分回應新條件；團隊接續檢視，當班仍有未解決事項。",
-      "adverse": "這條病程中手部缺損擴大，先前未記錄可靠基準與時點。 本段未能充分完成補救，已交由資深團隊接續處理，並保留尚未釐清的風險。"
+      "adverse": "這條病程中手部缺損擴大，先前未記錄可靠基準與時點。 本段未能充分完成補救，已交由資深團隊接續處理，並保留尚未釐清的風險。",
+      "plan_alt1": "後續安排採用了「沒有抽搐就排除所有 seizure 可能」。本段仍需重新檢視：臨床動作不是唯一判準。團隊接續處理尚未解除的風險；先前已完成的評估與紀錄仍保留，不據此推定新增病情或永久損傷。",
+      "plan_alt2": "後續安排採用了「波動就代表不是結構問題，停止影像討論」。本段仍需重新檢視：波動無法單獨排除結構或血流病因。團隊接續處理尚未解除的風險；先前已完成的評估與紀錄仍保留，不據此推定新增病情或永久損傷。"
     },
     "outcomeMeta": {
       "planned": {
@@ -19827,12 +20015,16 @@ export const PUBLIC_CASES = [
         "label": "補救後仍需追蹤",
         "quality": "recovery"
       },
-      "partial": {
-        "label": "交接仍有缺口",
-        "quality": "adverse"
-      },
       "adverse": {
         "label": "不良病程／待辦升級",
+        "quality": "adverse"
+      },
+      "plan_alt1": {
+        "label": "後續處置風險未解除",
+        "quality": "adverse"
+      },
+      "plan_alt2": {
+        "label": "後續處置風險未解除",
         "quality": "adverse"
       }
     },
@@ -19864,7 +20056,8 @@ export const PUBLIC_CASES = [
         "補救需要當下評估與可信資訊，不只重看那張陰性 CT。",
         "本案可走即時處理、補救與風險未解除等路徑；情境後果不代表真實發生機率。"
       ]
-    }
+    },
+    "vitalsMode": "narrative"
   },
   {
     "id": "b85",
@@ -20005,8 +20198,8 @@ export const PUBLIC_CASES = [
             "min": 5,
             "next": "rescue",
             "state": "changed",
-            "consequence": "後續回報：病人持續臥床，接班者發現數天都沒有復評預防計畫。",
-            "say": "後續回報：病人持續臥床，接班者發現數天都沒有復評預防計畫。",
+            "consequence": "後續回報：病人持續臥床，核對既往紀錄時才發現，入夜前已連續數日缺少復評預防計畫。",
+            "say": "後續回報：病人持續臥床，核對既往紀錄時才發現，入夜前已連續數日缺少復評預防計畫。",
             "skill": "assessment",
             "why": "會使暫時策略失去復評機會。"
           },
@@ -20017,8 +20210,8 @@ export const PUBLIC_CASES = [
             "min": 5,
             "next": "rescue",
             "state": "changed",
-            "consequence": "採取這個方向後，後續回報：病人持續臥床，接班者發現數天都沒有復評預防計畫。",
-            "say": "採取這個方向後，後續回報：病人持續臥床，接班者發現數天都沒有復評預防計畫。",
+            "consequence": "採取這個方向後，後續回報：病人持續臥床，核對既往紀錄時才發現，入夜前已連續數日缺少復評預防計畫。",
+            "say": "採取這個方向後，後續回報：病人持續臥床，核對既往紀錄時才發現，入夜前已連續數日缺少復評預防計畫。",
             "skill": "assessment",
             "why": "神外術後出血風險需專科個別判斷。"
           }
@@ -20060,11 +20253,11 @@ export const PUBLIC_CASES = [
             "min": 5,
             "next": "done",
             "state": "handoffRisk",
-            "consequence": "部分安排已完成，但尚未充分回應新條件；團隊接續檢視，當班仍有未解決事項。",
-            "say": "部分安排已完成，但尚未充分回應新條件；團隊接續檢視，當班仍有未解決事項。",
+            "consequence": "後續安排採用了「只寫避免抗凝，其他省略」。本段仍需重新檢視：可能被誤解為無限期禁用。團隊接續處理尚未解除的風險；先前已完成的評估與紀錄仍保留，不據此推定新增病情或永久損傷。",
+            "say": "後續安排採用了「只寫避免抗凝，其他省略」。本段仍需重新檢視：可能被誤解為無限期禁用。團隊接續處理尚未解除的風險；先前已完成的評估與紀錄仍保留，不據此推定新增病情或永久損傷。",
             "skill": "handover",
             "why": "可能被誤解為無限期禁用。",
-            "outcome": "partial"
+            "outcome": "plan_alt1"
           },
           {
             "id": "alt2",
@@ -20073,17 +20266,17 @@ export const PUBLIC_CASES = [
             "min": 5,
             "next": "done",
             "state": "handoffRisk",
-            "consequence": "這條病程中病人持續臥床，接班者發現數天都沒有復評預防計畫。 本段未能充分完成補救，已交由資深團隊接續處理，並保留尚未釐清的風險。",
-            "say": "這條病程中病人持續臥床，接班者發現數天都沒有復評預防計畫。 本段未能充分完成補救，已交由資深團隊接續處理，並保留尚未釐清的風險。",
+            "consequence": "後續安排採用了「以一次沒有腿腫判定不需後續預防」。本段仍需重新檢視：沒有症狀不代表未來風險不存在。團隊接續處理尚未解除的風險；先前已完成的評估與紀錄仍保留，不據此推定新增病情或永久損傷。",
+            "say": "後續安排採用了「以一次沒有腿腫判定不需後續預防」。本段仍需重新檢視：沒有症狀不代表未來風險不存在。團隊接續處理尚未解除的風險；先前已完成的評估與紀錄仍保留，不據此推定新增病情或永久損傷。",
             "skill": "handover",
             "why": "沒有症狀不代表未來風險不存在。",
-            "outcome": "adverse"
+            "outcome": "plan_alt2"
           }
         ]
       },
       "rescue": {
         "label": "病程改變後的補救",
-        "ask": "這條病程中病人持續臥床，接班者發現數天都沒有復評預防計畫。 此時怎麼調整？",
+        "ask": "這條病程中病人持續臥床，核對既往紀錄時才發現，入夜前已連續數日缺少復評預防計畫。 此時怎麼調整？",
         "rationale": "補救要檢查現況並修復流程，而非只補寫一個時間。",
         "references": [
           {
@@ -20117,8 +20310,8 @@ export const PUBLIC_CASES = [
             "min": 5,
             "next": "done",
             "state": "handoffRisk",
-            "consequence": "這條病程中病人持續臥床，接班者發現數天都沒有復評預防計畫。 本段未能充分完成補救，已交由資深團隊接續處理，並保留尚未釐清的風險。",
-            "say": "這條病程中病人持續臥床，接班者發現數天都沒有復評預防計畫。 本段未能充分完成補救，已交由資深團隊接續處理，並保留尚未釐清的風險。",
+            "consequence": "這條病程中病人持續臥床，核對既往紀錄時才發現，入夜前已連續數日缺少復評預防計畫。 本段未能充分完成補救，已交由資深團隊接續處理，並保留尚未釐清的風險。",
+            "say": "這條病程中病人持續臥床，核對既往紀錄時才發現，入夜前已連續數日缺少復評預防計畫。 本段未能充分完成補救，已交由資深團隊接續處理，並保留尚未釐清的風險。",
             "skill": "handover",
             "why": "新資訊已顯示原方向不足，應重評並及時回應，而不是只等例行資料。",
             "outcome": "adverse"
@@ -20130,8 +20323,8 @@ export const PUBLIC_CASES = [
             "min": 5,
             "next": "done",
             "state": "handoffRisk",
-            "consequence": "這條病程中病人持續臥床，接班者發現數天都沒有復評預防計畫。 本段未能充分完成補救，已交由資深團隊接續處理，並保留尚未釐清的風險。",
-            "say": "這條病程中病人持續臥床，接班者發現數天都沒有復評預防計畫。 本段未能充分完成補救，已交由資深團隊接續處理，並保留尚未釐清的風險。",
+            "consequence": "這條病程中病人持續臥床，核對既往紀錄時才發現，入夜前已連續數日缺少復評預防計畫。 本段未能充分完成補救，已交由資深團隊接續處理，並保留尚未釐清的風險。",
+            "say": "這條病程中病人持續臥床，核對既往紀錄時才發現，入夜前已連續數日缺少復評預防計畫。 本段未能充分完成補救，已交由資深團隊接續處理，並保留尚未釐清的風險。",
             "skill": "handover",
             "why": "原安排不一定回答當下新增風險；需要先重估優先順序，不能被原計畫綁住。",
             "outcome": "adverse"
@@ -20143,8 +20336,9 @@ export const PUBLIC_CASES = [
     "results": {
       "planned": "說清楚暫緩條件、目前可行措施與下次檢視者及時間；完成本段評估與交接，後續仍需按團隊計畫追蹤。",
       "recovered": "立即核對現在是否有 VTE 症狀與出血狀態，請團隊重新制定措施與追蹤；已啟動補救並交接，先前未解決的風險仍需接續確認，不保證恢復。",
-      "partial": "部分安排已完成，但尚未充分回應新條件；團隊接續檢視，當班仍有未解決事項。",
-      "adverse": "這條病程中病人持續臥床，接班者發現數天都沒有復評預防計畫。 本段未能充分完成補救，已交由資深團隊接續處理，並保留尚未釐清的風險。"
+      "adverse": "這條病程中病人持續臥床，核對既往紀錄時才發現，入夜前已連續數日缺少復評預防計畫。 本段未能充分完成補救，已交由資深團隊接續處理，並保留尚未釐清的風險。",
+      "plan_alt1": "後續安排採用了「只寫避免抗凝，其他省略」。本段仍需重新檢視：可能被誤解為無限期禁用。團隊接續處理尚未解除的風險；先前已完成的評估與紀錄仍保留，不據此推定新增病情或永久損傷。",
+      "plan_alt2": "後續安排採用了「以一次沒有腿腫判定不需後續預防」。本段仍需重新檢視：沒有症狀不代表未來風險不存在。團隊接續處理尚未解除的風險；先前已完成的評估與紀錄仍保留，不據此推定新增病情或永久損傷。"
     },
     "outcomeMeta": {
       "planned": {
@@ -20155,12 +20349,16 @@ export const PUBLIC_CASES = [
         "label": "補救後仍需追蹤",
         "quality": "recovery"
       },
-      "partial": {
-        "label": "交接仍有缺口",
-        "quality": "adverse"
-      },
       "adverse": {
         "label": "不良病程／待辦升級",
+        "quality": "adverse"
+      },
+      "plan_alt1": {
+        "label": "後續處置風險未解除",
+        "quality": "adverse"
+      },
+      "plan_alt2": {
+        "label": "後續處置風險未解除",
         "quality": "adverse"
       }
     },
@@ -20192,7 +20390,8 @@ export const PUBLIC_CASES = [
         "補救要檢查現況並修復流程，而非只補寫一個時間。",
         "本案可走即時處理、補救與風險未解除等路徑；情境後果不代表真實發生機率。"
       ]
-    }
+    },
+    "vitalsMode": "narrative"
   },
   {
     "id": "b86",
@@ -20388,11 +20587,11 @@ export const PUBLIC_CASES = [
             "min": 5,
             "next": "done",
             "state": "handoffRisk",
-            "consequence": "部分安排已完成，但尚未充分回應新條件；團隊接續檢視，當班仍有未解決事項。",
-            "say": "部分安排已完成，但尚未充分回應新條件；團隊接續檢視，當班仍有未解決事項。",
+            "consequence": "後續安排採用了「沒有再全身抽就不必問嗜睡或步態」。本段仍需重新檢視：可能漏掉藥物相關問題。團隊接續處理尚未解除的風險；先前已完成的評估與紀錄仍保留，不據此推定新增病情或永久損傷。",
+            "say": "後續安排採用了「沒有再全身抽就不必問嗜睡或步態」。本段仍需重新檢視：可能漏掉藥物相關問題。團隊接續處理尚未解除的風險；先前已完成的評估與紀錄仍保留，不據此推定新增病情或永久損傷。",
             "skill": "handover",
             "why": "可能漏掉藥物相關問題。",
-            "outcome": "partial"
+            "outcome": "plan_alt1"
           },
           {
             "id": "alt2",
@@ -20401,11 +20600,11 @@ export const PUBLIC_CASES = [
             "min": 5,
             "next": "done",
             "state": "handoffRisk",
-            "consequence": "這條病程中發作與嗜睡交替，實際用藥紀錄又與口述不同。 本段未能充分完成補救，已交由資深團隊接續處理，並保留尚未釐清的風險。",
-            "say": "這條病程中發作與嗜睡交替，實際用藥紀錄又與口述不同。 本段未能充分完成補救，已交由資深團隊接續處理，並保留尚未釐清的風險。",
+            "consequence": "後續安排採用了「只追單次濃度，忽略臨床反應」。本段仍需重新檢視：檢驗需在用藥與病況脈絡中解讀。團隊接續處理尚未解除的風險；先前已完成的評估與紀錄仍保留，不據此推定新增病情或永久損傷。",
+            "say": "後續安排採用了「只追單次濃度，忽略臨床反應」。本段仍需重新檢視：檢驗需在用藥與病況脈絡中解讀。團隊接續處理尚未解除的風險；先前已完成的評估與紀錄仍保留，不據此推定新增病情或永久損傷。",
             "skill": "handover",
             "why": "檢驗需在用藥與病況脈絡中解讀。",
-            "outcome": "adverse"
+            "outcome": "plan_alt2"
           }
         ]
       },
@@ -20471,8 +20670,9 @@ export const PUBLIC_CASES = [
     "results": {
       "planned": "記錄發作型態、時點、用藥與副作用及必要檢驗，明確再評估責任；完成本段評估與交接，後續仍需按團隊計畫追蹤。",
       "recovered": "立即重評安全並由團隊與藥師核實暴露，釐清交互作用與其他病因；已啟動補救並交接，先前未解決的風險仍需接續確認，不保證恢復。",
-      "partial": "部分安排已完成，但尚未充分回應新條件；團隊接續檢視，當班仍有未解決事項。",
-      "adverse": "這條病程中發作與嗜睡交替，實際用藥紀錄又與口述不同。 本段未能充分完成補救，已交由資深團隊接續處理，並保留尚未釐清的風險。"
+      "adverse": "這條病程中發作與嗜睡交替，實際用藥紀錄又與口述不同。 本段未能充分完成補救，已交由資深團隊接續處理，並保留尚未釐清的風險。",
+      "plan_alt1": "後續安排採用了「沒有再全身抽就不必問嗜睡或步態」。本段仍需重新檢視：可能漏掉藥物相關問題。團隊接續處理尚未解除的風險；先前已完成的評估與紀錄仍保留，不據此推定新增病情或永久損傷。",
+      "plan_alt2": "後續安排採用了「只追單次濃度，忽略臨床反應」。本段仍需重新檢視：檢驗需在用藥與病況脈絡中解讀。團隊接續處理尚未解除的風險；先前已完成的評估與紀錄仍保留，不據此推定新增病情或永久損傷。"
     },
     "outcomeMeta": {
       "planned": {
@@ -20483,12 +20683,16 @@ export const PUBLIC_CASES = [
         "label": "補救後仍需追蹤",
         "quality": "recovery"
       },
-      "partial": {
-        "label": "交接仍有缺口",
-        "quality": "adverse"
-      },
       "adverse": {
         "label": "不良病程／待辦升級",
+        "quality": "adverse"
+      },
+      "plan_alt1": {
+        "label": "後續處置風險未解除",
+        "quality": "adverse"
+      },
+      "plan_alt2": {
+        "label": "後續處置風險未解除",
         "quality": "adverse"
       }
     },
@@ -20520,7 +20724,8 @@ export const PUBLIC_CASES = [
         "補救是回到可靠給藥與臨床資料，避免再盲目疊加。",
         "本案可走即時處理、補救與風險未解除等路徑；情境後果不代表真實發生機率。"
       ]
-    }
+    },
+    "vitalsMode": "narrative"
   },
   {
     "id": "b87",
@@ -20702,11 +20907,11 @@ export const PUBLIC_CASES = [
             "min": 5,
             "next": "done",
             "state": "handoffRisk",
-            "consequence": "部分安排已完成，但尚未充分回應新條件；團隊接續檢視，當班仍有未解決事項。",
-            "say": "部分安排已完成，但尚未充分回應新條件；團隊接續檢視，當班仍有未解決事項。",
+            "consequence": "後續安排採用了「只要鎮靜後不吵就算問題解決」。本段仍需重新檢視：可能只壓住表現而未處理誘因。團隊接續處理尚未解除的風險；先前已完成的評估與紀錄仍保留，不據此推定新增病情或永久損傷。",
+            "say": "後續安排採用了「只要鎮靜後不吵就算問題解決」。本段仍需重新檢視：可能只壓住表現而未處理誘因。團隊接續處理尚未解除的風險；先前已完成的評估與紀錄仍保留，不據此推定新增病情或永久損傷。",
             "skill": "handover",
             "why": "可能只壓住表現而未處理誘因。",
-            "outcome": "partial"
+            "outcome": "plan_alt1"
           },
           {
             "id": "alt2",
@@ -20715,11 +20920,11 @@ export const PUBLIC_CASES = [
             "min": 5,
             "next": "done",
             "state": "handoffRisk",
-            "consequence": "這條病程中激動伴嗜睡波動，原先單一藥物解釋不再充分。 本段未能充分完成補救，已交由資深團隊接續處理，並保留尚未釐清的風險。",
-            "say": "這條病程中激動伴嗜睡波動，原先單一藥物解釋不再充分。 本段未能充分完成補救，已交由資深團隊接續處理，並保留尚未釐清的風險。",
+            "consequence": "後續安排採用了「因病人激動就跳過意願與症狀詢問」。本段仍需重新檢視：仍應依能力與安全情況讓病人參與。團隊接續處理尚未解除的風險；先前已完成的評估與紀錄仍保留，不據此推定新增病情或永久損傷。",
+            "say": "後續安排採用了「因病人激動就跳過意願與症狀詢問」。本段仍需重新檢視：仍應依能力與安全情況讓病人參與。團隊接續處理尚未解除的風險；先前已完成的評估與紀錄仍保留，不據此推定新增病情或永久損傷。",
             "skill": "handover",
             "why": "仍應依能力與安全情況讓病人參與。",
-            "outcome": "adverse"
+            "outcome": "plan_alt2"
           }
         ]
       },
@@ -20780,8 +20985,9 @@ export const PUBLIC_CASES = [
     "results": {
       "planned": "整合腫瘤、睡眠與用藥風險，採個別環境／藥物方案並追蹤；完成本段評估與交接，後續仍需按團隊計畫追蹤。",
       "recovered": "重新評估譫妄、代謝與神經病因，核對實際用藥並升級團隊支援；已啟動補救並交接，先前未解決的風險仍需接續確認，不保證恢復。",
-      "partial": "部分安排已完成，但尚未充分回應新條件；團隊接續檢視，當班仍有未解決事項。",
-      "adverse": "這條病程中激動伴嗜睡波動，原先單一藥物解釋不再充分。 本段未能充分完成補救，已交由資深團隊接續處理，並保留尚未釐清的風險。"
+      "adverse": "這條病程中激動伴嗜睡波動，原先單一藥物解釋不再充分。 本段未能充分完成補救，已交由資深團隊接續處理，並保留尚未釐清的風險。",
+      "plan_alt1": "後續安排採用了「只要鎮靜後不吵就算問題解決」。本段仍需重新檢視：可能只壓住表現而未處理誘因。團隊接續處理尚未解除的風險；先前已完成的評估與紀錄仍保留，不據此推定新增病情或永久損傷。",
+      "plan_alt2": "後續安排採用了「因病人激動就跳過意願與症狀詢問」。本段仍需重新檢視：仍應依能力與安全情況讓病人參與。團隊接續處理尚未解除的風險；先前已完成的評估與紀錄仍保留，不據此推定新增病情或永久損傷。"
     },
     "outcomeMeta": {
       "planned": {
@@ -20792,12 +20998,16 @@ export const PUBLIC_CASES = [
         "label": "補救後仍需追蹤",
         "quality": "recovery"
       },
-      "partial": {
-        "label": "交接仍有缺口",
-        "quality": "adverse"
-      },
       "adverse": {
         "label": "不良病程／待辦升級",
+        "quality": "adverse"
+      },
+      "plan_alt1": {
+        "label": "後續處置風險未解除",
+        "quality": "adverse"
+      },
+      "plan_alt2": {
+        "label": "後續處置風險未解除",
         "quality": "adverse"
       }
     },
@@ -20829,7 +21039,8 @@ export const PUBLIC_CASES = [
         "病程改變時要重開鑑別，而不是持續疊加同一鎮靜策略。",
         "本案可走即時處理、補救與風險未解除等路徑；情境後果不代表真實發生機率。"
       ]
-    }
+    },
+    "vitalsMode": "narrative"
   },
   {
     "id": "b88",
@@ -21011,11 +21222,11 @@ export const PUBLIC_CASES = [
             "min": 5,
             "next": "done",
             "state": "handoffRisk",
-            "consequence": "部分安排已完成，但尚未充分回應新條件；團隊接續檢視，當班仍有未解決事項。",
-            "say": "部分安排已完成，但尚未充分回應新條件；團隊接續檢視，當班仍有未解決事項。",
+            "consequence": "後續安排採用了「每次發燒都自行加一種抗菌藥」。本段仍需重新檢視：會忽略臨床、病原與藥物風險整合。團隊接續處理尚未解除的風險；先前已完成的評估與紀錄仍保留，不據此推定新增病情或永久損傷。",
+            "say": "後續安排採用了「每次發燒都自行加一種抗菌藥」。本段仍需重新檢視：會忽略臨床、病原與藥物風險整合。團隊接續處理尚未解除的風險；先前已完成的評估與紀錄仍保留，不據此推定新增病情或永久損傷。",
             "skill": "handover",
             "why": "會忽略臨床、病原與藥物風險整合。",
-            "outcome": "partial"
+            "outcome": "plan_alt1"
           },
           {
             "id": "alt2",
@@ -21024,11 +21235,11 @@ export const PUBLIC_CASES = [
             "min": 5,
             "next": "done",
             "state": "handoffRisk",
-            "consequence": "這條病程中血壓開始下降、意識變慢，已不符合原先穩定條件。 本段未能充分完成補救，已交由資深團隊接續處理，並保留尚未釐清的風險。",
-            "say": "這條病程中血壓開始下降、意識變慢，已不符合原先穩定條件。 本段未能充分完成補救，已交由資深團隊接續處理，並保留尚未釐清的風險。",
+            "consequence": "後續安排採用了「循環穩定就取消所有後續觀察」。本段仍需重新檢視：仍有高風險背景與治療反應待追蹤。團隊接續處理尚未解除的風險；先前已完成的評估與紀錄仍保留，不據此推定新增病情或永久損傷。",
+            "say": "後續安排採用了「循環穩定就取消所有後續觀察」。本段仍需重新檢視：仍有高風險背景與治療反應待追蹤。團隊接續處理尚未解除的風險；先前已完成的評估與紀錄仍保留，不據此推定新增病情或永久損傷。",
             "skill": "handover",
             "why": "仍有高風險背景與治療反應待追蹤。",
-            "outcome": "adverse"
+            "outcome": "plan_alt2"
           }
         ]
       },
@@ -21089,8 +21300,9 @@ export const PUBLIC_CASES = [
     "results": {
       "planned": "持續臨床與感染評估，依病況與培養由專科決定調整，不因一次體溫自動換藥；完成本段評估與交接，後續仍需按團隊計畫追蹤。",
       "recovered": "立即升級敗血症與器官支持、感染團隊評估及監測；已啟動補救並交接，先前未解決的風險仍需接續確認，不保證恢復。",
-      "partial": "部分安排已完成，但尚未充分回應新條件；團隊接續檢視，當班仍有未解決事項。",
-      "adverse": "這條病程中血壓開始下降、意識變慢，已不符合原先穩定條件。 本段未能充分完成補救，已交由資深團隊接續處理，並保留尚未釐清的風險。"
+      "adverse": "這條病程中血壓開始下降、意識變慢，已不符合原先穩定條件。 本段未能充分完成補救，已交由資深團隊接續處理，並保留尚未釐清的風險。",
+      "plan_alt1": "後續安排採用了「每次發燒都自行加一種抗菌藥」。本段仍需重新檢視：會忽略臨床、病原與藥物風險整合。團隊接續處理尚未解除的風險；先前已完成的評估與紀錄仍保留，不據此推定新增病情或永久損傷。",
+      "plan_alt2": "後續安排採用了「循環穩定就取消所有後續觀察」。本段仍需重新檢視：仍有高風險背景與治療反應待追蹤。團隊接續處理尚未解除的風險；先前已完成的評估與紀錄仍保留，不據此推定新增病情或永久損傷。"
     },
     "outcomeMeta": {
       "planned": {
@@ -21101,12 +21313,16 @@ export const PUBLIC_CASES = [
         "label": "補救後仍需追蹤",
         "quality": "recovery"
       },
-      "partial": {
-        "label": "交接仍有缺口",
-        "quality": "adverse"
-      },
       "adverse": {
         "label": "不良病程／待辦升級",
+        "quality": "adverse"
+      },
+      "plan_alt1": {
+        "label": "後續處置風險未解除",
+        "quality": "adverse"
+      },
+      "plan_alt2": {
+        "label": "後續處置風險未解除",
         "quality": "adverse"
       }
     },
@@ -21138,7 +21354,8 @@ export const PUBLIC_CASES = [
         "新生理惡化應驅動重評，不是只追體溫或等下一份培養。",
         "本案可走即時處理、補救與風險未解除等路徑；情境後果不代表真實發生機率。"
       ]
-    }
+    },
+    "vitalsMode": "narrative"
   },
   {
     "id": "b89",
@@ -21334,11 +21551,11 @@ export const PUBLIC_CASES = [
             "min": 5,
             "next": "done",
             "state": "handoffRisk",
-            "consequence": "部分安排已完成，但尚未充分回應新條件；團隊接續檢視，當班仍有未解決事項。",
-            "say": "部分安排已完成，但尚未充分回應新條件；團隊接續檢視，當班仍有未解決事項。",
+            "consequence": "後續安排採用了「先完全等所有病原結果再評估病況」。本段仍需重新檢視：有急性症狀時不能讓等待取代臨床支持。團隊接續處理尚未解除的風險；先前已完成的評估與紀錄仍保留，不據此推定新增病情或永久損傷。",
+            "say": "後續安排採用了「先完全等所有病原結果再評估病況」。本段仍需重新檢視：有急性症狀時不能讓等待取代臨床支持。團隊接續處理尚未解除的風險；先前已完成的評估與紀錄仍保留，不據此推定新增病情或永久損傷。",
             "skill": "handover",
             "why": "有急性症狀時不能讓等待取代臨床支持。",
-            "outcome": "partial"
+            "outcome": "plan_alt1"
           },
           {
             "id": "alt2",
@@ -21347,11 +21564,11 @@ export const PUBLIC_CASES = [
             "min": 5,
             "next": "done",
             "state": "handoffRisk",
-            "consequence": "這條病程中頭痛與意識變差，原本單一診斷與採檢安排無法保障安全。 本段未能充分完成補救，已交由資深團隊接續處理，並保留尚未釐清的風險。",
-            "say": "這條病程中頭痛與意識變差，原本單一診斷與採檢安排無法保障安全。 本段未能充分完成補救，已交由資深團隊接續處理，並保留尚未釐清的風險。",
+            "consequence": "後續安排採用了「用一份陰性血培養取消感染鑑別」。本段仍需重新檢視：血培養陰性不足以排除局部感染。團隊接續處理尚未解除的風險；先前已完成的評估與紀錄仍保留，不據此推定新增病情或永久損傷。",
+            "say": "後續安排採用了「用一份陰性血培養取消感染鑑別」。本段仍需重新檢視：血培養陰性不足以排除局部感染。團隊接續處理尚未解除的風險；先前已完成的評估與紀錄仍保留，不據此推定新增病情或永久損傷。",
             "skill": "handover",
             "why": "血培養陰性不足以排除局部感染。",
-            "outcome": "adverse"
+            "outcome": "plan_alt2"
           }
         ]
       },
@@ -21417,8 +21634,9 @@ export const PUBLIC_CASES = [
     "results": {
       "planned": "核對神經與感染資料、既往抗菌暴露及採檢／治療責任，按專科計畫接續；完成本段評估與交接，後續仍需按團隊計畫追蹤。",
       "recovered": "立即重評 ABC、顱內風險與感染，升級專科處理及監測；已啟動補救並交接，先前未解決的風險仍需接續確認，不保證恢復。",
-      "partial": "部分安排已完成，但尚未充分回應新條件；團隊接續檢視，當班仍有未解決事項。",
-      "adverse": "這條病程中頭痛與意識變差，原本單一診斷與採檢安排無法保障安全。 本段未能充分完成補救，已交由資深團隊接續處理，並保留尚未釐清的風險。"
+      "adverse": "這條病程中頭痛與意識變差，原本單一診斷與採檢安排無法保障安全。 本段未能充分完成補救，已交由資深團隊接續處理，並保留尚未釐清的風險。",
+      "plan_alt1": "後續安排採用了「先完全等所有病原結果再評估病況」。本段仍需重新檢視：有急性症狀時不能讓等待取代臨床支持。團隊接續處理尚未解除的風險；先前已完成的評估與紀錄仍保留，不據此推定新增病情或永久損傷。",
+      "plan_alt2": "後續安排採用了「用一份陰性血培養取消感染鑑別」。本段仍需重新檢視：血培養陰性不足以排除局部感染。團隊接續處理尚未解除的風險；先前已完成的評估與紀錄仍保留，不據此推定新增病情或永久損傷。"
     },
     "outcomeMeta": {
       "planned": {
@@ -21429,12 +21647,16 @@ export const PUBLIC_CASES = [
         "label": "補救後仍需追蹤",
         "quality": "recovery"
       },
-      "partial": {
-        "label": "交接仍有缺口",
-        "quality": "adverse"
-      },
       "adverse": {
         "label": "不良病程／待辦升級",
+        "quality": "adverse"
+      },
+      "plan_alt1": {
+        "label": "後續處置風險未解除",
+        "quality": "adverse"
+      },
+      "plan_alt2": {
+        "label": "後續處置風險未解除",
         "quality": "adverse"
       }
     },
@@ -21466,7 +21688,8 @@ export const PUBLIC_CASES = [
         "補救是先回應新惡化，再安排安全且能回答問題的檢查。",
         "本案可走即時處理、補救與風險未解除等路徑；情境後果不代表真實發生機率。"
       ]
-    }
+    },
+    "vitalsMode": "narrative"
   },
   {
     "id": "b90",
@@ -21662,11 +21885,11 @@ export const PUBLIC_CASES = [
             "min": 5,
             "next": "done",
             "state": "handoffRisk",
-            "consequence": "部分安排已完成，但尚未充分回應新條件；團隊接續檢視，當班仍有未解決事項。",
-            "say": "部分安排已完成，但尚未充分回應新條件；團隊接續檢視，當班仍有未解決事項。",
+            "consequence": "後續安排採用了「只要藥已開始就不再檢視診斷」。本段仍需重新檢視：治療反應不足需要重新思考。團隊接續處理尚未解除的風險；先前已完成的評估與紀錄仍保留，不據此推定新增病情或永久損傷。",
+            "say": "後續安排採用了「只要藥已開始就不再檢視診斷」。本段仍需重新檢視：治療反應不足需要重新思考。團隊接續處理尚未解除的風險；先前已完成的評估與紀錄仍保留，不據此推定新增病情或永久損傷。",
             "skill": "handover",
             "why": "治療反應不足需要重新思考。",
-            "outcome": "partial"
+            "outcome": "plan_alt1"
           },
           {
             "id": "alt2",
@@ -21675,11 +21898,11 @@ export const PUBLIC_CASES = [
             "min": 5,
             "next": "done",
             "state": "handoffRisk",
-            "consequence": "這條病程中意識更慢，轉院資料未完成交接，處理方案難以核對。 本段未能充分完成補救，已交由資深團隊接續處理，並保留尚未釐清的風險。",
-            "say": "這條病程中意識更慢，轉院資料未完成交接，處理方案難以核對。 本段未能充分完成補救，已交由資深團隊接續處理，並保留尚未釐清的風險。",
+            "consequence": "後續安排採用了「單看退燒就保證顱內問題解決」。本段仍需重新檢視：局部與神經狀態仍需追蹤。團隊接續處理尚未解除的風險；先前已完成的評估與紀錄仍保留，不據此推定新增病情或永久損傷。",
+            "say": "後續安排採用了「單看退燒就保證顱內問題解決」。本段仍需重新檢視：局部與神經狀態仍需追蹤。團隊接續處理尚未解除的風險；先前已完成的評估與紀錄仍保留，不據此推定新增病情或永久損傷。",
             "skill": "handover",
             "why": "局部與神經狀態仍需追蹤。",
-            "outcome": "adverse"
+            "outcome": "plan_alt2"
           }
         ]
       },
@@ -21745,8 +21968,9 @@ export const PUBLIC_CASES = [
     "results": {
       "planned": "依臨床與影像趨勢重新檢視診斷、病原與採檢／治療策略；完成本段評估與交接，後續仍需按團隊計畫追蹤。",
       "recovered": "立即升級安全評估，取得外院實際紀錄並由團隊重整診斷與治療；已啟動補救並交接，先前未解決的風險仍需接續確認，不保證恢復。",
-      "partial": "部分安排已完成，但尚未充分回應新條件；團隊接續檢視，當班仍有未解決事項。",
-      "adverse": "這條病程中意識更慢，轉院資料未完成交接，處理方案難以核對。 本段未能充分完成補救，已交由資深團隊接續處理，並保留尚未釐清的風險。"
+      "adverse": "這條病程中意識更慢，轉院資料未完成交接，處理方案難以核對。 本段未能充分完成補救，已交由資深團隊接續處理，並保留尚未釐清的風險。",
+      "plan_alt1": "後續安排採用了「只要藥已開始就不再檢視診斷」。本段仍需重新檢視：治療反應不足需要重新思考。團隊接續處理尚未解除的風險；先前已完成的評估與紀錄仍保留，不據此推定新增病情或永久損傷。",
+      "plan_alt2": "後續安排採用了「單看退燒就保證顱內問題解決」。本段仍需重新檢視：局部與神經狀態仍需追蹤。團隊接續處理尚未解除的風險；先前已完成的評估與紀錄仍保留，不據此推定新增病情或永久損傷。"
     },
     "outcomeMeta": {
       "planned": {
@@ -21757,12 +21981,16 @@ export const PUBLIC_CASES = [
         "label": "補救後仍需追蹤",
         "quality": "recovery"
       },
-      "partial": {
-        "label": "交接仍有缺口",
-        "quality": "adverse"
-      },
       "adverse": {
         "label": "不良病程／待辦升級",
+        "quality": "adverse"
+      },
+      "plan_alt1": {
+        "label": "後續處置風險未解除",
+        "quality": "adverse"
+      },
+      "plan_alt2": {
+        "label": "後續處置風險未解除",
         "quality": "adverse"
       }
     },
@@ -21794,7 +22022,8 @@ export const PUBLIC_CASES = [
         "補救須同時重建資料與回應當下病人。",
         "本案可走即時處理、補救與風險未解除等路徑；情境後果不代表真實發生機率。"
       ]
-    }
+    },
+    "vitalsMode": "narrative"
   },
   {
     "id": "b91",
@@ -21976,11 +22205,11 @@ export const PUBLIC_CASES = [
             "min": 5,
             "next": "done",
             "state": "handoffRisk",
-            "consequence": "部分安排已完成，但尚未充分回應新條件；團隊接續檢視，當班仍有未解決事項。",
-            "say": "部分安排已完成，但尚未充分回應新條件；團隊接續檢視，當班仍有未解決事項。",
+            "consequence": "後續安排採用了「只有發高燒再回報」。本段仍需重新檢視：回報條件應包含神經與傷口等變化。團隊接續處理尚未解除的風險；先前已完成的評估與紀錄仍保留，不據此推定新增病情或永久損傷。",
+            "say": "後續安排採用了「只有發高燒再回報」。本段仍需重新檢視：回報條件應包含神經與傷口等變化。團隊接續處理尚未解除的風險；先前已完成的評估與紀錄仍保留，不據此推定新增病情或永久損傷。",
             "skill": "handover",
             "why": "回報條件應包含神經與傷口等變化。",
-            "outcome": "partial"
+            "outcome": "plan_alt1"
           },
           {
             "id": "alt2",
@@ -21989,11 +22218,11 @@ export const PUBLIC_CASES = [
             "min": 5,
             "next": "done",
             "state": "handoffRisk",
-            "consequence": "這條病程中滲液增加並出現新頭痛，原先表淺處理不足。 本段未能充分完成補救，已交由資深團隊接續處理，並保留尚未釐清的風險。",
-            "say": "這條病程中滲液增加並出現新頭痛，原先表淺處理不足。 本段未能充分完成補救，已交由資深團隊接續處理，並保留尚未釐清的風險。",
+            "consequence": "後續安排採用了「用表面拭子單獨決定所有深部處理」。本段仍需重新檢視：表面檢體不能完整代表設備與深部情況。團隊接續處理尚未解除的風險；先前已完成的評估與紀錄仍保留，不據此推定新增病情或永久損傷。",
+            "say": "後續安排採用了「用表面拭子單獨決定所有深部處理」。本段仍需重新檢視：表面檢體不能完整代表設備與深部情況。團隊接續處理尚未解除的風險；先前已完成的評估與紀錄仍保留，不據此推定新增病情或永久損傷。",
             "skill": "handover",
             "why": "表面檢體不能完整代表設備與深部情況。",
-            "outcome": "adverse"
+            "outcome": "plan_alt2"
           }
         ]
       },
@@ -22054,8 +22283,9 @@ export const PUBLIC_CASES = [
     "results": {
       "planned": "明確記錄傷口變化、檢體與治療待辦、承接者及急變回報條件；完成本段評估與交接，後續仍需按團隊計畫追蹤。",
       "recovered": "即時重新評估神經與感染，通知手術團隊擴大檢查與處置討論；已啟動補救並交接，先前未解決的風險仍需接續確認，不保證恢復。",
-      "partial": "部分安排已完成，但尚未充分回應新條件；團隊接續檢視，當班仍有未解決事項。",
-      "adverse": "這條病程中滲液增加並出現新頭痛，原先表淺處理不足。 本段未能充分完成補救，已交由資深團隊接續處理，並保留尚未釐清的風險。"
+      "adverse": "這條病程中滲液增加並出現新頭痛，原先表淺處理不足。 本段未能充分完成補救，已交由資深團隊接續處理，並保留尚未釐清的風險。",
+      "plan_alt1": "後續安排採用了「只有發高燒再回報」。本段仍需重新檢視：回報條件應包含神經與傷口等變化。團隊接續處理尚未解除的風險；先前已完成的評估與紀錄仍保留，不據此推定新增病情或永久損傷。",
+      "plan_alt2": "後續安排採用了「用表面拭子單獨決定所有深部處理」。本段仍需重新檢視：表面檢體不能完整代表設備與深部情況。團隊接續處理尚未解除的風險；先前已完成的評估與紀錄仍保留，不據此推定新增病情或永久損傷。"
     },
     "outcomeMeta": {
       "planned": {
@@ -22066,12 +22296,16 @@ export const PUBLIC_CASES = [
         "label": "補救後仍需追蹤",
         "quality": "recovery"
       },
-      "partial": {
-        "label": "交接仍有缺口",
-        "quality": "adverse"
-      },
       "adverse": {
         "label": "不良病程／待辦升級",
+        "quality": "adverse"
+      },
+      "plan_alt1": {
+        "label": "後續處置風險未解除",
+        "quality": "adverse"
+      },
+      "plan_alt2": {
+        "label": "後續處置風險未解除",
         "quality": "adverse"
       }
     },
@@ -22103,7 +22337,8 @@ export const PUBLIC_CASES = [
         "條件已變，不能只重複原本換藥安排。",
         "本案可走即時處理、補救與風險未解除等路徑；情境後果不代表真實發生機率。"
       ]
-    }
+    },
+    "vitalsMode": "narrative"
   },
   {
     "id": "b92",
@@ -22285,11 +22520,11 @@ export const PUBLIC_CASES = [
             "min": 5,
             "next": "done",
             "state": "handoffRisk",
-            "consequence": "部分安排已完成，但尚未充分回應新條件；團隊接續檢視，當班仍有未解決事項。",
-            "say": "部分安排已完成，但尚未充分回應新條件；團隊接續檢視，當班仍有未解決事項。",
+            "consequence": "後續安排採用了「一律立即移除所有設備，由 R2 決定」。本段仍需重新檢視：設備處理涉及穩定性與感染條件，需專科判斷。團隊接續處理尚未解除的風險；先前已完成的評估與紀錄仍保留，不據此推定新增病情或永久損傷。",
+            "say": "後續安排採用了「一律立即移除所有設備，由 R2 決定」。本段仍需重新檢視：設備處理涉及穩定性與感染條件，需專科判斷。團隊接續處理尚未解除的風險；先前已完成的評估與紀錄仍保留，不據此推定新增病情或永久損傷。",
             "skill": "handover",
             "why": "設備處理涉及穩定性與感染條件，需專科判斷。",
-            "outcome": "partial"
+            "outcome": "plan_alt1"
           },
           {
             "id": "alt2",
@@ -22298,11 +22533,11 @@ export const PUBLIC_CASES = [
             "min": 5,
             "next": "done",
             "state": "handoffRisk",
-            "consequence": "這條病程中開始出現新下肢無力，感染與壓迫疑慮上升。 本段未能充分完成補救，已交由資深團隊接續處理，並保留尚未釐清的風險。",
-            "say": "這條病程中開始出現新下肢無力，感染與壓迫疑慮上升。 本段未能充分完成補救，已交由資深團隊接續處理，並保留尚未釐清的風險。",
+            "consequence": "後續安排採用了「沒有無力就無須再追神經」。本段仍需重新檢視：後續若變化會改變急迫性，需保留基準與觀察。團隊接續處理尚未解除的風險；先前已完成的評估與紀錄仍保留，不據此推定新增病情或永久損傷。",
+            "say": "後續安排採用了「沒有無力就無須再追神經」。本段仍需重新檢視：後續若變化會改變急迫性，需保留基準與觀察。團隊接續處理尚未解除的風險；先前已完成的評估與紀錄仍保留，不據此推定新增病情或永久損傷。",
             "skill": "handover",
             "why": "後續若變化會改變急迫性，需保留基準與觀察。",
-            "outcome": "adverse"
+            "outcome": "plan_alt2"
           }
         ]
       },
@@ -22363,8 +22598,9 @@ export const PUBLIC_CASES = [
     "results": {
       "planned": "由專科依設備與臨床狀態訂採檢、抗菌及必要處理計畫並監測；完成本段評估與交接，後續仍需按團隊計畫追蹤。",
       "recovered": "立即重評並升級手術團隊與影像／處置安排，不再沿用穩定等待計畫；已啟動補救並交接，先前未解決的風險仍需接續確認，不保證恢復。",
-      "partial": "部分安排已完成，但尚未充分回應新條件；團隊接續檢視，當班仍有未解決事項。",
-      "adverse": "這條病程中開始出現新下肢無力，感染與壓迫疑慮上升。 本段未能充分完成補救，已交由資深團隊接續處理，並保留尚未釐清的風險。"
+      "adverse": "這條病程中開始出現新下肢無力，感染與壓迫疑慮上升。 本段未能充分完成補救，已交由資深團隊接續處理，並保留尚未釐清的風險。",
+      "plan_alt1": "後續安排採用了「一律立即移除所有設備，由 R2 決定」。本段仍需重新檢視：設備處理涉及穩定性與感染條件，需專科判斷。團隊接續處理尚未解除的風險；先前已完成的評估與紀錄仍保留，不據此推定新增病情或永久損傷。",
+      "plan_alt2": "後續安排採用了「沒有無力就無須再追神經」。本段仍需重新檢視：後續若變化會改變急迫性，需保留基準與觀察。團隊接續處理尚未解除的風險；先前已完成的評估與紀錄仍保留，不據此推定新增病情或永久損傷。"
     },
     "outcomeMeta": {
       "planned": {
@@ -22375,12 +22611,16 @@ export const PUBLIC_CASES = [
         "label": "補救後仍需追蹤",
         "quality": "recovery"
       },
-      "partial": {
-        "label": "交接仍有缺口",
-        "quality": "adverse"
-      },
       "adverse": {
         "label": "不良病程／待辦升級",
+        "quality": "adverse"
+      },
+      "plan_alt1": {
+        "label": "後續處置風險未解除",
+        "quality": "adverse"
+      },
+      "plan_alt2": {
+        "label": "後續處置風險未解除",
         "quality": "adverse"
       }
     },
@@ -22412,7 +22652,8 @@ export const PUBLIC_CASES = [
         "新缺損是改變決策的重要條件。",
         "本案可走即時處理、補救與風險未解除等路徑；情境後果不代表真實發生機率。"
       ]
-    }
+    },
+    "vitalsMode": "narrative"
   },
   {
     "id": "b93",
@@ -22594,11 +22835,11 @@ export const PUBLIC_CASES = [
             "min": 5,
             "next": "done",
             "state": "handoffRisk",
-            "consequence": "部分安排已完成，但尚未充分回應新條件；團隊接續檢視，當班仍有未解決事項。",
-            "say": "部分安排已完成，但尚未充分回應新條件；團隊接續檢視，當班仍有未解決事項。",
+            "consequence": "後續安排採用了「只交班等檢查，不提什麼變化要回報」。本段仍需重新檢視：容易在條件改變時仍被動等待。團隊接續處理尚未解除的風險；先前已完成的評估與紀錄仍保留，不據此推定新增病情或永久損傷。",
+            "say": "後續安排採用了「只交班等檢查，不提什麼變化要回報」。本段仍需重新檢視：容易在條件改變時仍被動等待。團隊接續處理尚未解除的風險；先前已完成的評估與紀錄仍保留，不據此推定新增病情或永久損傷。",
             "skill": "handover",
             "why": "容易在條件改變時仍被動等待。",
-            "outcome": "partial"
+            "outcome": "plan_alt1"
           },
           {
             "id": "alt2",
@@ -22607,11 +22848,11 @@ export const PUBLIC_CASES = [
             "min": 5,
             "next": "done",
             "state": "handoffRisk",
-            "consequence": "這條病程中腿部肌力下降，原本的穩定條件已不存在。 本段未能充分完成補救，已交由資深團隊接續處理，並保留尚未釐清的風險。",
-            "say": "這條病程中腿部肌力下降，原本的穩定條件已不存在。 本段未能充分完成補救，已交由資深團隊接續處理，並保留尚未釐清的風險。",
+            "consequence": "後續安排採用了「所有情況都固定等同一天數」。本段仍需重新檢視：病人變化可能要求不同急迫性。團隊接續處理尚未解除的風險；先前已完成的評估與紀錄仍保留，不據此推定新增病情或永久損傷。",
+            "say": "後續安排採用了「所有情況都固定等同一天數」。本段仍需重新檢視：病人變化可能要求不同急迫性。團隊接續處理尚未解除的風險；先前已完成的評估與紀錄仍保留，不據此推定新增病情或永久損傷。",
             "skill": "handover",
             "why": "病人變化可能要求不同急迫性。",
-            "outcome": "adverse"
+            "outcome": "plan_alt2"
           }
         ]
       },
@@ -22672,8 +22913,9 @@ export const PUBLIC_CASES = [
     "results": {
       "planned": "明確交代穩定條件、待採檢內容與若新缺損或不穩定時需改計畫；完成本段評估與交接，後續仍需按團隊計畫追蹤。",
       "recovered": "立即把新缺損回報脊椎與感染團隊，升級急症評估與處置協調；已啟動補救並交接，先前未解決的風險仍需接續確認，不保證恢復。",
-      "partial": "部分安排已完成，但尚未充分回應新條件；團隊接續檢視，當班仍有未解決事項。",
-      "adverse": "這條病程中腿部肌力下降，原本的穩定條件已不存在。 本段未能充分完成補救，已交由資深團隊接續處理，並保留尚未釐清的風險。"
+      "adverse": "這條病程中腿部肌力下降，原本的穩定條件已不存在。 本段未能充分完成補救，已交由資深團隊接續處理，並保留尚未釐清的風險。",
+      "plan_alt1": "後續安排採用了「只交班等檢查，不提什麼變化要回報」。本段仍需重新檢視：容易在條件改變時仍被動等待。團隊接續處理尚未解除的風險；先前已完成的評估與紀錄仍保留，不據此推定新增病情或永久損傷。",
+      "plan_alt2": "後續安排採用了「所有情況都固定等同一天數」。本段仍需重新檢視：病人變化可能要求不同急迫性。團隊接續處理尚未解除的風險；先前已完成的評估與紀錄仍保留，不據此推定新增病情或永久損傷。"
     },
     "outcomeMeta": {
       "planned": {
@@ -22684,12 +22926,16 @@ export const PUBLIC_CASES = [
         "label": "補救後仍需追蹤",
         "quality": "recovery"
       },
-      "partial": {
-        "label": "交接仍有缺口",
-        "quality": "adverse"
-      },
       "adverse": {
         "label": "不良病程／待辦升級",
+        "quality": "adverse"
+      },
+      "plan_alt1": {
+        "label": "後續處置風險未解除",
+        "quality": "adverse"
+      },
+      "plan_alt2": {
+        "label": "後續處置風險未解除",
         "quality": "adverse"
       }
     },
@@ -22721,7 +22967,8 @@ export const PUBLIC_CASES = [
         "補救關鍵是承認條件已改變，不能以原診斷標籤延後。",
         "本案可走即時處理、補救與風險未解除等路徑；情境後果不代表真實發生機率。"
       ]
-    }
+    },
+    "vitalsMode": "narrative"
   },
   {
     "id": "b94",
@@ -22917,11 +23164,11 @@ export const PUBLIC_CASES = [
             "min": 5,
             "next": "done",
             "state": "handoffRisk",
-            "consequence": "部分安排已完成，但尚未充分回應新條件；團隊接續檢視，當班仍有未解決事項。",
-            "say": "部分安排已完成，但尚未充分回應新條件；團隊接續檢視，當班仍有未解決事項。",
+            "consequence": "後續安排採用了「只等抗凝藥自然代謝，暫不討論壓迫」。本段仍需重新檢視：神經受損有急迫性，不能只處理一個因素。團隊接續處理尚未解除的風險；先前已完成的評估與紀錄仍保留，不據此推定新增病情或永久損傷。",
+            "say": "後續安排採用了「只等抗凝藥自然代謝，暫不討論壓迫」。本段仍需重新檢視：神經受損有急迫性，不能只處理一個因素。團隊接續處理尚未解除的風險；先前已完成的評估與紀錄仍保留，不據此推定新增病情或永久損傷。",
             "skill": "handover",
             "why": "神經受損有急迫性，不能只處理一個因素。",
-            "outcome": "partial"
+            "outcome": "plan_alt1"
           },
           {
             "id": "alt2",
@@ -22930,11 +23177,11 @@ export const PUBLIC_CASES = [
             "min": 5,
             "next": "done",
             "state": "handoffRisk",
-            "consequence": "這條病程中肌力進一步下降，尚未完成合適影像與團隊承接。 本段未能充分完成補救，已交由資深團隊接續處理，並保留尚未釐清的風險。",
-            "say": "這條病程中肌力進一步下降，尚未完成合適影像與團隊承接。 本段未能充分完成補救，已交由資深團隊接續處理，並保留尚未釐清的風險。",
+            "consequence": "後續安排採用了「先保證藥物逆轉後神經一定恢復」。本段仍需重新檢視：不可由一項處理保證功能結局。團隊接續處理尚未解除的風險；先前已完成的評估與紀錄仍保留，不據此推定新增病情或永久損傷。",
+            "say": "後續安排採用了「先保證藥物逆轉後神經一定恢復」。本段仍需重新檢視：不可由一項處理保證功能結局。團隊接續處理尚未解除的風險；先前已完成的評估與紀錄仍保留，不據此推定新增病情或永久損傷。",
             "skill": "handover",
             "why": "不可由一項處理保證功能結局。",
-            "outcome": "adverse"
+            "outcome": "plan_alt2"
           }
         ]
       },
@@ -23000,8 +23247,9 @@ export const PUBLIC_CASES = [
     "results": {
       "planned": "立即由脊椎／神外整合壓迫、抗凝與處置選項，維持神經監測；完成本段評估與交接，後續仍需按團隊計畫追蹤。",
       "recovered": "立即重評並加速脊髓急症處理，帶上用藥與缺損時間軸；已啟動補救並交接，先前未解決的風險仍需接續確認，不保證恢復。",
-      "partial": "部分安排已完成，但尚未充分回應新條件；團隊接續檢視，當班仍有未解決事項。",
-      "adverse": "這條病程中肌力進一步下降，尚未完成合適影像與團隊承接。 本段未能充分完成補救，已交由資深團隊接續處理，並保留尚未釐清的風險。"
+      "adverse": "這條病程中肌力進一步下降，尚未完成合適影像與團隊承接。 本段未能充分完成補救，已交由資深團隊接續處理，並保留尚未釐清的風險。",
+      "plan_alt1": "後續安排採用了「只等抗凝藥自然代謝，暫不討論壓迫」。本段仍需重新檢視：神經受損有急迫性，不能只處理一個因素。團隊接續處理尚未解除的風險；先前已完成的評估與紀錄仍保留，不據此推定新增病情或永久損傷。",
+      "plan_alt2": "後續安排採用了「先保證藥物逆轉後神經一定恢復」。本段仍需重新檢視：不可由一項處理保證功能結局。團隊接續處理尚未解除的風險；先前已完成的評估與紀錄仍保留，不據此推定新增病情或永久損傷。"
     },
     "outcomeMeta": {
       "planned": {
@@ -23012,12 +23260,16 @@ export const PUBLIC_CASES = [
         "label": "補救後仍需追蹤",
         "quality": "recovery"
       },
-      "partial": {
-        "label": "交接仍有缺口",
-        "quality": "adverse"
-      },
       "adverse": {
         "label": "不良病程／待辦升級",
+        "quality": "adverse"
+      },
+      "plan_alt1": {
+        "label": "後續處置風險未解除",
+        "quality": "adverse"
+      },
+      "plan_alt2": {
+        "label": "後續處置風險未解除",
         "quality": "adverse"
       }
     },
@@ -23049,7 +23301,8 @@ export const PUBLIC_CASES = [
         "需要儘快重建完整處理計畫，而不是延續單純止痛觀察。",
         "本案可走即時處理、補救與風險未解除等路徑；情境後果不代表真實發生機率。"
       ]
-    }
+    },
+    "vitalsMode": "narrative"
   },
   {
     "id": "b95",
@@ -23273,11 +23526,11 @@ export const PUBLIC_CASES = [
             "min": 5,
             "next": "done",
             "state": "handoffRisk",
-            "consequence": "部分安排已完成，但尚未充分回應新條件；團隊接續檢視，當班仍有未解決事項。",
-            "say": "部分安排已完成，但尚未充分回應新條件；團隊接續檢視，當班仍有未解決事項。",
+            "consequence": "後續安排採用了「正常 INR 就當所有抗凝藥效已消失」。本段仍需重新檢視：部分藥物不能用 INR 排除效應。團隊接續處理尚未解除的風險；先前已完成的評估與紀錄仍保留，不據此推定新增病情或永久損傷。",
+            "say": "後續安排採用了「正常 INR 就當所有抗凝藥效已消失」。本段仍需重新檢視：部分藥物不能用 INR 排除效應。團隊接續處理尚未解除的風險；先前已完成的評估與紀錄仍保留，不據此推定新增病情或永久損傷。",
             "skill": "handover",
             "why": "部分藥物不能用 INR 排除效應。",
-            "outcome": "partial"
+            "outcome": "plan_alt1"
           },
           {
             "id": "alt2",
@@ -23286,11 +23539,11 @@ export const PUBLIC_CASES = [
             "min": 5,
             "next": "done",
             "state": "handoffRisk",
-            "consequence": "這條病程中檢查因用藥資訊互相矛盾而停滯，頭痛與疑慮仍在。 本段未能充分完成補救，已交由資深團隊接續處理，並保留尚未釐清的風險。",
-            "say": "這條病程中檢查因用藥資訊互相矛盾而停滯，頭痛與疑慮仍在。 本段未能充分完成補救，已交由資深團隊接續處理，並保留尚未釐清的風險。",
+            "consequence": "後續安排採用了「只憑病人說今天沒吃就排除殘餘作用」。本段仍需重新檢視：藥效還需考慮先前暴露與排泄等條件。團隊接續處理尚未解除的風險；先前已完成的評估與紀錄仍保留，不據此推定新增病情或永久損傷。",
+            "say": "後續安排採用了「只憑病人說今天沒吃就排除殘餘作用」。本段仍需重新檢視：藥效還需考慮先前暴露與排泄等條件。團隊接續處理尚未解除的風險；先前已完成的評估與紀錄仍保留，不據此推定新增病情或永久損傷。",
             "skill": "handover",
             "why": "藥效還需考慮先前暴露與排泄等條件。",
-            "outcome": "adverse"
+            "outcome": "plan_alt2"
           }
         ]
       },
@@ -23366,8 +23619,9 @@ export const PUBLIC_CASES = [
     "results": {
       "planned": "把藥名、最後服藥、腎功能與檢查條件一起交給團隊選擇安全路徑；完成本段評估與交接，後續仍需按團隊計畫追蹤。",
       "recovered": "重整可靠藥物資料與當下神經狀態，由資深團隊確定可行檢查與監測；已啟動補救並交接，先前未解決的風險仍需接續確認，不保證恢復。",
-      "partial": "部分安排已完成，但尚未充分回應新條件；團隊接續檢視，當班仍有未解決事項。",
-      "adverse": "這條病程中檢查因用藥資訊互相矛盾而停滯，頭痛與疑慮仍在。 本段未能充分完成補救，已交由資深團隊接續處理，並保留尚未釐清的風險。"
+      "adverse": "這條病程中檢查因用藥資訊互相矛盾而停滯，頭痛與疑慮仍在。 本段未能充分完成補救，已交由資深團隊接續處理，並保留尚未釐清的風險。",
+      "plan_alt1": "後續安排採用了「正常 INR 就當所有抗凝藥效已消失」。本段仍需重新檢視：部分藥物不能用 INR 排除效應。團隊接續處理尚未解除的風險；先前已完成的評估與紀錄仍保留，不據此推定新增病情或永久損傷。",
+      "plan_alt2": "後續安排採用了「只憑病人說今天沒吃就排除殘餘作用」。本段仍需重新檢視：藥效還需考慮先前暴露與排泄等條件。團隊接續處理尚未解除的風險；先前已完成的評估與紀錄仍保留，不據此推定新增病情或永久損傷。"
     },
     "outcomeMeta": {
       "planned": {
@@ -23378,12 +23632,16 @@ export const PUBLIC_CASES = [
         "label": "補救後仍需追蹤",
         "quality": "recovery"
       },
-      "partial": {
-        "label": "交接仍有缺口",
-        "quality": "adverse"
-      },
       "adverse": {
         "label": "不良病程／待辦升級",
+        "quality": "adverse"
+      },
+      "plan_alt1": {
+        "label": "後續處置風險未解除",
+        "quality": "adverse"
+      },
+      "plan_alt2": {
+        "label": "後續處置風險未解除",
         "quality": "adverse"
       }
     },
@@ -23415,7 +23673,8 @@ export const PUBLIC_CASES = [
         "補救要同時避免不安全操作與無計畫等待。",
         "本案可走即時處理、補救與風險未解除等路徑；情境後果不代表真實發生機率。"
       ]
-    }
+    },
+    "vitalsMode": "narrative"
   },
   {
     "id": "b96",
@@ -23597,11 +23856,11 @@ export const PUBLIC_CASES = [
             "min": 5,
             "next": "done",
             "state": "handoffRisk",
-            "consequence": "部分安排已完成，但尚未充分回應新條件；團隊接續檢視，當班仍有未解決事項。",
-            "say": "部分安排已完成，但尚未充分回應新條件；團隊接續檢視，當班仍有未解決事項。",
+            "consequence": "後續安排採用了「等血氧降到極低才通知」。本段仍需重新檢視：可能延遲呼吸安全支援。團隊接續處理尚未解除的風險；先前已完成的評估與紀錄仍保留，不據此推定新增病情或永久損傷。",
+            "say": "後續安排採用了「等血氧降到極低才通知」。本段仍需重新檢視：可能延遲呼吸安全支援。團隊接續處理尚未解除的風險；先前已完成的評估與紀錄仍保留，不據此推定新增病情或永久損傷。",
             "skill": "handover",
             "why": "可能延遲呼吸安全支援。",
-            "outcome": "partial"
+            "outcome": "plan_alt1"
           },
           {
             "id": "alt2",
@@ -23610,11 +23869,11 @@ export const PUBLIC_CASES = [
             "min": 5,
             "next": "done",
             "state": "handoffRisk",
-            "consequence": "這條病程中咳嗽更弱、病人變嗜睡，補氧數字仍不能反映全部風險。 本段未能充分完成補救，已交由資深團隊接續處理，並保留尚未釐清的風險。",
-            "say": "這條病程中咳嗽更弱、病人變嗜睡，補氧數字仍不能反映全部風險。 本段未能充分完成補救，已交由資深團隊接續處理，並保留尚未釐清的風險。",
+            "consequence": "後續安排採用了「只寫頸髓損傷，省略今晚變化」。本段仍需重新檢視：病名不能代替動態呼吸資料。團隊接續處理尚未解除的風險；先前已完成的評估與紀錄仍保留，不據此推定新增病情或永久損傷。",
+            "say": "後續安排採用了「只寫頸髓損傷，省略今晚變化」。本段仍需重新檢視：病名不能代替動態呼吸資料。團隊接續處理尚未解除的風險；先前已完成的評估與紀錄仍保留，不據此推定新增病情或永久損傷。",
             "skill": "handover",
             "why": "病名不能代替動態呼吸資料。",
-            "outcome": "adverse"
+            "outcome": "plan_alt2"
           }
         ]
       },
@@ -23675,8 +23934,9 @@ export const PUBLIC_CASES = [
     "results": {
       "planned": "說明聲音、咳嗽與呼吸趨勢，已用支持及轉送監測與接收責任；完成本段評估與交接，後續仍需按團隊計畫追蹤。",
       "recovered": "立即重評通氣與氣道並升級團隊支持，確保持續監測；已啟動補救並交接，先前未解決的風險仍需接續確認，不保證恢復。",
-      "partial": "部分安排已完成，但尚未充分回應新條件；團隊接續檢視，當班仍有未解決事項。",
-      "adverse": "這條病程中咳嗽更弱、病人變嗜睡，補氧數字仍不能反映全部風險。 本段未能充分完成補救，已交由資深團隊接續處理，並保留尚未釐清的風險。"
+      "adverse": "這條病程中咳嗽更弱、病人變嗜睡，補氧數字仍不能反映全部風險。 本段未能充分完成補救，已交由資深團隊接續處理，並保留尚未釐清的風險。",
+      "plan_alt1": "後續安排採用了「等血氧降到極低才通知」。本段仍需重新檢視：可能延遲呼吸安全支援。團隊接續處理尚未解除的風險；先前已完成的評估與紀錄仍保留，不據此推定新增病情或永久損傷。",
+      "plan_alt2": "後續安排採用了「只寫頸髓損傷，省略今晚變化」。本段仍需重新檢視：病名不能代替動態呼吸資料。團隊接續處理尚未解除的風險；先前已完成的評估與紀錄仍保留，不據此推定新增病情或永久損傷。"
     },
     "outcomeMeta": {
       "planned": {
@@ -23687,12 +23947,16 @@ export const PUBLIC_CASES = [
         "label": "補救後仍需追蹤",
         "quality": "recovery"
       },
-      "partial": {
-        "label": "交接仍有缺口",
-        "quality": "adverse"
-      },
       "adverse": {
         "label": "不良病程／待辦升級",
+        "quality": "adverse"
+      },
+      "plan_alt1": {
+        "label": "後續處置風險未解除",
+        "quality": "adverse"
+      },
+      "plan_alt2": {
+        "label": "後續處置風險未解除",
         "quality": "adverse"
       }
     },
@@ -23724,7 +23988,8 @@ export const PUBLIC_CASES = [
         "必須回應功能與意識變化，不繼續等待單一數字。",
         "本案可走即時處理、補救與風險未解除等路徑；情境後果不代表真實發生機率。"
       ]
-    }
+    },
+    "vitalsMode": "narrative"
   },
   {
     "id": "b97",
@@ -23906,11 +24171,11 @@ export const PUBLIC_CASES = [
             "min": 5,
             "next": "done",
             "state": "handoffRisk",
-            "consequence": "部分安排已完成，但尚未充分回應新條件；團隊接續檢視，當班仍有未解決事項。",
-            "say": "部分安排已完成，但尚未充分回應新條件；團隊接續檢視，當班仍有未解決事項。",
+            "consequence": "後續安排採用了「血壓回升就不再追可能出血」。本段仍需重新檢視：支持反應不會自動排除持續病因。團隊接續處理尚未解除的風險；先前已完成的評估與紀錄仍保留，不據此推定新增病情或永久損傷。",
+            "say": "後續安排採用了「血壓回升就不再追可能出血」。本段仍需重新檢視：支持反應不會自動排除持續病因。團隊接續處理尚未解除的風險；先前已完成的評估與紀錄仍保留，不據此推定新增病情或永久損傷。",
             "skill": "handover",
             "why": "支持反應不會自動排除持續病因。",
-            "outcome": "partial"
+            "outcome": "plan_alt1"
           },
           {
             "id": "alt2",
@@ -23919,11 +24184,11 @@ export const PUBLIC_CASES = [
             "min": 5,
             "next": "done",
             "state": "handoffRisk",
-            "consequence": "這條病程中血壓再次下降，原本只用一種休克解釋的計畫不足。 本段未能充分完成補救，已交由資深團隊接續處理，並保留尚未釐清的風險。",
-            "say": "這條病程中血壓再次下降，原本只用一種休克解釋的計畫不足。 本段未能充分完成補救，已交由資深團隊接續處理，並保留尚未釐清的風險。",
+            "consequence": "後續安排採用了「把 spinal shock 與所有循環休克直接畫等號」。本段仍需重新檢視：神經反射狀態與循環機轉不能直接互換。團隊接續處理尚未解除的風險；先前已完成的評估與紀錄仍保留，不據此推定新增病情或永久損傷。",
+            "say": "後續安排採用了「把 spinal shock 與所有循環休克直接畫等號」。本段仍需重新檢視：神經反射狀態與循環機轉不能直接互換。團隊接續處理尚未解除的風險；先前已完成的評估與紀錄仍保留，不據此推定新增病情或永久損傷。",
             "skill": "handover",
             "why": "神經反射狀態與循環機轉不能直接互換。",
-            "outcome": "adverse"
+            "outcome": "plan_alt2"
           }
         ]
       },
@@ -23984,8 +24249,9 @@ export const PUBLIC_CASES = [
     "results": {
       "planned": "持續整合灌流、呼吸、神經與檢查結果，依反應更新診斷與計畫；完成本段評估與交接，後續仍需按團隊計畫追蹤。",
       "recovered": "立即按多重外傷重新評估灌流與出血，召集相關團隊並調整支持；已啟動補救並交接，先前未解決的風險仍需接續確認，不保證恢復。",
-      "partial": "部分安排已完成，但尚未充分回應新條件；團隊接續檢視，當班仍有未解決事項。",
-      "adverse": "這條病程中血壓再次下降，原本只用一種休克解釋的計畫不足。 本段未能充分完成補救，已交由資深團隊接續處理，並保留尚未釐清的風險。"
+      "adverse": "這條病程中血壓再次下降，原本只用一種休克解釋的計畫不足。 本段未能充分完成補救，已交由資深團隊接續處理，並保留尚未釐清的風險。",
+      "plan_alt1": "後續安排採用了「血壓回升就不再追可能出血」。本段仍需重新檢視：支持反應不會自動排除持續病因。團隊接續處理尚未解除的風險；先前已完成的評估與紀錄仍保留，不據此推定新增病情或永久損傷。",
+      "plan_alt2": "後續安排採用了「把 spinal shock 與所有循環休克直接畫等號」。本段仍需重新檢視：神經反射狀態與循環機轉不能直接互換。團隊接續處理尚未解除的風險；先前已完成的評估與紀錄仍保留，不據此推定新增病情或永久損傷。"
     },
     "outcomeMeta": {
       "planned": {
@@ -23996,12 +24262,16 @@ export const PUBLIC_CASES = [
         "label": "補救後仍需追蹤",
         "quality": "recovery"
       },
-      "partial": {
-        "label": "交接仍有缺口",
-        "quality": "adverse"
-      },
       "adverse": {
         "label": "不良病程／待辦升級",
+        "quality": "adverse"
+      },
+      "plan_alt1": {
+        "label": "後續處置風險未解除",
+        "quality": "adverse"
+      },
+      "plan_alt2": {
+        "label": "後續處置風險未解除",
         "quality": "adverse"
       }
     },
@@ -24033,7 +24303,8 @@ export const PUBLIC_CASES = [
         "補救需要重新開放鑑別，不能固守最初標籤。",
         "本案可走即時處理、補救與風險未解除等路徑；情境後果不代表真實發生機率。"
       ]
-    }
+    },
+    "vitalsMode": "narrative"
   },
   {
     "id": "b98",
@@ -24215,11 +24486,11 @@ export const PUBLIC_CASES = [
             "min": 5,
             "next": "done",
             "state": "handoffRisk",
-            "consequence": "部分安排已完成，但尚未充分回應新條件；團隊接續檢視，當班仍有未解決事項。",
-            "say": "部分安排已完成，但尚未充分回應新條件；團隊接續檢視，當班仍有未解決事項。",
+            "consequence": "後續安排採用了「所有神經檢查都固定等數週再做」。本段仍需重新檢視：新的病因疑慮可能需要更早處理。團隊接續處理尚未解除的風險；先前已完成的評估與紀錄仍保留，不據此推定新增病情或永久損傷。",
+            "say": "後續安排採用了「所有神經檢查都固定等數週再做」。本段仍需重新檢視：新的病因疑慮可能需要更早處理。團隊接續處理尚未解除的風險；先前已完成的評估與紀錄仍保留，不據此推定新增病情或永久損傷。",
             "skill": "handover",
             "why": "新的病因疑慮可能需要更早處理。",
-            "outcome": "partial"
+            "outcome": "plan_alt1"
           },
           {
             "id": "alt2",
@@ -24228,11 +24499,11 @@ export const PUBLIC_CASES = [
             "min": 5,
             "next": "done",
             "state": "handoffRisk",
-            "consequence": "這條病程中無力範圍擴大，原先擺位假設不能完整解釋。 本段未能充分完成補救，已交由資深團隊接續處理，並保留尚未釐清的風險。",
-            "say": "這條病程中無力範圍擴大，原先擺位假設不能完整解釋。 本段未能充分完成補救，已交由資深團隊接續處理，並保留尚未釐清的風險。",
+            "consequence": "後續安排採用了「復健後有一點改善便取消原因評估」。本段仍需重新檢視：改善不等於所有風險已排除。團隊接續處理尚未解除的風險；先前已完成的評估與紀錄仍保留，不據此推定新增病情或永久損傷。",
+            "say": "後續安排採用了「復健後有一點改善便取消原因評估」。本段仍需重新檢視：改善不等於所有風險已排除。團隊接續處理尚未解除的風險；先前已完成的評估與紀錄仍保留，不據此推定新增病情或永久損傷。",
             "skill": "handover",
             "why": "改善不等於所有風險已排除。",
-            "outcome": "adverse"
+            "outcome": "plan_alt2"
           }
         ]
       },
@@ -24293,8 +24564,9 @@ export const PUBLIC_CASES = [
     "results": {
       "planned": "由團隊依手術與檢查決定影像或後續檢測時機，建立可比較基準；完成本段評估與交接，後續仍需按團隊計畫追蹤。",
       "recovered": "立即重評神經定位與手術背景，升級相關專科與適當檢查；已啟動補救並交接，先前未解決的風險仍需接續確認，不保證恢復。",
-      "partial": "部分安排已完成，但尚未充分回應新條件；團隊接續檢視，當班仍有未解決事項。",
-      "adverse": "這條病程中無力範圍擴大，原先擺位假設不能完整解釋。 本段未能充分完成補救，已交由資深團隊接續處理，並保留尚未釐清的風險。"
+      "adverse": "這條病程中無力範圍擴大，原先擺位假設不能完整解釋。 本段未能充分完成補救，已交由資深團隊接續處理，並保留尚未釐清的風險。",
+      "plan_alt1": "後續安排採用了「所有神經檢查都固定等數週再做」。本段仍需重新檢視：新的病因疑慮可能需要更早處理。團隊接續處理尚未解除的風險；先前已完成的評估與紀錄仍保留，不據此推定新增病情或永久損傷。",
+      "plan_alt2": "後續安排採用了「復健後有一點改善便取消原因評估」。本段仍需重新檢視：改善不等於所有風險已排除。團隊接續處理尚未解除的風險；先前已完成的評估與紀錄仍保留，不據此推定新增病情或永久損傷。"
     },
     "outcomeMeta": {
       "planned": {
@@ -24305,12 +24577,16 @@ export const PUBLIC_CASES = [
         "label": "補救後仍需追蹤",
         "quality": "recovery"
       },
-      "partial": {
-        "label": "交接仍有缺口",
-        "quality": "adverse"
-      },
       "adverse": {
         "label": "不良病程／待辦升級",
+        "quality": "adverse"
+      },
+      "plan_alt1": {
+        "label": "後續處置風險未解除",
+        "quality": "adverse"
+      },
+      "plan_alt2": {
+        "label": "後續處置風險未解除",
         "quality": "adverse"
       }
     },
@@ -24342,7 +24618,8 @@ export const PUBLIC_CASES = [
         "新增資料要求更新假設，而不是把所有症狀塞回原解釋。",
         "本案可走即時處理、補救與風險未解除等路徑；情境後果不代表真實發生機率。"
       ]
-    }
+    },
+    "vitalsMode": "narrative"
   },
   {
     "id": "b99",
@@ -24524,11 +24801,11 @@ export const PUBLIC_CASES = [
             "min": 5,
             "next": "done",
             "state": "handoffRisk",
-            "consequence": "部分安排已完成，但尚未充分回應新條件；團隊接續檢視，當班仍有未解決事項。",
-            "say": "部分安排已完成，但尚未充分回應新條件；團隊接續檢視，當班仍有未解決事項。",
+            "consequence": "後續安排採用了「只有頭痛分數達最高才需回報」。本段仍需重新檢視：其他神經與全身變化同樣重要。團隊接續處理尚未解除的風險；先前已完成的評估與紀錄仍保留，不據此推定新增病情或永久損傷。",
+            "say": "後續安排採用了「只有頭痛分數達最高才需回報」。本段仍需重新檢視：其他神經與全身變化同樣重要。團隊接續處理尚未解除的風險；先前已完成的評估與紀錄仍保留，不據此推定新增病情或永久損傷。",
             "skill": "handover",
             "why": "其他神經與全身變化同樣重要。",
-            "outcome": "partial"
+            "outcome": "plan_alt1"
           },
           {
             "id": "alt2",
@@ -24537,11 +24814,11 @@ export const PUBLIC_CASES = [
             "min": 5,
             "next": "done",
             "state": "handoffRisk",
-            "consequence": "這條病程中發燒伴新腿麻，原來單純頭痛觀察計畫不再適用。 本段未能充分完成補救，已交由資深團隊接續處理，並保留尚未釐清的風險。",
-            "say": "這條病程中發燒伴新腿麻，原來單純頭痛觀察計畫不再適用。 本段未能充分完成補救，已交由資深團隊接續處理，並保留尚未釐清的風險。",
+            "consequence": "後續安排採用了「單純敷料乾一次即可取消後續觀察」。本段仍需重新檢視：一次外觀改善不能保證風險已結束。團隊接續處理尚未解除的風險；先前已完成的評估與紀錄仍保留，不據此推定新增病情或永久損傷。",
+            "say": "後續安排採用了「單純敷料乾一次即可取消後續觀察」。本段仍需重新檢視：一次外觀改善不能保證風險已結束。團隊接續處理尚未解除的風險；先前已完成的評估與紀錄仍保留，不據此推定新增病情或永久損傷。",
             "skill": "handover",
             "why": "一次外觀改善不能保證風險已結束。",
-            "outcome": "adverse"
+            "outcome": "plan_alt2"
           }
         ]
       },
@@ -24602,8 +24879,9 @@ export const PUBLIC_CASES = [
     "results": {
       "planned": "新無力、意識或感染徵象及滲液變化都要即時重評與回報；完成本段評估與交接，後續仍需按團隊計畫追蹤。",
       "recovered": "立即重新評估感染與神經，通知手術團隊調整檢查及處置；已啟動補救並交接，先前未解決的風險仍需接續確認，不保證恢復。",
-      "partial": "部分安排已完成，但尚未充分回應新條件；團隊接續檢視，當班仍有未解決事項。",
-      "adverse": "這條病程中發燒伴新腿麻，原來單純頭痛觀察計畫不再適用。 本段未能充分完成補救，已交由資深團隊接續處理，並保留尚未釐清的風險。"
+      "adverse": "這條病程中發燒伴新腿麻，原來單純頭痛觀察計畫不再適用。 本段未能充分完成補救，已交由資深團隊接續處理，並保留尚未釐清的風險。",
+      "plan_alt1": "後續安排採用了「只有頭痛分數達最高才需回報」。本段仍需重新檢視：其他神經與全身變化同樣重要。團隊接續處理尚未解除的風險；先前已完成的評估與紀錄仍保留，不據此推定新增病情或永久損傷。",
+      "plan_alt2": "後續安排採用了「單純敷料乾一次即可取消後續觀察」。本段仍需重新檢視：一次外觀改善不能保證風險已結束。團隊接續處理尚未解除的風險；先前已完成的評估與紀錄仍保留，不據此推定新增病情或永久損傷。"
     },
     "outcomeMeta": {
       "planned": {
@@ -24614,12 +24892,16 @@ export const PUBLIC_CASES = [
         "label": "補救後仍需追蹤",
         "quality": "recovery"
       },
-      "partial": {
-        "label": "交接仍有缺口",
-        "quality": "adverse"
-      },
       "adverse": {
         "label": "不良病程／待辦升級",
+        "quality": "adverse"
+      },
+      "plan_alt1": {
+        "label": "後續處置風險未解除",
+        "quality": "adverse"
+      },
+      "plan_alt2": {
+        "label": "後續處置風險未解除",
         "quality": "adverse"
       }
     },
@@ -24651,7 +24933,8 @@ export const PUBLIC_CASES = [
         "需回應新的症狀組合，不再只重複原來的舒適措施。",
         "本案可走即時處理、補救與風險未解除等路徑；情境後果不代表真實發生機率。"
       ]
-    }
+    },
+    "vitalsMode": "narrative"
   },
   {
     "id": "b100",
@@ -24847,11 +25130,11 @@ export const PUBLIC_CASES = [
             "min": 5,
             "next": "done",
             "state": "handoffRisk",
-            "consequence": "部分安排已完成，但尚未充分回應新條件；團隊接續檢視，當班仍有未解決事項。",
-            "say": "部分安排已完成，但尚未充分回應新條件；團隊接續檢視，當班仍有未解決事項。",
+            "consequence": "後續安排採用了「用 EVD 設定直接套用這條管路」。本段仍需重新檢視：不同裝置與醫囑不應混用。團隊接續處理尚未解除的風險；先前已完成的評估與紀錄仍保留，不據此推定新增病情或永久損傷。",
+            "say": "後續安排採用了「用 EVD 設定直接套用這條管路」。本段仍需重新檢視：不同裝置與醫囑不應混用。團隊接續處理尚未解除的風險；先前已完成的評估與紀錄仍保留，不據此推定新增病情或永久損傷。",
             "skill": "handover",
             "why": "不同裝置與醫囑不應混用。",
-            "outcome": "partial"
+            "outcome": "plan_alt1"
           },
           {
             "id": "alt2",
@@ -24860,11 +25143,11 @@ export const PUBLIC_CASES = [
             "min": 5,
             "next": "done",
             "state": "handoffRisk",
-            "consequence": "這條病程中出現新頭痛，外移前後的系統與神經紀錄不足。 本段未能充分完成補救，已交由資深團隊接續處理，並保留尚未釐清的風險。",
-            "say": "這條病程中出現新頭痛，外移前後的系統與神經紀錄不足。 本段未能充分完成補救，已交由資深團隊接續處理，並保留尚未釐清的風險。",
+            "consequence": "後續安排採用了「只說管子處理好了，其他省略」。本段仍需重新檢視：會遺漏後續需要監測的條件。團隊接續處理尚未解除的風險；先前已完成的評估與紀錄仍保留，不據此推定新增病情或永久損傷。",
+            "say": "後續安排採用了「只說管子處理好了，其他省略」。本段仍需重新檢視：會遺漏後續需要監測的條件。團隊接續處理尚未解除的風險；先前已完成的評估與紀錄仍保留，不據此推定新增病情或永久損傷。",
             "skill": "handover",
             "why": "會遺漏後續需要監測的條件。",
-            "outcome": "adverse"
+            "outcome": "plan_alt2"
           }
         ]
       },
@@ -24930,8 +25213,9 @@ export const PUBLIC_CASES = [
     "results": {
       "planned": "交代外移時點、神經狀態、系統處理與後續感染／引流觀察責任；完成本段評估與交接，後續仍需按團隊計畫追蹤。",
       "recovered": "立即重評病人並聯絡受訓團隊核對專用設備流程及必要檢查；已啟動補救並交接，先前未解決的風險仍需接續確認，不保證恢復。",
-      "partial": "部分安排已完成，但尚未充分回應新條件；團隊接續檢視，當班仍有未解決事項。",
-      "adverse": "這條病程中出現新頭痛，外移前後的系統與神經紀錄不足。 本段未能充分完成補救，已交由資深團隊接續處理，並保留尚未釐清的風險。"
+      "adverse": "這條病程中出現新頭痛，外移前後的系統與神經紀錄不足。 本段未能充分完成補救，已交由資深團隊接續處理，並保留尚未釐清的風險。",
+      "plan_alt1": "後續安排採用了「用 EVD 設定直接套用這條管路」。本段仍需重新檢視：不同裝置與醫囑不應混用。團隊接續處理尚未解除的風險；先前已完成的評估與紀錄仍保留，不據此推定新增病情或永久損傷。",
+      "plan_alt2": "後續安排採用了「只說管子處理好了，其他省略」。本段仍需重新檢視：會遺漏後續需要監測的條件。團隊接續處理尚未解除的風險；先前已完成的評估與紀錄仍保留，不據此推定新增病情或永久損傷。"
     },
     "outcomeMeta": {
       "planned": {
@@ -24942,12 +25226,16 @@ export const PUBLIC_CASES = [
         "label": "補救後仍需追蹤",
         "quality": "recovery"
       },
-      "partial": {
-        "label": "交接仍有缺口",
-        "quality": "adverse"
-      },
       "adverse": {
         "label": "不良病程／待辦升級",
+        "quality": "adverse"
+      },
+      "plan_alt1": {
+        "label": "後續處置風險未解除",
+        "quality": "adverse"
+      },
+      "plan_alt2": {
+        "label": "後續處置風險未解除",
         "quality": "adverse"
       }
     },
@@ -24979,7 +25267,8 @@ export const PUBLIC_CASES = [
         "補救需要設備與病人並看，而不是再做一次非標準回推。",
         "本案可走即時處理、補救與風險未解除等路徑；情境後果不代表真實發生機率。"
       ]
-    }
+    },
+    "vitalsMode": "narrative"
   },
   {
     "id": "b101",
@@ -25161,11 +25450,11 @@ export const PUBLIC_CASES = [
             "min": 5,
             "next": "done",
             "state": "handoffRisk",
-            "consequence": "部分安排已完成，但尚未充分回應新條件；團隊接續檢視，當班仍有未解決事項。",
-            "say": "部分安排已完成，但尚未充分回應新條件；團隊接續檢視，當班仍有未解決事項。",
+            "consequence": "後續安排採用了「輸入支持後一筆血壓正常就不再看引流」。本段仍需重新檢視：單次反應不能排除持續失血。團隊接續處理尚未解除的風險；先前已完成的評估與紀錄仍保留，不據此推定新增病情或永久損傷。",
+            "say": "後續安排採用了「輸入支持後一筆血壓正常就不再看引流」。本段仍需重新檢視：單次反應不能排除持續失血。團隊接續處理尚未解除的風險；先前已完成的評估與紀錄仍保留，不據此推定新增病情或永久損傷。",
             "skill": "handover",
             "why": "單次反應不能排除持續失血。",
-            "outcome": "partial"
+            "outcome": "plan_alt1"
           },
           {
             "id": "alt2",
@@ -25174,11 +25463,11 @@ export const PUBLIC_CASES = [
             "min": 5,
             "next": "done",
             "state": "handoffRisk",
-            "consequence": "這條病程中頭暈加劇且血壓下降，上一筆正常 Hb 不再能支持等待。 本段未能充分完成補救，已交由資深團隊接續處理，並保留尚未釐清的風險。",
-            "say": "這條病程中頭暈加劇且血壓下降，上一筆正常 Hb 不再能支持等待。 本段未能充分完成補救，已交由資深團隊接續處理，並保留尚未釐清的風險。",
+            "consequence": "後續安排採用了「只按固定 Hb 數值決定所有支持，不看症狀」。本段仍需重新檢視：支持需要結合臨床與個別風險。團隊接續處理尚未解除的風險；先前已完成的評估與紀錄仍保留，不據此推定新增病情或永久損傷。",
+            "say": "後續安排採用了「只按固定 Hb 數值決定所有支持，不看症狀」。本段仍需重新檢視：支持需要結合臨床與個別風險。團隊接續處理尚未解除的風險；先前已完成的評估與紀錄仍保留，不據此推定新增病情或永久損傷。",
             "skill": "handover",
             "why": "支持需要結合臨床與個別風險。",
-            "outcome": "adverse"
+            "outcome": "plan_alt2"
           }
         ]
       },
@@ -25239,8 +25528,9 @@ export const PUBLIC_CASES = [
     "results": {
       "planned": "追蹤灌流與呼吸、神經及引流反應，同步確認出血控制與支持計畫；完成本段評估與交接，後續仍需按團隊計畫追蹤。",
       "recovered": "立即升級循環與出血評估，協調手術團隊及必要檢查／血品支持；已啟動補救並交接，先前未解決的風險仍需接續確認，不保證恢復。",
-      "partial": "部分安排已完成，但尚未充分回應新條件；團隊接續檢視，當班仍有未解決事項。",
-      "adverse": "這條病程中頭暈加劇且血壓下降，上一筆正常 Hb 不再能支持等待。 本段未能充分完成補救，已交由資深團隊接續處理，並保留尚未釐清的風險。"
+      "adverse": "這條病程中頭暈加劇且血壓下降，上一筆正常 Hb 不再能支持等待。 本段未能充分完成補救，已交由資深團隊接續處理，並保留尚未釐清的風險。",
+      "plan_alt1": "後續安排採用了「輸入支持後一筆血壓正常就不再看引流」。本段仍需重新檢視：單次反應不能排除持續失血。團隊接續處理尚未解除的風險；先前已完成的評估與紀錄仍保留，不據此推定新增病情或永久損傷。",
+      "plan_alt2": "後續安排採用了「只按固定 Hb 數值決定所有支持，不看症狀」。本段仍需重新檢視：支持需要結合臨床與個別風險。團隊接續處理尚未解除的風險；先前已完成的評估與紀錄仍保留，不據此推定新增病情或永久損傷。"
     },
     "outcomeMeta": {
       "planned": {
@@ -25251,12 +25541,16 @@ export const PUBLIC_CASES = [
         "label": "補救後仍需追蹤",
         "quality": "recovery"
       },
-      "partial": {
-        "label": "交接仍有缺口",
-        "quality": "adverse"
-      },
       "adverse": {
         "label": "不良病程／待辦升級",
+        "quality": "adverse"
+      },
+      "plan_alt1": {
+        "label": "後續處置風險未解除",
+        "quality": "adverse"
+      },
+      "plan_alt2": {
+        "label": "後續處置風險未解除",
         "quality": "adverse"
       }
     },
@@ -25288,7 +25582,8 @@ export const PUBLIC_CASES = [
         "補救必須重新看當下灌流及持續來源。",
         "本案可走即時處理、補救與風險未解除等路徑；情境後果不代表真實發生機率。"
       ]
-    }
+    },
+    "vitalsMode": "narrative"
   },
   {
     "id": "b102",
@@ -25470,11 +25765,11 @@ export const PUBLIC_CASES = [
             "min": 5,
             "next": "done",
             "state": "handoffRisk",
-            "consequence": "部分安排已完成，但尚未充分回應新條件；團隊接續檢視，當班仍有未解決事項。",
-            "say": "部分安排已完成，但尚未充分回應新條件；團隊接續檢視，當班仍有未解決事項。",
+            "consequence": "後續安排採用了「症狀消失就自行接回同袋」。本段仍需重新檢視：需完成反應與安全評估，不應自行決定。團隊接續處理尚未解除的風險；先前已完成的評估與紀錄仍保留，不據此推定新增病情或永久損傷。",
+            "say": "後續安排採用了「症狀消失就自行接回同袋」。本段仍需重新檢視：需完成反應與安全評估，不應自行決定。團隊接續處理尚未解除的風險；先前已完成的評估與紀錄仍保留，不據此推定新增病情或永久損傷。",
             "skill": "handover",
             "why": "需完成反應與安全評估，不應自行決定。",
-            "outcome": "partial"
+            "outcome": "plan_alt1"
           },
           {
             "id": "alt2",
@@ -25483,11 +25778,11 @@ export const PUBLIC_CASES = [
             "min": 5,
             "next": "done",
             "state": "handoffRisk",
-            "consequence": "這條病程中呼吸與循環變化持續，輸注與症狀時點尚未完成核對。 本段未能充分完成補救，已交由資深團隊接續處理，並保留尚未釐清的風險。",
-            "say": "這條病程中呼吸與循環變化持續，輸注與症狀時點尚未完成核對。 本段未能充分完成補救，已交由資深團隊接續處理，並保留尚未釐清的風險。",
+            "consequence": "後續安排採用了「把所有反應都定為過敏，不做其他鑑別」。本段仍需重新檢視：不同病因可能需要不同處理，不能只靠表現分類。團隊接續處理尚未解除的風險；先前已完成的評估與紀錄仍保留，不據此推定新增病情或永久損傷。",
+            "say": "後續安排採用了「把所有反應都定為過敏，不做其他鑑別」。本段仍需重新檢視：不同病因可能需要不同處理，不能只靠表現分類。團隊接續處理尚未解除的風險；先前已完成的評估與紀錄仍保留，不據此推定新增病情或永久損傷。",
             "skill": "handover",
             "why": "不同病因可能需要不同處理，不能只靠表現分類。",
-            "outcome": "adverse"
+            "outcome": "plan_alt2"
           }
         ]
       },
@@ -25548,8 +25843,9 @@ export const PUBLIC_CASES = [
     "results": {
       "planned": "核對事件時間、製品與病人、必要檢驗及追蹤，由團隊決定後續輸血；完成本段評估與交接，後續仍需按團隊計畫追蹤。",
       "recovered": "立即依急性輸血反應流程重評並升級支持，聯絡血庫與團隊取得可靠資料；已啟動補救並交接，先前未解決的風險仍需接續確認，不保證恢復。",
-      "partial": "部分安排已完成，但尚未充分回應新條件；團隊接續檢視，當班仍有未解決事項。",
-      "adverse": "這條病程中呼吸與循環變化持續，輸注與症狀時點尚未完成核對。 本段未能充分完成補救，已交由資深團隊接續處理，並保留尚未釐清的風險。"
+      "adverse": "這條病程中呼吸與循環變化持續，輸注與症狀時點尚未完成核對。 本段未能充分完成補救，已交由資深團隊接續處理，並保留尚未釐清的風險。",
+      "plan_alt1": "後續安排採用了「症狀消失就自行接回同袋」。本段仍需重新檢視：需完成反應與安全評估，不應自行決定。團隊接續處理尚未解除的風險；先前已完成的評估與紀錄仍保留，不據此推定新增病情或永久損傷。",
+      "plan_alt2": "後續安排採用了「把所有反應都定為過敏，不做其他鑑別」。本段仍需重新檢視：不同病因可能需要不同處理，不能只靠表現分類。團隊接續處理尚未解除的風險；先前已完成的評估與紀錄仍保留，不據此推定新增病情或永久損傷。"
     },
     "outcomeMeta": {
       "planned": {
@@ -25560,12 +25856,16 @@ export const PUBLIC_CASES = [
         "label": "補救後仍需追蹤",
         "quality": "recovery"
       },
-      "partial": {
-        "label": "交接仍有缺口",
-        "quality": "adverse"
-      },
       "adverse": {
         "label": "不良病程／待辦升級",
+        "quality": "adverse"
+      },
+      "plan_alt1": {
+        "label": "後續處置風險未解除",
+        "quality": "adverse"
+      },
+      "plan_alt2": {
+        "label": "後續處置風險未解除",
         "quality": "adverse"
       }
     },
@@ -25597,7 +25897,8 @@ export const PUBLIC_CASES = [
         "補救要同時停止可疑暴露、處理病人與釐清事件。",
         "本案可走即時處理、補救與風險未解除等路徑；情境後果不代表真實發生機率。"
       ]
-    }
+    },
+    "vitalsMode": "narrative"
   },
   {
     "id": "b103",
@@ -25779,11 +26080,11 @@ export const PUBLIC_CASES = [
             "min": 5,
             "next": "done",
             "state": "handoffRisk",
-            "consequence": "部分安排已完成，但尚未充分回應新條件；團隊接續檢視，當班仍有未解決事項。",
-            "say": "部分安排已完成，但尚未充分回應新條件；團隊接續檢視，當班仍有未解決事項。",
+            "consequence": "後續安排採用了「腎功能一點改善就恢復所有舊劑量」。本段仍需重新檢視：恢復策略仍需依趨勢與藥物判斷。團隊接續處理尚未解除的風險；先前已完成的評估與紀錄仍保留，不據此推定新增病情或永久損傷。",
+            "say": "後續安排採用了「腎功能一點改善就恢復所有舊劑量」。本段仍需重新檢視：恢復策略仍需依趨勢與藥物判斷。團隊接續處理尚未解除的風險；先前已完成的評估與紀錄仍保留，不據此推定新增病情或永久損傷。",
             "skill": "handover",
             "why": "恢復策略仍需依趨勢與藥物判斷。",
-            "outcome": "partial"
+            "outcome": "plan_alt1"
           },
           {
             "id": "alt2",
@@ -25792,11 +26093,11 @@ export const PUBLIC_CASES = [
             "min": 5,
             "next": "done",
             "state": "handoffRisk",
-            "consequence": "這條病程中嗜睡加重，實際用藥與最新腎功能未被整合。 本段未能充分完成補救，已交由資深團隊接續處理，並保留尚未釐清的風險。",
-            "say": "這條病程中嗜睡加重，實際用藥與最新腎功能未被整合。 本段未能充分完成補救，已交由資深團隊接續處理，並保留尚未釐清的風險。",
+            "consequence": "後續安排採用了「只追藥物濃度不看臨床狀態」。本段仍需重新檢視：濃度需要配合採檢時點與臨床解讀。團隊接續處理尚未解除的風險；先前已完成的評估與紀錄仍保留，不據此推定新增病情或永久損傷。",
+            "say": "後續安排採用了「只追藥物濃度不看臨床狀態」。本段仍需重新檢視：濃度需要配合採檢時點與臨床解讀。團隊接續處理尚未解除的風險；先前已完成的評估與紀錄仍保留，不據此推定新增病情或永久損傷。",
             "skill": "handover",
             "why": "濃度需要配合採檢時點與臨床解讀。",
-            "outcome": "adverse"
+            "outcome": "plan_alt2"
           }
         ]
       },
@@ -25857,8 +26158,9 @@ export const PUBLIC_CASES = [
     "results": {
       "planned": "持續評估意識、步態、腎功能及發作風險，清楚交接調整與復評條件；完成本段評估與交接，後續仍需按團隊計畫追蹤。",
       "recovered": "立即重評安全與神經急症，請藥師和治療團隊核實暴露並調整計畫；已啟動補救並交接，先前未解決的風險仍需接續確認，不保證恢復。",
-      "partial": "部分安排已完成，但尚未充分回應新條件；團隊接續檢視，當班仍有未解決事項。",
-      "adverse": "這條病程中嗜睡加重，實際用藥與最新腎功能未被整合。 本段未能充分完成補救，已交由資深團隊接續處理，並保留尚未釐清的風險。"
+      "adverse": "這條病程中嗜睡加重，實際用藥與最新腎功能未被整合。 本段未能充分完成補救，已交由資深團隊接續處理，並保留尚未釐清的風險。",
+      "plan_alt1": "後續安排採用了「腎功能一點改善就恢復所有舊劑量」。本段仍需重新檢視：恢復策略仍需依趨勢與藥物判斷。團隊接續處理尚未解除的風險；先前已完成的評估與紀錄仍保留，不據此推定新增病情或永久損傷。",
+      "plan_alt2": "後續安排採用了「只追藥物濃度不看臨床狀態」。本段仍需重新檢視：濃度需要配合採檢時點與臨床解讀。團隊接續處理尚未解除的風險；先前已完成的評估與紀錄仍保留，不據此推定新增病情或永久損傷。"
     },
     "outcomeMeta": {
       "planned": {
@@ -25869,12 +26171,16 @@ export const PUBLIC_CASES = [
         "label": "補救後仍需追蹤",
         "quality": "recovery"
       },
-      "partial": {
-        "label": "交接仍有缺口",
-        "quality": "adverse"
-      },
       "adverse": {
         "label": "不良病程／待辦升級",
+        "quality": "adverse"
+      },
+      "plan_alt1": {
+        "label": "後續處置風險未解除",
+        "quality": "adverse"
+      },
+      "plan_alt2": {
+        "label": "後續處置風險未解除",
         "quality": "adverse"
       }
     },
@@ -25906,7 +26212,8 @@ export const PUBLIC_CASES = [
         "補救要避免單一歸因，同時處理可能藥物與非藥物因素。",
         "本案可走即時處理、補救與風險未解除等路徑；情境後果不代表真實發生機率。"
       ]
-    }
+    },
+    "vitalsMode": "narrative"
   },
   {
     "id": "b104",
@@ -26088,11 +26395,11 @@ export const PUBLIC_CASES = [
             "min": 5,
             "next": "done",
             "state": "handoffRisk",
-            "consequence": "部分安排已完成，但尚未充分回應新條件；團隊接續檢視，當班仍有未解決事項。",
-            "say": "部分安排已完成，但尚未充分回應新條件；團隊接續檢視，當班仍有未解決事項。",
+            "consequence": "後續安排採用了「只要睡著就視為止痛足夠」。本段仍需重新檢視：睡眠或嗜睡不等同疼痛改善且安全。團隊接續處理尚未解除的風險；先前已完成的評估與紀錄仍保留，不據此推定新增病情或永久損傷。",
+            "say": "後續安排採用了「只要睡著就視為止痛足夠」。本段仍需重新檢視：睡眠或嗜睡不等同疼痛改善且安全。團隊接續處理尚未解除的風險；先前已完成的評估與紀錄仍保留，不據此推定新增病情或永久損傷。",
             "skill": "handover",
             "why": "睡眠或嗜睡不等同疼痛改善且安全。",
-            "outcome": "partial"
+            "outcome": "plan_alt1"
           },
           {
             "id": "alt2",
@@ -26101,11 +26408,11 @@ export const PUBLIC_CASES = [
             "min": 5,
             "next": "done",
             "state": "handoffRisk",
-            "consequence": "這條病程中疼痛仍在且嗜睡增加，原藥物安排未因腎功能更新。 本段未能充分完成補救，已交由資深團隊接續處理，並保留尚未釐清的風險。",
-            "say": "這條病程中疼痛仍在且嗜睡增加，原藥物安排未因腎功能更新。 本段未能充分完成補救，已交由資深團隊接續處理，並保留尚未釐清的風險。",
+            "consequence": "後續安排採用了「只追痛分，不問新無力或排尿變化」。本段仍需重新檢視：可能漏掉其他術後問題。團隊接續處理尚未解除的風險；先前已完成的評估與紀錄仍保留，不據此推定新增病情或永久損傷。",
+            "say": "後續安排採用了「只追痛分，不問新無力或排尿變化」。本段仍需重新檢視：可能漏掉其他術後問題。團隊接續處理尚未解除的風險；先前已完成的評估與紀錄仍保留，不據此推定新增病情或永久損傷。",
             "skill": "handover",
             "why": "可能漏掉其他術後問題。",
-            "outcome": "adverse"
+            "outcome": "plan_alt2"
           }
         ]
       },
@@ -26166,8 +26473,9 @@ export const PUBLIC_CASES = [
     "results": {
       "planned": "追蹤疼痛功能、呼吸意識及腎功能反應，調整由團隊承接；完成本段評估與交接，後續仍需按團隊計畫追蹤。",
       "recovered": "重評神經與呼吸及代謝，核對給藥與腎功能並立即請團隊調整；已啟動補救並交接，先前未解決的風險仍需接續確認，不保證恢復。",
-      "partial": "部分安排已完成，但尚未充分回應新條件；團隊接續檢視，當班仍有未解決事項。",
-      "adverse": "這條病程中疼痛仍在且嗜睡增加，原藥物安排未因腎功能更新。 本段未能充分完成補救，已交由資深團隊接續處理，並保留尚未釐清的風險。"
+      "adverse": "這條病程中疼痛仍在且嗜睡增加，原藥物安排未因腎功能更新。 本段未能充分完成補救，已交由資深團隊接續處理，並保留尚未釐清的風險。",
+      "plan_alt1": "後續安排採用了「只要睡著就視為止痛足夠」。本段仍需重新檢視：睡眠或嗜睡不等同疼痛改善且安全。團隊接續處理尚未解除的風險；先前已完成的評估與紀錄仍保留，不據此推定新增病情或永久損傷。",
+      "plan_alt2": "後續安排採用了「只追痛分，不問新無力或排尿變化」。本段仍需重新檢視：可能漏掉其他術後問題。團隊接續處理尚未解除的風險；先前已完成的評估與紀錄仍保留，不據此推定新增病情或永久損傷。"
     },
     "outcomeMeta": {
       "planned": {
@@ -26178,12 +26486,16 @@ export const PUBLIC_CASES = [
         "label": "補救後仍需追蹤",
         "quality": "recovery"
       },
-      "partial": {
-        "label": "交接仍有缺口",
-        "quality": "adverse"
-      },
       "adverse": {
         "label": "不良病程／待辦升級",
+        "quality": "adverse"
+      },
+      "plan_alt1": {
+        "label": "後續處置風險未解除",
+        "quality": "adverse"
+      },
+      "plan_alt2": {
+        "label": "後續處置風險未解除",
         "quality": "adverse"
       }
     },
@@ -26215,7 +26527,8 @@ export const PUBLIC_CASES = [
         "補救須避免在未釐清時再疊加同類處理。",
         "本案可走即時處理、補救與風險未解除等路徑；情境後果不代表真實發生機率。"
       ]
-    }
+    },
+    "vitalsMode": "narrative"
   },
   {
     "id": "b105",
@@ -26397,11 +26710,11 @@ export const PUBLIC_CASES = [
             "min": 5,
             "next": "done",
             "state": "handoffRisk",
-            "consequence": "部分安排已完成，但尚未充分回應新條件；團隊接續檢視，當班仍有未解決事項。",
-            "say": "部分安排已完成，但尚未充分回應新條件；團隊接續檢視，當班仍有未解決事項。",
+            "consequence": "後續安排採用了「醒了就不必再追藥效與睡眠呼吸」。本段仍需重新檢視：病況與殘餘藥效可能再變化。團隊接續處理尚未解除的風險；先前已完成的評估與紀錄仍保留，不據此推定新增病情或永久損傷。",
+            "say": "後續安排採用了「醒了就不必再追藥效與睡眠呼吸」。本段仍需重新檢視：病況與殘餘藥效可能再變化。團隊接續處理尚未解除的風險；先前已完成的評估與紀錄仍保留，不據此推定新增病情或永久損傷。",
             "skill": "handover",
             "why": "病況與殘餘藥效可能再變化。",
-            "outcome": "partial"
+            "outcome": "plan_alt1"
           },
           {
             "id": "alt2",
@@ -26410,11 +26723,11 @@ export const PUBLIC_CASES = [
             "min": 5,
             "next": "done",
             "state": "handoffRisk",
-            "consequence": "這條病程中難喚醒加重，補氧數字仍在正常範圍。 本段未能充分完成補救，已交由資深團隊接續處理，並保留尚未釐清的風險。",
-            "say": "這條病程中難喚醒加重，補氧數字仍在正常範圍。 本段未能充分完成補救，已交由資深團隊接續處理，並保留尚未釐清的風險。",
+            "consequence": "後續安排採用了「只寫血氧正常，不寫停頓」。本段仍需重新檢視：會讓下一班看不到真正問題。團隊接續處理尚未解除的風險；先前已完成的評估與紀錄仍保留，不據此推定新增病情或永久損傷。",
+            "say": "後續安排採用了「只寫血氧正常，不寫停頓」。本段仍需重新檢視：會讓下一班看不到真正問題。團隊接續處理尚未解除的風險；先前已完成的評估與紀錄仍保留，不據此推定新增病情或永久損傷。",
             "skill": "handover",
             "why": "會讓下一班看不到真正問題。",
-            "outcome": "adverse"
+            "outcome": "plan_alt2"
           }
         ]
       },
@@ -26475,8 +26788,9 @@ export const PUBLIC_CASES = [
     "results": {
       "planned": "記錄停頓與意識趨勢、用藥反應、監測與再惡化處理計畫；完成本段評估與交接，後續仍需按團隊計畫追蹤。",
       "recovered": "立即依氣道與通氣危險升級評估及支持，不等待血氧下降；已啟動補救並交接，先前未解決的風險仍需接續確認，不保證恢復。",
-      "partial": "部分安排已完成，但尚未充分回應新條件；團隊接續檢視，當班仍有未解決事項。",
-      "adverse": "這條病程中難喚醒加重，補氧數字仍在正常範圍。 本段未能充分完成補救，已交由資深團隊接續處理，並保留尚未釐清的風險。"
+      "adverse": "這條病程中難喚醒加重，補氧數字仍在正常範圍。 本段未能充分完成補救，已交由資深團隊接續處理，並保留尚未釐清的風險。",
+      "plan_alt1": "後續安排採用了「醒了就不必再追藥效與睡眠呼吸」。本段仍需重新檢視：病況與殘餘藥效可能再變化。團隊接續處理尚未解除的風險；先前已完成的評估與紀錄仍保留，不據此推定新增病情或永久損傷。",
+      "plan_alt2": "後續安排採用了「只寫血氧正常，不寫停頓」。本段仍需重新檢視：會讓下一班看不到真正問題。團隊接續處理尚未解除的風險；先前已完成的評估與紀錄仍保留，不據此推定新增病情或永久損傷。"
     },
     "outcomeMeta": {
       "planned": {
@@ -26487,12 +26801,16 @@ export const PUBLIC_CASES = [
         "label": "補救後仍需追蹤",
         "quality": "recovery"
       },
-      "partial": {
-        "label": "交接仍有缺口",
-        "quality": "adverse"
-      },
       "adverse": {
         "label": "不良病程／待辦升級",
+        "quality": "adverse"
+      },
+      "plan_alt1": {
+        "label": "後續處置風險未解除",
+        "quality": "adverse"
+      },
+      "plan_alt2": {
+        "label": "後續處置風險未解除",
         "quality": "adverse"
       }
     },
@@ -26524,7 +26842,8 @@ export const PUBLIC_CASES = [
         "新狀態必須以功能與通氣評估，而不是只看螢幕。",
         "本案可走即時處理、補救與風險未解除等路徑；情境後果不代表真實發生機率。"
       ]
-    }
+    },
+    "vitalsMode": "narrative"
   },
   {
     "id": "b106",
@@ -26706,11 +27025,11 @@ export const PUBLIC_CASES = [
             "min": 5,
             "next": "done",
             "state": "handoffRisk",
-            "consequence": "部分安排已完成，但尚未充分回應新條件；團隊接續檢視，當班仍有未解決事項。",
-            "say": "部分安排已完成，但尚未充分回應新條件；團隊接續檢視，當班仍有未解決事項。",
+            "consequence": "後續安排採用了「數字回來就不必留下事件紀錄」。本段仍需重新檢視：事件及處理反應有助後續預防。團隊接續處理尚未解除的風險；先前已完成的評估與紀錄仍保留，不據此推定新增病情或永久損傷。",
+            "say": "後續安排採用了「數字回來就不必留下事件紀錄」。本段仍需重新檢視：事件及處理反應有助後續預防。團隊接續處理尚未解除的風險；先前已完成的評估與紀錄仍保留，不據此推定新增病情或永久損傷。",
             "skill": "handover",
             "why": "事件及處理反應有助後續預防。",
-            "outcome": "partial"
+            "outcome": "plan_alt1"
           },
           {
             "id": "alt2",
@@ -26719,11 +27038,11 @@ export const PUBLIC_CASES = [
             "min": 5,
             "next": "done",
             "state": "handoffRisk",
-            "consequence": "這條病程中呼吸更費力且意識變慢，裝置狀況仍未確認。 本段未能充分完成補救，已交由資深團隊接續處理，並保留尚未釐清的風險。",
-            "say": "這條病程中呼吸更費力且意識變慢，裝置狀況仍未確認。 本段未能充分完成補救，已交由資深團隊接續處理，並保留尚未釐清的風險。",
+            "consequence": "後續安排採用了「只把所有呼吸變化歸因痰多」。本段仍需重新檢視：仍可能有其他肺部或全身原因。團隊接續處理尚未解除的風險；先前已完成的評估與紀錄仍保留，不據此推定新增病情或永久損傷。",
+            "say": "後續安排採用了「只把所有呼吸變化歸因痰多」。本段仍需重新檢視：仍可能有其他肺部或全身原因。團隊接續處理尚未解除的風險；先前已完成的評估與紀錄仍保留，不據此推定新增病情或永久損傷。",
             "skill": "handover",
             "why": "仍可能有其他肺部或全身原因。",
-            "outcome": "adverse"
+            "outcome": "plan_alt2"
           }
         ]
       },
@@ -26784,8 +27103,9 @@ export const PUBLIC_CASES = [
     "results": {
       "planned": "重新核對意識與呼吸、分泌物原因、裝置計畫與監測承接；完成本段評估與交接，後續仍需按團隊計畫追蹤。",
       "recovered": "立即升級氣道與急救處理並持續監測，讓受訓人員依流程評估；已啟動補救並交接，先前未解決的風險仍需接續確認，不保證恢復。",
-      "partial": "部分安排已完成，但尚未充分回應新條件；團隊接續檢視，當班仍有未解決事項。",
-      "adverse": "這條病程中呼吸更費力且意識變慢，裝置狀況仍未確認。 本段未能充分完成補救，已交由資深團隊接續處理，並保留尚未釐清的風險。"
+      "adverse": "這條病程中呼吸更費力且意識變慢，裝置狀況仍未確認。 本段未能充分完成補救，已交由資深團隊接續處理，並保留尚未釐清的風險。",
+      "plan_alt1": "後續安排採用了「數字回來就不必留下事件紀錄」。本段仍需重新檢視：事件及處理反應有助後續預防。團隊接續處理尚未解除的風險；先前已完成的評估與紀錄仍保留，不據此推定新增病情或永久損傷。",
+      "plan_alt2": "後續安排採用了「只把所有呼吸變化歸因痰多」。本段仍需重新檢視：仍可能有其他肺部或全身原因。團隊接續處理尚未解除的風險；先前已完成的評估與紀錄仍保留，不據此推定新增病情或永久損傷。"
     },
     "outcomeMeta": {
       "planned": {
@@ -26796,12 +27116,16 @@ export const PUBLIC_CASES = [
         "label": "補救後仍需追蹤",
         "quality": "recovery"
       },
-      "partial": {
-        "label": "交接仍有缺口",
-        "quality": "adverse"
-      },
       "adverse": {
         "label": "不良病程／待辦升級",
+        "quality": "adverse"
+      },
+      "plan_alt1": {
+        "label": "後續處置風險未解除",
+        "quality": "adverse"
+      },
+      "plan_alt2": {
+        "label": "後續處置風險未解除",
         "quality": "adverse"
       }
     },
@@ -26833,7 +27157,8 @@ export const PUBLIC_CASES = [
         "補救需要即時專業支持，而不是繼續等待例行處理。",
         "本案可走即時處理、補救與風險未解除等路徑；情境後果不代表真實發生機率。"
       ]
-    }
+    },
+    "vitalsMode": "narrative"
   },
   {
     "id": "b107",
@@ -27015,11 +27340,11 @@ export const PUBLIC_CASES = [
             "min": 5,
             "next": "done",
             "state": "handoffRisk",
-            "consequence": "部分安排已完成，但尚未充分回應新條件；團隊接續檢視，當班仍有未解決事項。",
-            "say": "部分安排已完成，但尚未充分回應新條件；團隊接續檢視，當班仍有未解決事項。",
+            "consequence": "後續安排採用了「把所有水分與必要藥物永久停掉」。本段仍需重新檢視：需要替代與接續安排，不能無計畫中斷。團隊接續處理尚未解除的風險；先前已完成的評估與紀錄仍保留，不據此推定新增病情或永久損傷。",
+            "say": "後續安排採用了「把所有水分與必要藥物永久停掉」。本段仍需重新檢視：需要替代與接續安排，不能無計畫中斷。團隊接續處理尚未解除的風險；先前已完成的評估與紀錄仍保留，不據此推定新增病情或永久損傷。",
             "skill": "handover",
             "why": "需要替代與接續安排，不能無計畫中斷。",
-            "outcome": "partial"
+            "outcome": "plan_alt1"
           },
           {
             "id": "alt2",
@@ -27028,11 +27353,11 @@ export const PUBLIC_CASES = [
             "min": 5,
             "next": "done",
             "state": "handoffRisk",
-            "consequence": "這條病程中呼吸需求增加，家屬仍不清楚餵食限制。 本段未能充分完成補救，已交由資深團隊接續處理，並保留尚未釐清的風險。",
-            "say": "這條病程中呼吸需求增加，家屬仍不清楚餵食限制。 本段未能充分完成補救，已交由資深團隊接續處理，並保留尚未釐清的風險。",
+            "consequence": "後續安排採用了「只交班發燒，不提餵食與咳嗽事件」。本段仍需重新檢視：會丟掉重要病程與預防資訊。團隊接續處理尚未解除的風險；先前已完成的評估與紀錄仍保留，不據此推定新增病情或永久損傷。",
+            "say": "後續安排採用了「只交班發燒，不提餵食與咳嗽事件」。本段仍需重新檢視：會丟掉重要病程與預防資訊。團隊接續處理尚未解除的風險；先前已完成的評估與紀錄仍保留，不據此推定新增病情或永久損傷。",
             "skill": "handover",
             "why": "會丟掉重要病程與預防資訊。",
-            "outcome": "adverse"
+            "outcome": "plan_alt2"
           }
         ]
       },
@@ -27093,8 +27418,9 @@ export const PUBLIC_CASES = [
     "results": {
       "planned": "明確交代飲食限制、藥物與營養水分路徑、復評及家屬理解；完成本段評估與交接，後續仍需按團隊計畫追蹤。",
       "recovered": "立即重評呼吸與感染嚴重度，修訂可執行吞嚥與給藥計畫並確認理解；已啟動補救並交接，先前未解決的風險仍需接續確認，不保證恢復。",
-      "partial": "部分安排已完成，但尚未充分回應新條件；團隊接續檢視，當班仍有未解決事項。",
-      "adverse": "這條病程中呼吸需求增加，家屬仍不清楚餵食限制。 本段未能充分完成補救，已交由資深團隊接續處理，並保留尚未釐清的風險。"
+      "adverse": "這條病程中呼吸需求增加，家屬仍不清楚餵食限制。 本段未能充分完成補救，已交由資深團隊接續處理，並保留尚未釐清的風險。",
+      "plan_alt1": "後續安排採用了「把所有水分與必要藥物永久停掉」。本段仍需重新檢視：需要替代與接續安排，不能無計畫中斷。團隊接續處理尚未解除的風險；先前已完成的評估與紀錄仍保留，不據此推定新增病情或永久損傷。",
+      "plan_alt2": "後續安排採用了「只交班發燒，不提餵食與咳嗽事件」。本段仍需重新檢視：會丟掉重要病程與預防資訊。團隊接續處理尚未解除的風險；先前已完成的評估與紀錄仍保留，不據此推定新增病情或永久損傷。"
     },
     "outcomeMeta": {
       "planned": {
@@ -27105,12 +27431,16 @@ export const PUBLIC_CASES = [
         "label": "補救後仍需追蹤",
         "quality": "recovery"
       },
-      "partial": {
-        "label": "交接仍有缺口",
-        "quality": "adverse"
-      },
       "adverse": {
         "label": "不良病程／待辦升級",
+        "quality": "adverse"
+      },
+      "plan_alt1": {
+        "label": "後續處置風險未解除",
+        "quality": "adverse"
+      },
+      "plan_alt2": {
+        "label": "後續處置風險未解除",
         "quality": "adverse"
       }
     },
@@ -27142,7 +27472,8 @@ export const PUBLIC_CASES = [
         "補救兼顧當下生理風險與造成反覆暴露的流程缺口。",
         "本案可走即時處理、補救與風險未解除等路徑；情境後果不代表真實發生機率。"
       ]
-    }
+    },
+    "vitalsMode": "narrative"
   },
   {
     "id": "b108",
@@ -27324,11 +27655,11 @@ export const PUBLIC_CASES = [
             "min": 5,
             "next": "done",
             "state": "handoffRisk",
-            "consequence": "部分安排已完成，但尚未充分回應新條件；團隊接續檢視，當班仍有未解決事項。",
-            "say": "部分安排已完成，但尚未充分回應新條件；團隊接續檢視，當班仍有未解決事項。",
+            "consequence": "後續安排採用了「只說不能抗凝，省略可討論條件」。本段仍需重新檢視：會把個別風險變成不明確的絕對禁令。團隊接續處理尚未解除的風險；先前已完成的評估與紀錄仍保留，不據此推定新增病情或永久損傷。",
+            "say": "後續安排採用了「只說不能抗凝，省略可討論條件」。本段仍需重新檢視：會把個別風險變成不明確的絕對禁令。團隊接續處理尚未解除的風險；先前已完成的評估與紀錄仍保留，不據此推定新增病情或永久損傷。",
             "skill": "handover",
             "why": "會把個別風險變成不明確的絕對禁令。",
-            "outcome": "partial"
+            "outcome": "plan_alt1"
           },
           {
             "id": "alt2",
@@ -27337,11 +27668,11 @@ export const PUBLIC_CASES = [
             "min": 5,
             "next": "done",
             "state": "handoffRisk",
-            "consequence": "這條病程中循環進一步不穩，原先以治療受限為由等待已不安全。 本段未能充分完成補救，已交由資深團隊接續處理，並保留尚未釐清的風險。",
-            "say": "這條病程中循環進一步不穩，原先以治療受限為由等待已不安全。 本段未能充分完成補救，已交由資深團隊接續處理，並保留尚未釐清的風險。",
+            "consequence": "後續安排採用了「等所有團隊意見完全一致前停止監測」。本段仍需重新檢視：討論期間仍需持續支持與回報變化。團隊接續處理尚未解除的風險；先前已完成的評估與紀錄仍保留，不據此推定新增病情或永久損傷。",
+            "say": "後續安排採用了「等所有團隊意見完全一致前停止監測」。本段仍需重新檢視：討論期間仍需持續支持與回報變化。團隊接續處理尚未解除的風險；先前已完成的評估與紀錄仍保留，不據此推定新增病情或永久損傷。",
             "skill": "handover",
             "why": "討論期間仍需持續支持與回報變化。",
-            "outcome": "adverse"
+            "outcome": "plan_alt2"
           }
         ]
       },
@@ -27402,8 +27733,9 @@ export const PUBLIC_CASES = [
     "results": {
       "planned": "整理腦出血時間與影像、現在灌流氧合、可能血栓資料與病人目標；完成本段評估與交接，後續仍需按團隊計畫追蹤。",
       "recovered": "立即升級器官支持與跨科緊急決策，明確確認可行策略與承接；已啟動補救並交接，先前未解決的風險仍需接續確認，不保證恢復。",
-      "partial": "部分安排已完成，但尚未充分回應新條件；團隊接續檢視，當班仍有未解決事項。",
-      "adverse": "這條病程中循環進一步不穩，原先以治療受限為由等待已不安全。 本段未能充分完成補救，已交由資深團隊接續處理，並保留尚未釐清的風險。"
+      "adverse": "這條病程中循環進一步不穩，原先以治療受限為由等待已不安全。 本段未能充分完成補救，已交由資深團隊接續處理，並保留尚未釐清的風險。",
+      "plan_alt1": "後續安排採用了「只說不能抗凝，省略可討論條件」。本段仍需重新檢視：會把個別風險變成不明確的絕對禁令。團隊接續處理尚未解除的風險；先前已完成的評估與紀錄仍保留，不據此推定新增病情或永久損傷。",
+      "plan_alt2": "後續安排採用了「等所有團隊意見完全一致前停止監測」。本段仍需重新檢視：討論期間仍需持續支持與回報變化。團隊接續處理尚未解除的風險；先前已完成的評估與紀錄仍保留，不據此推定新增病情或永久損傷。"
     },
     "outcomeMeta": {
       "planned": {
@@ -27414,12 +27746,16 @@ export const PUBLIC_CASES = [
         "label": "補救後仍需追蹤",
         "quality": "recovery"
       },
-      "partial": {
-        "label": "交接仍有缺口",
-        "quality": "adverse"
-      },
       "adverse": {
         "label": "不良病程／待辦升級",
+        "quality": "adverse"
+      },
+      "plan_alt1": {
+        "label": "後續處置風險未解除",
+        "quality": "adverse"
+      },
+      "plan_alt2": {
+        "label": "後續處置風險未解除",
         "quality": "adverse"
       }
     },
@@ -27451,7 +27787,8 @@ export const PUBLIC_CASES = [
         "補救需要在限制下建立積極且一致的處理計畫。",
         "本案可走即時處理、補救與風險未解除等路徑；情境後果不代表真實發生機率。"
       ]
-    }
+    },
+    "vitalsMode": "narrative"
   },
   {
     "id": "b109",
@@ -27633,11 +27970,11 @@ export const PUBLIC_CASES = [
             "min": 5,
             "next": "done",
             "state": "handoffRisk",
-            "consequence": "部分安排已完成，但尚未充分回應新條件；團隊接續檢視，當班仍有未解決事項。",
-            "say": "部分安排已完成，但尚未充分回應新條件；團隊接續檢視，當班仍有未解決事項。",
+            "consequence": "後續安排採用了「只交班目前血鈉，不給之前資料」。本段仍需重新檢視：會讓接班者無法理解矯正速度。團隊接續處理尚未解除的風險；先前已完成的評估與紀錄仍保留，不據此推定新增病情或永久損傷。",
+            "say": "後續安排採用了「只交班目前血鈉，不給之前資料」。本段仍需重新檢視：會讓接班者無法理解矯正速度。團隊接續處理尚未解除的風險；先前已完成的評估與紀錄仍保留，不據此推定新增病情或永久損傷。",
             "skill": "handover",
             "why": "會讓接班者無法理解矯正速度。",
-            "outcome": "partial"
+            "outcome": "plan_alt1"
           },
           {
             "id": "alt2",
@@ -27646,11 +27983,11 @@ export const PUBLIC_CASES = [
             "min": 5,
             "next": "done",
             "state": "handoffRisk",
-            "consequence": "這條病程中大量利尿持續，累積矯正趨勢已需緊急重新檢視。 本段未能充分完成補救，已交由資深團隊接續處理，並保留尚未釐清的風險。",
-            "say": "這條病程中大量利尿持續，累積矯正趨勢已需緊急重新檢視。 本段未能充分完成補救，已交由資深團隊接續處理，並保留尚未釐清的風險。",
+            "consequence": "後續安排採用了「用一次數字穩定就停止監測」。本段仍需重新檢視：後續水鈉可能再變，需依計畫追蹤。團隊接續處理尚未解除的風險；先前已完成的評估與紀錄仍保留，不據此推定新增病情或永久損傷。",
+            "say": "後續安排採用了「用一次數字穩定就停止監測」。本段仍需重新檢視：後續水鈉可能再變，需依計畫追蹤。團隊接續處理尚未解除的風險；先前已完成的評估與紀錄仍保留，不據此推定新增病情或永久損傷。",
             "skill": "handover",
             "why": "後續水鈉可能再變，需依計畫追蹤。",
-            "outcome": "adverse"
+            "outcome": "plan_alt2"
           }
         ]
       },
@@ -27711,8 +28048,9 @@ export const PUBLIC_CASES = [
     "results": {
       "planned": "累積矯正幅度與時間、尿量變化、已調整內容及下一次追蹤責任；完成本段評估與交接，後續仍需按團隊計畫追蹤。",
       "recovered": "立即聯絡專科重評受監測矯正計畫，核對所有輸入、藥物與驗鈉時點；已啟動補救並交接，先前未解決的風險仍需接續確認，不保證恢復。",
-      "partial": "部分安排已完成，但尚未充分回應新條件；團隊接續檢視，當班仍有未解決事項。",
-      "adverse": "這條病程中大量利尿持續，累積矯正趨勢已需緊急重新檢視。 本段未能充分完成補救，已交由資深團隊接續處理，並保留尚未釐清的風險。"
+      "adverse": "這條病程中大量利尿持續，累積矯正趨勢已需緊急重新檢視。 本段未能充分完成補救，已交由資深團隊接續處理，並保留尚未釐清的風險。",
+      "plan_alt1": "後續安排採用了「只交班目前血鈉，不給之前資料」。本段仍需重新檢視：會讓接班者無法理解矯正速度。團隊接續處理尚未解除的風險；先前已完成的評估與紀錄仍保留，不據此推定新增病情或永久損傷。",
+      "plan_alt2": "後續安排採用了「用一次數字穩定就停止監測」。本段仍需重新檢視：後續水鈉可能再變，需依計畫追蹤。團隊接續處理尚未解除的風險；先前已完成的評估與紀錄仍保留，不據此推定新增病情或永久損傷。"
     },
     "outcomeMeta": {
       "planned": {
@@ -27723,12 +28061,16 @@ export const PUBLIC_CASES = [
         "label": "補救後仍需追蹤",
         "quality": "recovery"
       },
-      "partial": {
-        "label": "交接仍有缺口",
-        "quality": "adverse"
-      },
       "adverse": {
         "label": "不良病程／待辦升級",
+        "quality": "adverse"
+      },
+      "plan_alt1": {
+        "label": "後續處置風險未解除",
+        "quality": "adverse"
+      },
+      "plan_alt2": {
+        "label": "後續處置風險未解除",
         "quality": "adverse"
       }
     },
@@ -27760,7 +28102,8 @@ export const PUBLIC_CASES = [
         "補救需要完整時間軸與專業調整，不自行加減固定水量。",
         "本案可走即時處理、補救與風險未解除等路徑；情境後果不代表真實發生機率。"
       ]
-    }
+    },
+    "vitalsMode": "narrative"
   },
   {
     "id": "b110",
@@ -27942,11 +28285,11 @@ export const PUBLIC_CASES = [
             "min": 5,
             "next": "done",
             "state": "handoffRisk",
-            "consequence": "部分安排已完成，但尚未充分回應新條件；團隊接續檢視，當班仍有未解決事項。",
-            "say": "部分安排已完成，但尚未充分回應新條件；團隊接續檢視，當班仍有未解決事項。",
+            "consequence": "後續安排採用了「只寫多喝水，忽略無法自行飲水」。本段仍需重新檢視：計畫若無法執行就無法解決缺口。團隊接續處理尚未解除的風險；先前已完成的評估與紀錄仍保留，不據此推定新增病情或永久損傷。",
+            "say": "後續安排採用了「只寫多喝水，忽略無法自行飲水」。本段仍需重新檢視：計畫若無法執行就無法解決缺口。團隊接續處理尚未解除的風險；先前已完成的評估與紀錄仍保留，不據此推定新增病情或永久損傷。",
             "skill": "handover",
             "why": "計畫若無法執行就無法解決缺口。",
-            "outcome": "partial"
+            "outcome": "plan_alt1"
           },
           {
             "id": "alt2",
@@ -27955,11 +28298,11 @@ export const PUBLIC_CASES = [
             "min": 5,
             "next": "done",
             "state": "handoffRisk",
-            "consequence": "這條病程中反應更慢，實際入量仍未達團隊計畫且無人負責協助。 本段未能充分完成補救，已交由資深團隊接續處理，並保留尚未釐清的風險。",
-            "say": "這條病程中反應更慢，實際入量仍未達團隊計畫且無人負責協助。 本段未能充分完成補救，已交由資深團隊接續處理，並保留尚未釐清的風險。",
+            "consequence": "後續安排採用了「直接一次補完估算缺口再停追蹤」。本段仍需重新檢視：需依病因與反應受監測調整，不能自行一次完成。團隊接續處理尚未解除的風險；先前已完成的評估與紀錄仍保留，不據此推定新增病情或永久損傷。",
+            "say": "後續安排採用了「直接一次補完估算缺口再停追蹤」。本段仍需重新檢視：需依病因與反應受監測調整，不能自行一次完成。團隊接續處理尚未解除的風險；先前已完成的評估與紀錄仍保留，不據此推定新增病情或永久損傷。",
             "skill": "handover",
             "why": "需依病因與反應受監測調整，不能自行一次完成。",
-            "outcome": "adverse"
+            "outcome": "plan_alt2"
           }
         ]
       },
@@ -28020,8 +28363,9 @@ export const PUBLIC_CASES = [
     "results": {
       "planned": "交代可用路徑、容量與鈉的追蹤、協助需求與責任；完成本段評估與交接，後續仍需按團隊計畫追蹤。",
       "recovered": "即時重評神經與容量、檢驗趨勢，建立可執行路徑及明確照護責任；已啟動補救並交接，先前未解決的風險仍需接續確認，不保證恢復。",
-      "partial": "部分安排已完成，但尚未充分回應新條件；團隊接續檢視，當班仍有未解決事項。",
-      "adverse": "這條病程中反應更慢，實際入量仍未達團隊計畫且無人負責協助。 本段未能充分完成補救，已交由資深團隊接續處理，並保留尚未釐清的風險。"
+      "adverse": "這條病程中反應更慢，實際入量仍未達團隊計畫且無人負責協助。 本段未能充分完成補救，已交由資深團隊接續處理，並保留尚未釐清的風險。",
+      "plan_alt1": "後續安排採用了「只寫多喝水，忽略無法自行飲水」。本段仍需重新檢視：計畫若無法執行就無法解決缺口。團隊接續處理尚未解除的風險；先前已完成的評估與紀錄仍保留，不據此推定新增病情或永久損傷。",
+      "plan_alt2": "後續安排採用了「直接一次補完估算缺口再停追蹤」。本段仍需重新檢視：需依病因與反應受監測調整，不能自行一次完成。團隊接續處理尚未解除的風險；先前已完成的評估與紀錄仍保留，不據此推定新增病情或永久損傷。"
     },
     "outcomeMeta": {
       "planned": {
@@ -28032,12 +28376,16 @@ export const PUBLIC_CASES = [
         "label": "補救後仍需追蹤",
         "quality": "recovery"
       },
-      "partial": {
-        "label": "交接仍有缺口",
-        "quality": "adverse"
-      },
       "adverse": {
         "label": "不良病程／待辦升級",
+        "quality": "adverse"
+      },
+      "plan_alt1": {
+        "label": "後續處置風險未解除",
+        "quality": "adverse"
+      },
+      "plan_alt2": {
+        "label": "後續處置風險未解除",
         "quality": "adverse"
       }
     },
@@ -28069,7 +28417,8 @@ export const PUBLIC_CASES = [
         "補救需要同時處理生理失衡與流程障礙。",
         "本案可走即時處理、補救與風險未解除等路徑；情境後果不代表真實發生機率。"
       ]
-    }
+    },
+    "vitalsMode": "narrative"
   },
   {
     "id": "b111",
@@ -28251,11 +28600,11 @@ export const PUBLIC_CASES = [
             "min": 5,
             "next": "done",
             "state": "handoffRisk",
-            "consequence": "部分安排已完成，但尚未充分回應新條件；團隊接續檢視，當班仍有未解決事項。",
-            "say": "部分安排已完成，但尚未充分回應新條件；團隊接續檢視，當班仍有未解決事項。",
+            "consequence": "後續安排採用了「尿量下降就取消所有鈉監測」。本段仍需重新檢視：水鈉與治療反應可能繼續變化。團隊接續處理尚未解除的風險；先前已完成的評估與紀錄仍保留，不據此推定新增病情或永久損傷。",
+            "say": "後續安排採用了「尿量下降就取消所有鈉監測」。本段仍需重新檢視：水鈉與治療反應可能繼續變化。團隊接續處理尚未解除的風險；先前已完成的評估與紀錄仍保留，不據此推定新增病情或永久損傷。",
             "skill": "handover",
             "why": "水鈉與治療反應可能繼續變化。",
-            "outcome": "partial"
+            "outcome": "plan_alt1"
           },
           {
             "id": "alt2",
@@ -28264,11 +28613,11 @@ export const PUBLIC_CASES = [
             "min": 5,
             "next": "done",
             "state": "handoffRisk",
-            "consequence": "這條病程中尿量仍高，血鈉與容量變化開始更明顯，單一解釋不夠。 本段未能充分完成補救，已交由資深團隊接續處理，並保留尚未釐清的風險。",
-            "say": "這條病程中尿量仍高，血鈉與容量變化開始更明顯，單一解釋不夠。 本段未能充分完成補救，已交由資深團隊接續處理，並保留尚未釐清的風險。",
+            "consequence": "後續安排採用了「以一般已知 CDI 住院流程完全替代術後專科計畫」。本段仍需重新檢視：引用來源與流程的適用範圍不同，不能直接互套。團隊接續處理尚未解除的風險；先前已完成的評估與紀錄仍保留，不據此推定新增病情或永久損傷。",
+            "say": "後續安排採用了「以一般已知 CDI 住院流程完全替代術後專科計畫」。本段仍需重新檢視：引用來源與流程的適用範圍不同，不能直接互套。團隊接續處理尚未解除的風險；先前已完成的評估與紀錄仍保留，不據此推定新增病情或永久損傷。",
             "skill": "handover",
             "why": "引用來源與流程的適用範圍不同，不能直接互套。",
-            "outcome": "adverse"
+            "outcome": "plan_alt2"
           }
         ]
       },
@@ -28329,8 +28678,9 @@ export const PUBLIC_CASES = [
     "results": {
       "planned": "依尿量、容量與鈉糖趨勢調整並交代給藥與復評條件；完成本段評估與交接，後續仍需按團隊計畫追蹤。",
       "recovered": "立即重評並由手術與內分泌團隊整合檢驗、藥物與水分計畫；已啟動補救並交接，先前未解決的風險仍需接續確認，不保證恢復。",
-      "partial": "部分安排已完成，但尚未充分回應新條件；團隊接續檢視，當班仍有未解決事項。",
-      "adverse": "這條病程中尿量仍高，血鈉與容量變化開始更明顯，單一解釋不夠。 本段未能充分完成補救，已交由資深團隊接續處理，並保留尚未釐清的風險。"
+      "adverse": "這條病程中尿量仍高，血鈉與容量變化開始更明顯，單一解釋不夠。 本段未能充分完成補救，已交由資深團隊接續處理，並保留尚未釐清的風險。",
+      "plan_alt1": "後續安排採用了「尿量下降就取消所有鈉監測」。本段仍需重新檢視：水鈉與治療反應可能繼續變化。團隊接續處理尚未解除的風險；先前已完成的評估與紀錄仍保留，不據此推定新增病情或永久損傷。",
+      "plan_alt2": "後續安排採用了「以一般已知 CDI 住院流程完全替代術後專科計畫」。本段仍需重新檢視：引用來源與流程的適用範圍不同，不能直接互套。團隊接續處理尚未解除的風險；先前已完成的評估與紀錄仍保留，不據此推定新增病情或永久損傷。"
     },
     "outcomeMeta": {
       "planned": {
@@ -28341,12 +28691,16 @@ export const PUBLIC_CASES = [
         "label": "補救後仍需追蹤",
         "quality": "recovery"
       },
-      "partial": {
-        "label": "交接仍有缺口",
-        "quality": "adverse"
-      },
       "adverse": {
         "label": "不良病程／待辦升級",
+        "quality": "adverse"
+      },
+      "plan_alt1": {
+        "label": "後續處置風險未解除",
+        "quality": "adverse"
+      },
+      "plan_alt2": {
+        "label": "後續處置風險未解除",
         "quality": "adverse"
       }
     },
@@ -28378,7 +28732,8 @@ export const PUBLIC_CASES = [
         "補救須重新釐清機轉，不能只重複對尿量做固定反應。",
         "本案可走即時處理、補救與風險未解除等路徑；情境後果不代表真實發生機率。"
       ]
-    }
+    },
+    "vitalsMode": "narrative"
   },
   {
     "id": "b112",
@@ -28560,11 +28915,11 @@ export const PUBLIC_CASES = [
             "min": 5,
             "next": "done",
             "state": "handoffRisk",
-            "consequence": "部分安排已完成，但尚未充分回應新條件；團隊接續檢視，當班仍有未解決事項。",
-            "say": "部分安排已完成，但尚未充分回應新條件；團隊接續檢視，當班仍有未解決事項。",
+            "consequence": "後續安排採用了「要等完整荷爾蒙結果才動作」。本段仍需重新檢視：可能延後需要的急症處理。團隊接續處理尚未解除的風險；先前已完成的評估與紀錄仍保留，不據此推定新增病情或永久損傷。",
+            "say": "後續安排採用了「要等完整荷爾蒙結果才動作」。本段仍需重新檢視：可能延後需要的急症處理。團隊接續處理尚未解除的風險；先前已完成的評估與紀錄仍保留，不據此推定新增病情或永久損傷。",
             "skill": "handover",
             "why": "可能延後需要的急症處理。",
-            "outcome": "partial"
+            "outcome": "plan_alt1"
           },
           {
             "id": "alt2",
@@ -28573,11 +28928,11 @@ export const PUBLIC_CASES = [
             "min": 5,
             "next": "done",
             "state": "handoffRisk",
-            "consequence": "這條病程中循環再次下降，漏藥與感染風險仍未被共同處理。 本段未能充分完成補救，已交由資深團隊接續處理，並保留尚未釐清的風險。",
-            "say": "這條病程中循環再次下降，漏藥與感染風險仍未被共同處理。 本段未能充分完成補救，已交由資深團隊接續處理，並保留尚未釐清的風險。",
+            "consequence": "後續安排採用了「一次血壓回升就恢復原先不明給藥狀態」。本段仍需重新檢視：仍須確認持續替代與壓力期計畫。團隊接續處理尚未解除的風險；先前已完成的評估與紀錄仍保留，不據此推定新增病情或永久損傷。",
+            "say": "後續安排採用了「一次血壓回升就恢復原先不明給藥狀態」。本段仍需重新檢視：仍須確認持續替代與壓力期計畫。團隊接續處理尚未解除的風險；先前已完成的評估與紀錄仍保留，不據此推定新增病情或永久損傷。",
             "skill": "handover",
             "why": "仍須確認持續替代與壓力期計畫。",
-            "outcome": "adverse"
+            "outcome": "plan_alt2"
           }
         ]
       },
@@ -28638,8 +28993,9 @@ export const PUBLIC_CASES = [
     "results": {
       "planned": "在不造成重大延誤下採檢，按急症計畫即時支持並持續監測；完成本段評估與交接，後續仍需按團隊計畫追蹤。",
       "recovered": "立即升級循環與內分泌／感染評估，核對實際藥物並建立持續支持計畫；已啟動補救並交接，先前未解決的風險仍需接續確認，不保證恢復。",
-      "partial": "部分安排已完成，但尚未充分回應新條件；團隊接續檢視，當班仍有未解決事項。",
-      "adverse": "這條病程中循環再次下降，漏藥與感染風險仍未被共同處理。 本段未能充分完成補救，已交由資深團隊接續處理，並保留尚未釐清的風險。"
+      "adverse": "這條病程中循環再次下降，漏藥與感染風險仍未被共同處理。 本段未能充分完成補救，已交由資深團隊接續處理，並保留尚未釐清的風險。",
+      "plan_alt1": "後續安排採用了「要等完整荷爾蒙結果才動作」。本段仍需重新檢視：可能延後需要的急症處理。團隊接續處理尚未解除的風險；先前已完成的評估與紀錄仍保留，不據此推定新增病情或永久損傷。",
+      "plan_alt2": "後續安排採用了「一次血壓回升就恢復原先不明給藥狀態」。本段仍需重新檢視：仍須確認持續替代與壓力期計畫。團隊接續處理尚未解除的風險；先前已完成的評估與紀錄仍保留，不據此推定新增病情或永久損傷。"
     },
     "outcomeMeta": {
       "planned": {
@@ -28650,12 +29006,16 @@ export const PUBLIC_CASES = [
         "label": "補救後仍需追蹤",
         "quality": "recovery"
       },
-      "partial": {
-        "label": "交接仍有缺口",
-        "quality": "adverse"
-      },
       "adverse": {
         "label": "不良病程／待辦升級",
+        "quality": "adverse"
+      },
+      "plan_alt1": {
+        "label": "後續處置風險未解除",
+        "quality": "adverse"
+      },
+      "plan_alt2": {
+        "label": "後續處置風險未解除",
         "quality": "adverse"
       }
     },
@@ -28687,7 +29047,8 @@ export const PUBLIC_CASES = [
         "補救要同時處理當下危險和可能維持問題的原因。",
         "本案可走即時處理、補救與風險未解除等路徑；情境後果不代表真實發生機率。"
       ]
-    }
+    },
+    "vitalsMode": "narrative"
   },
   {
     "id": "b113",
@@ -28883,11 +29244,11 @@ export const PUBLIC_CASES = [
             "min": 5,
             "next": "done",
             "state": "handoffRisk",
-            "consequence": "部分安排已完成，但尚未充分回應新條件；團隊接續檢視，當班仍有未解決事項。",
-            "say": "部分安排已完成，但尚未充分回應新條件；團隊接續檢視，當班仍有未解決事項。",
+            "consequence": "後續安排採用了「只等睡醒恢復再決定」。本段仍需重新檢視：可能延後需要處理的原因。團隊接續處理尚未解除的風險；先前已完成的評估與紀錄仍保留，不據此推定新增病情或永久損傷。",
+            "say": "後續安排採用了「只等睡醒恢復再決定」。本段仍需重新檢視：可能延後需要處理的原因。團隊接續處理尚未解除的風險；先前已完成的評估與紀錄仍保留，不據此推定新增病情或永久損傷。",
             "skill": "handover",
             "why": "可能延後需要處理的原因。",
-            "outcome": "partial"
+            "outcome": "plan_alt1"
           },
           {
             "id": "alt2",
@@ -28896,11 +29257,11 @@ export const PUBLIC_CASES = [
             "min": 5,
             "next": "done",
             "state": "handoffRisk",
-            "consequence": "這條病程中失語持續並有間歇細微抽動，原先簡化解釋已不足。 本段未能充分完成補救，已交由資深團隊接續處理，並保留尚未釐清的風險。",
-            "say": "這條病程中失語持續並有間歇細微抽動，原先簡化解釋已不足。 本段未能充分完成補救，已交由資深團隊接續處理，並保留尚未釐清的風險。",
+            "consequence": "後續安排採用了「固定宣告永久語言損傷」。本段仍需重新檢視：目前資料不足以確定永久性。團隊接續處理尚未解除的風險；先前已完成的評估與紀錄仍保留，不據此推定新增病情或永久損傷。",
+            "say": "後續安排採用了「固定宣告永久語言損傷」。本段仍需重新檢視：目前資料不足以確定永久性。團隊接續處理尚未解除的風險；先前已完成的評估與紀錄仍保留，不據此推定新增病情或永久損傷。",
             "skill": "handover",
             "why": "目前資料不足以確定永久性。",
-            "outcome": "adverse"
+            "outcome": "plan_alt2"
           }
         ]
       },
@@ -28966,8 +29327,9 @@ export const PUBLIC_CASES = [
     "results": {
       "planned": "與團隊依時程與定位安排 EEG／影像等，維持安全監測；完成本段評估與交接，後續仍需按團隊計畫追蹤。",
       "recovered": "立即重新定位與評估發作安全，請團隊加速必要 EEG／影像及治療；已啟動補救並交接，先前未解決的風險仍需接續確認，不保證恢復。",
-      "partial": "部分安排已完成，但尚未充分回應新條件；團隊接續檢視，當班仍有未解決事項。",
-      "adverse": "這條病程中失語持續並有間歇細微抽動，原先簡化解釋已不足。 本段未能充分完成補救，已交由資深團隊接續處理，並保留尚未釐清的風險。"
+      "adverse": "這條病程中失語持續並有間歇細微抽動，原先簡化解釋已不足。 本段未能充分完成補救，已交由資深團隊接續處理，並保留尚未釐清的風險。",
+      "plan_alt1": "後續安排採用了「只等睡醒恢復再決定」。本段仍需重新檢視：可能延後需要處理的原因。團隊接續處理尚未解除的風險；先前已完成的評估與紀錄仍保留，不據此推定新增病情或永久損傷。",
+      "plan_alt2": "後續安排採用了「固定宣告永久語言損傷」。本段仍需重新檢視：目前資料不足以確定永久性。團隊接續處理尚未解除的風險；先前已完成的評估與紀錄仍保留，不據此推定新增病情或永久損傷。"
     },
     "outcomeMeta": {
       "planned": {
@@ -28978,12 +29340,16 @@ export const PUBLIC_CASES = [
         "label": "補救後仍需追蹤",
         "quality": "recovery"
       },
-      "partial": {
-        "label": "交接仍有缺口",
-        "quality": "adverse"
-      },
       "adverse": {
         "label": "不良病程／待辦升級",
+        "quality": "adverse"
+      },
+      "plan_alt1": {
+        "label": "後續處置風險未解除",
+        "quality": "adverse"
+      },
+      "plan_alt2": {
+        "label": "後續處置風險未解除",
         "quality": "adverse"
       }
     },
@@ -29015,7 +29381,8 @@ export const PUBLIC_CASES = [
         "補救應針對持續未解釋的功能變化。",
         "本案可走即時處理、補救與風險未解除等路徑；情境後果不代表真實發生機率。"
       ]
-    }
+    },
+    "vitalsMode": "narrative"
   },
   {
     "id": "b114",
@@ -29197,11 +29564,11 @@ export const PUBLIC_CASES = [
             "min": 5,
             "next": "done",
             "state": "handoffRisk",
-            "consequence": "部分安排已完成，但尚未充分回應新條件；團隊接續檢視，當班仍有未解決事項。",
-            "say": "部分安排已完成，但尚未充分回應新條件；團隊接續檢視，當班仍有未解決事項。",
+            "consequence": "後續安排採用了「只記一天有發生，不記時點」。本段仍需重新檢視：難以對照間歇檢查與臨床事件。團隊接續處理尚未解除的風險；先前已完成的評估與紀錄仍保留，不據此推定新增病情或永久損傷。",
+            "say": "後續安排採用了「只記一天有發生，不記時點」。本段仍需重新檢視：難以對照間歇檢查與臨床事件。團隊接續處理尚未解除的風險；先前已完成的評估與紀錄仍保留，不據此推定新增病情或永久損傷。",
             "skill": "handover",
             "why": "難以對照間歇檢查與臨床事件。",
-            "outcome": "partial"
+            "outcome": "plan_alt1"
           },
           {
             "id": "alt2",
@@ -29210,11 +29577,11 @@ export const PUBLIC_CASES = [
             "min": 5,
             "next": "done",
             "state": "handoffRisk",
-            "consequence": "這條病程中事件再發，症狀與檢查時間仍無法對照。 本段未能充分完成補救，已交由資深團隊接續處理，並保留尚未釐清的風險。",
-            "say": "這條病程中事件再發，症狀與檢查時間仍無法對照。 本段未能充分完成補救，已交由資深團隊接續處理，並保留尚未釐清的風險。",
+            "consequence": "後續安排採用了「等待新 EEG 期間停止安全照護」。本段仍需重新檢視：監測不能取代臨床支持與持續評估。團隊接續處理尚未解除的風險；先前已完成的評估與紀錄仍保留，不據此推定新增病情或永久損傷。",
+            "say": "後續安排採用了「等待新 EEG 期間停止安全照護」。本段仍需重新檢視：監測不能取代臨床支持與持續評估。團隊接續處理尚未解除的風險；先前已完成的評估與紀錄仍保留，不據此推定新增病情或永久損傷。",
             "skill": "handover",
             "why": "監測不能取代臨床支持與持續評估。",
-            "outcome": "adverse"
+            "outcome": "plan_alt2"
           }
         ]
       },
@@ -29275,8 +29642,9 @@ export const PUBLIC_CASES = [
     "results": {
       "planned": "記錄事件時間、外觀、反應與藥物，讓臨床事件能和檢查對照；完成本段評估與交接，後續仍需按團隊計畫追蹤。",
       "recovered": "立即補建事件紀錄、重評安全與其他病因，請神經團隊調整檢查策略；已啟動補救並交接，先前未解決的風險仍需接續確認，不保證恢復。",
-      "partial": "部分安排已完成，但尚未充分回應新條件；團隊接續檢視，當班仍有未解決事項。",
-      "adverse": "這條病程中事件再發，症狀與檢查時間仍無法對照。 本段未能充分完成補救，已交由資深團隊接續處理，並保留尚未釐清的風險。"
+      "adverse": "這條病程中事件再發，症狀與檢查時間仍無法對照。 本段未能充分完成補救，已交由資深團隊接續處理，並保留尚未釐清的風險。",
+      "plan_alt1": "後續安排採用了「只記一天有發生，不記時點」。本段仍需重新檢視：難以對照間歇檢查與臨床事件。團隊接續處理尚未解除的風險；先前已完成的評估與紀錄仍保留，不據此推定新增病情或永久損傷。",
+      "plan_alt2": "後續安排採用了「等待新 EEG 期間停止安全照護」。本段仍需重新檢視：監測不能取代臨床支持與持續評估。團隊接續處理尚未解除的風險；先前已完成的評估與紀錄仍保留，不據此推定新增病情或永久損傷。"
     },
     "outcomeMeta": {
       "planned": {
@@ -29287,12 +29655,16 @@ export const PUBLIC_CASES = [
         "label": "補救後仍需追蹤",
         "quality": "recovery"
       },
-      "partial": {
-        "label": "交接仍有缺口",
-        "quality": "adverse"
-      },
       "adverse": {
         "label": "不良病程／待辦升級",
+        "quality": "adverse"
+      },
+      "plan_alt1": {
+        "label": "後續處置風險未解除",
+        "quality": "adverse"
+      },
+      "plan_alt2": {
+        "label": "後續處置風險未解除",
         "quality": "adverse"
       }
     },
@@ -29324,7 +29696,8 @@ export const PUBLIC_CASES = [
         "補救在使臨床資訊可被使用，而不是只重複同一個陰性檢查。",
         "本案可走即時處理、補救與風險未解除等路徑；情境後果不代表真實發生機率。"
       ]
-    }
+    },
+    "vitalsMode": "narrative"
   },
   {
     "id": "b115",
@@ -29506,11 +29879,11 @@ export const PUBLIC_CASES = [
             "min": 5,
             "next": "done",
             "state": "handoffRisk",
-            "consequence": "部分安排已完成，但尚未充分回應新條件；團隊接續檢視，當班仍有未解決事項。",
-            "say": "部分安排已完成，但尚未充分回應新條件；團隊接續檢視，當班仍有未解決事項。",
+            "consequence": "後續安排採用了「只列藥名，不說為何使用與何時再評估」。本段仍需重新檢視：容易造成無限期沿用或任意停藥。團隊接續處理尚未解除的風險；先前已完成的評估與紀錄仍保留，不據此推定新增病情或永久損傷。",
+            "say": "後續安排採用了「只列藥名，不說為何使用與何時再評估」。本段仍需重新檢視：容易造成無限期沿用或任意停藥。團隊接續處理尚未解除的風險；先前已完成的評估與紀錄仍保留，不據此推定新增病情或永久損傷。",
             "skill": "handover",
             "why": "容易造成無限期沿用或任意停藥。",
-            "outcome": "partial"
+            "outcome": "plan_alt1"
           },
           {
             "id": "alt2",
@@ -29519,11 +29892,11 @@ export const PUBLIC_CASES = [
             "min": 5,
             "next": "done",
             "state": "handoffRisk",
-            "consequence": "這條病程中轉床後藥物被停用，病人再出現局部抽動。 本段未能充分完成補救，已交由資深團隊接續處理，並保留尚未釐清的風險。",
-            "say": "這條病程中轉床後藥物被停用，病人再出現局部抽動。 本段未能充分完成補救，已交由資深團隊接續處理，並保留尚未釐清的風險。",
+            "consequence": "後續安排採用了「以遊戲答對當作不會再發作的保證」。本段仍需重新檢視：教學判斷不是個別預後保證。團隊接續處理尚未解除的風險；先前已完成的評估與紀錄仍保留，不據此推定新增病情或永久損傷。",
+            "say": "後續安排採用了「以遊戲答對當作不會再發作的保證」。本段仍需重新檢視：教學判斷不是個別預後保證。團隊接續處理尚未解除的風險；先前已完成的評估與紀錄仍保留，不據此推定新增病情或永久損傷。",
             "skill": "handover",
             "why": "教學判斷不是個別預後保證。",
-            "outcome": "adverse"
+            "outcome": "plan_alt2"
           }
         ]
       },
@@ -29584,8 +29957,9 @@ export const PUBLIC_CASES = [
     "results": {
       "planned": "說明用藥目的、暫定療程與復評責任、再發時處理及安全限制；完成本段評估與交接，後續仍需按團隊計畫追蹤。",
       "recovered": "立即按發作安全與原因重新評估，核對中斷時點並由團隊統一接續計畫；已啟動補救並交接，先前未解決的風險仍需接續確認，不保證恢復。",
-      "partial": "部分安排已完成，但尚未充分回應新條件；團隊接續檢視，當班仍有未解決事項。",
-      "adverse": "這條病程中轉床後藥物被停用，病人再出現局部抽動。 本段未能充分完成補救，已交由資深團隊接續處理，並保留尚未釐清的風險。"
+      "adverse": "這條病程中轉床後藥物被停用，病人再出現局部抽動。 本段未能充分完成補救，已交由資深團隊接續處理，並保留尚未釐清的風險。",
+      "plan_alt1": "後續安排採用了「只列藥名，不說為何使用與何時再評估」。本段仍需重新檢視：容易造成無限期沿用或任意停藥。團隊接續處理尚未解除的風險；先前已完成的評估與紀錄仍保留，不據此推定新增病情或永久損傷。",
+      "plan_alt2": "後續安排採用了「以遊戲答對當作不會再發作的保證」。本段仍需重新檢視：教學判斷不是個別預後保證。團隊接續處理尚未解除的風險；先前已完成的評估與紀錄仍保留，不據此推定新增病情或永久損傷。"
     },
     "outcomeMeta": {
       "planned": {
@@ -29596,12 +29970,16 @@ export const PUBLIC_CASES = [
         "label": "補救後仍需追蹤",
         "quality": "recovery"
       },
-      "partial": {
-        "label": "交接仍有缺口",
-        "quality": "adverse"
-      },
       "adverse": {
         "label": "不良病程／待辦升級",
+        "quality": "adverse"
+      },
+      "plan_alt1": {
+        "label": "後續處置風險未解除",
+        "quality": "adverse"
+      },
+      "plan_alt2": {
+        "label": "後續處置風險未解除",
         "quality": "adverse"
       }
     },
@@ -29633,7 +30011,8 @@ export const PUBLIC_CASES = [
         "補救包含當下處理與修補不清楚的療程責任。",
         "本案可走即時處理、補救與風險未解除等路徑；情境後果不代表真實發生機率。"
       ]
-    }
+    },
+    "vitalsMode": "narrative"
   },
   {
     "id": "b116",
@@ -29815,11 +30194,11 @@ export const PUBLIC_CASES = [
             "min": 5,
             "next": "done",
             "state": "handoffRisk",
-            "consequence": "部分安排已完成，但尚未充分回應新條件；團隊接續檢視，當班仍有未解決事項。",
-            "say": "部分安排已完成，但尚未充分回應新條件；團隊接續檢視，當班仍有未解決事項。",
+            "consequence": "後續安排採用了「原先可能污染就不再理會新症狀」。本段仍需重新檢視：病程已改變，需重新判斷。團隊接續處理尚未解除的風險；先前已完成的評估與紀錄仍保留，不據此推定新增病情或永久損傷。",
+            "say": "後續安排採用了「原先可能污染就不再理會新症狀」。本段仍需重新檢視：病程已改變，需重新判斷。團隊接續處理尚未解除的風險；先前已完成的評估與紀錄仍保留，不據此推定新增病情或永久損傷。",
             "skill": "handover",
             "why": "病程已改變，需重新判斷。",
-            "outcome": "partial"
+            "outcome": "plan_alt1"
           },
           {
             "id": "alt2",
@@ -29828,11 +30207,11 @@ export const PUBLIC_CASES = [
             "min": 5,
             "next": "done",
             "state": "handoffRisk",
-            "consequence": "這條病程中發燒與意識變化持續，原有培養結果未被交接。 本段未能充分完成補救，已交由資深團隊接續處理，並保留尚未釐清的風險。",
-            "say": "這條病程中發燒與意識變化持續，原有培養結果未被交接。 本段未能充分完成補救，已交由資深團隊接續處理，並保留尚未釐清的風險。",
+            "consequence": "後續安排採用了「只追菌名，不評估病人與裝置」。本段仍需重新檢視：檢驗不能取代當下臨床與設備評估。團隊接續處理尚未解除的風險；先前已完成的評估與紀錄仍保留，不據此推定新增病情或永久損傷。",
+            "say": "後續安排採用了「只追菌名，不評估病人與裝置」。本段仍需重新檢視：檢驗不能取代當下臨床與設備評估。團隊接續處理尚未解除的風險；先前已完成的評估與紀錄仍保留，不據此推定新增病情或永久損傷。",
             "skill": "handover",
             "why": "檢驗不能取代當下臨床與設備評估。",
-            "outcome": "adverse"
+            "outcome": "plan_alt2"
           }
         ]
       },
@@ -29893,8 +30272,9 @@ export const PUBLIC_CASES = [
     "results": {
       "planned": "立即重評感染與其他急症，將新條件連同培養結果交給神外／感染團隊；完成本段評估與交接，後續仍需按團隊計畫追蹤。",
       "recovered": "立即整合檢體、抗菌暴露與症狀時間，升級臨床與設備感染評估；已啟動補救並交接，先前未解決的風險仍需接續確認，不保證恢復。",
-      "partial": "部分安排已完成，但尚未充分回應新條件；團隊接續檢視，當班仍有未解決事項。",
-      "adverse": "這條病程中發燒與意識變化持續，原有培養結果未被交接。 本段未能充分完成補救，已交由資深團隊接續處理，並保留尚未釐清的風險。"
+      "adverse": "這條病程中發燒與意識變化持續，原有培養結果未被交接。 本段未能充分完成補救，已交由資深團隊接續處理，並保留尚未釐清的風險。",
+      "plan_alt1": "後續安排採用了「原先可能污染就不再理會新症狀」。本段仍需重新檢視：病程已改變，需重新判斷。團隊接續處理尚未解除的風險；先前已完成的評估與紀錄仍保留，不據此推定新增病情或永久損傷。",
+      "plan_alt2": "後續安排採用了「只追菌名，不評估病人與裝置」。本段仍需重新檢視：檢驗不能取代當下臨床與設備評估。團隊接續處理尚未解除的風險；先前已完成的評估與紀錄仍保留，不據此推定新增病情或永久損傷。"
     },
     "outcomeMeta": {
       "planned": {
@@ -29905,12 +30285,16 @@ export const PUBLIC_CASES = [
         "label": "補救後仍需追蹤",
         "quality": "recovery"
       },
-      "partial": {
-        "label": "交接仍有缺口",
-        "quality": "adverse"
-      },
       "adverse": {
         "label": "不良病程／待辦升級",
+        "quality": "adverse"
+      },
+      "plan_alt1": {
+        "label": "後續處置風險未解除",
+        "quality": "adverse"
+      },
+      "plan_alt2": {
+        "label": "後續處置風險未解除",
         "quality": "adverse"
       }
     },
@@ -29942,7 +30326,8 @@ export const PUBLIC_CASES = [
         "補救需把新病況和被遺漏的資料重新連起來。",
         "本案可走即時處理、補救與風險未解除等路徑；情境後果不代表真實發生機率。"
       ]
-    }
+    },
+    "vitalsMode": "narrative"
   },
   {
     "id": "b117",
@@ -30124,11 +30509,11 @@ export const PUBLIC_CASES = [
             "min": 5,
             "next": "done",
             "state": "handoffRisk",
-            "consequence": "部分安排已完成，但尚未充分回應新條件；團隊接續檢視，當班仍有未解決事項。",
-            "say": "部分安排已完成，但尚未充分回應新條件；團隊接續檢視，當班仍有未解決事項。",
+            "consequence": "後續安排採用了「只給一個最佳選項要求立即接受」。本段仍需重新檢視：會省略利益、負擔與個人目標的討論。團隊接續處理尚未解除的風險；先前已完成的評估與紀錄仍保留，不據此推定新增病情或永久損傷。",
+            "say": "後續安排採用了「只給一個最佳選項要求立即接受」。本段仍需重新檢視：會省略利益、負擔與個人目標的討論。團隊接續處理尚未解除的風險；先前已完成的評估與紀錄仍保留，不據此推定新增病情或永久損傷。",
             "skill": "handover",
             "why": "會省略利益、負擔與個人目標的討論。",
-            "outcome": "partial"
+            "outcome": "plan_alt1"
           },
           {
             "id": "alt2",
@@ -30137,11 +30522,11 @@ export const PUBLIC_CASES = [
             "min": 5,
             "next": "done",
             "state": "handoffRisk",
-            "consequence": "這條病程中資訊彼此矛盾，病人不確定團隊是否願意回答，也開始拒絕檢查。 本段未能充分完成補救，已交由資深團隊接續處理，並保留尚未釐清的風險。",
-            "say": "這條病程中資訊彼此矛盾，病人不確定團隊是否願意回答，也開始拒絕檢查。 本段未能充分完成補救，已交由資深團隊接續處理，並保留尚未釐清的風險。",
+            "consequence": "後續安排採用了「因家屬難過就不再回應病人問題」。本段仍需重新檢視：家屬支持不應取代病人的明確偏好。團隊接續處理尚未解除的風險；先前已完成的評估與紀錄仍保留，不據此推定新增病情或永久損傷。",
+            "say": "後續安排採用了「因家屬難過就不再回應病人問題」。本段仍需重新檢視：家屬支持不應取代病人的明確偏好。團隊接續處理尚未解除的風險；先前已完成的評估與紀錄仍保留，不據此推定新增病情或永久損傷。",
             "skill": "handover",
             "why": "家屬支持不應取代病人的明確偏好。",
-            "outcome": "adverse"
+            "outcome": "plan_alt2"
           }
         ]
       },
@@ -30202,8 +30587,9 @@ export const PUBLIC_CASES = [
     "results": {
       "planned": "按偏好說明已知與不確定事項、可行選項及下一次討論，記錄並承接；完成本段評估與交接，後續仍需按團隊計畫追蹤。",
       "recovered": "重新確認本人偏好與能力，請資深團隊修補溝通、說明選項並記錄承接；已啟動補救並交接，先前未解決的風險仍需接續確認，不保證恢復。",
-      "partial": "部分安排已完成，但尚未充分回應新條件；團隊接續檢視，當班仍有未解決事項。",
-      "adverse": "這條病程中資訊彼此矛盾，病人不確定團隊是否願意回答，也開始拒絕檢查。 本段未能充分完成補救，已交由資深團隊接續處理，並保留尚未釐清的風險。"
+      "adverse": "這條病程中資訊彼此矛盾，病人不確定團隊是否願意回答，也開始拒絕檢查。 本段未能充分完成補救，已交由資深團隊接續處理，並保留尚未釐清的風險。",
+      "plan_alt1": "後續安排採用了「只給一個最佳選項要求立即接受」。本段仍需重新檢視：會省略利益、負擔與個人目標的討論。團隊接續處理尚未解除的風險；先前已完成的評估與紀錄仍保留，不據此推定新增病情或永久損傷。",
+      "plan_alt2": "後續安排採用了「因家屬難過就不再回應病人問題」。本段仍需重新檢視：家屬支持不應取代病人的明確偏好。團隊接續處理尚未解除的風險；先前已完成的評估與紀錄仍保留，不據此推定新增病情或永久損傷。"
     },
     "outcomeMeta": {
       "planned": {
@@ -30214,12 +30600,16 @@ export const PUBLIC_CASES = [
         "label": "補救後仍需追蹤",
         "quality": "recovery"
       },
-      "partial": {
-        "label": "交接仍有缺口",
-        "quality": "adverse"
-      },
       "adverse": {
         "label": "不良病程／待辦升級",
+        "quality": "adverse"
+      },
+      "plan_alt1": {
+        "label": "後續處置風險未解除",
+        "quality": "adverse"
+      },
+      "plan_alt2": {
+        "label": "後續處置風險未解除",
         "quality": "adverse"
       }
     },
@@ -30251,7 +30641,8 @@ export const PUBLIC_CASES = [
         "補救是恢復信任與可理解資訊，不是強迫完成程序。",
         "本案可走即時處理、補救與風險未解除等路徑；情境後果不代表真實發生機率。"
       ]
-    }
+    },
+    "vitalsMode": "narrative"
   },
   {
     "id": "b118",
@@ -30433,11 +30824,11 @@ export const PUBLIC_CASES = [
             "min": 5,
             "next": "done",
             "state": "handoffRisk",
-            "consequence": "部分安排已完成，但尚未充分回應新條件；團隊接續檢視，當班仍有未解決事項。",
-            "say": "部分安排已完成，但尚未充分回應新條件；團隊接續檢視，當班仍有未解決事項。",
+            "consequence": "後續安排採用了「繼續只寫不升級三字」。本段仍需重新檢視：仍留下無法執行的模糊空間。團隊接續處理尚未解除的風險；先前已完成的評估與紀錄仍保留，不據此推定新增病情或永久損傷。",
+            "say": "後續安排採用了「繼續只寫不升級三字」。本段仍需重新檢視：仍留下無法執行的模糊空間。團隊接續處理尚未解除的風險；先前已完成的評估與紀錄仍保留，不據此推定新增病情或永久損傷。",
             "skill": "handover",
             "why": "仍留下無法執行的模糊空間。",
-            "outcome": "partial"
+            "outcome": "plan_alt1"
           },
           {
             "id": "alt2",
@@ -30446,11 +30837,11 @@ export const PUBLIC_CASES = [
             "min": 5,
             "next": "done",
             "state": "handoffRisk",
-            "consequence": "這條病程中不同團隊對限制理解不同，新感染與不適的處理被延後。 本段未能充分完成補救，已交由資深團隊接續處理，並保留尚未釐清的風險。",
-            "say": "這條病程中不同團隊對限制理解不同，新感染與不適的處理被延後。 本段未能充分完成補救，已交由資深團隊接續處理，並保留尚未釐清的風險。",
+            "consequence": "後續安排採用了「用一次急症處理推論已撤回所有原意願」。本段仍需重新檢視：特定措施不自動代表整體目標改變。團隊接續處理尚未解除的風險；先前已完成的評估與紀錄仍保留，不據此推定新增病情或永久損傷。",
+            "say": "後續安排採用了「用一次急症處理推論已撤回所有原意願」。本段仍需重新檢視：特定措施不自動代表整體目標改變。團隊接續處理尚未解除的風險；先前已完成的評估與紀錄仍保留，不據此推定新增病情或永久損傷。",
             "skill": "handover",
             "why": "特定措施不自動代表整體目標改變。",
-            "outcome": "adverse"
+            "outcome": "plan_alt2"
           }
         ]
       },
@@ -30511,8 +30902,9 @@ export const PUBLIC_CASES = [
     "results": {
       "planned": "列清楚哪些措施適用、哪些受限、誰更新及症狀處理計畫；完成本段評估與交接，後續仍需按團隊計畫追蹤。",
       "recovered": "立即請資深團隊核實並統一具體計畫，先處理符合目標的症狀與急需照護；已啟動補救並交接，先前未解決的風險仍需接續確認，不保證恢復。",
-      "partial": "部分安排已完成，但尚未充分回應新條件；團隊接續檢視，當班仍有未解決事項。",
-      "adverse": "這條病程中不同團隊對限制理解不同，新感染與不適的處理被延後。 本段未能充分完成補救，已交由資深團隊接續處理，並保留尚未釐清的風險。"
+      "adverse": "這條病程中不同團隊對限制理解不同，新感染與不適的處理被延後。 本段未能充分完成補救，已交由資深團隊接續處理，並保留尚未釐清的風險。",
+      "plan_alt1": "後續安排採用了「繼續只寫不升級三字」。本段仍需重新檢視：仍留下無法執行的模糊空間。團隊接續處理尚未解除的風險；先前已完成的評估與紀錄仍保留，不據此推定新增病情或永久損傷。",
+      "plan_alt2": "後續安排採用了「用一次急症處理推論已撤回所有原意願」。本段仍需重新檢視：特定措施不自動代表整體目標改變。團隊接續處理尚未解除的風險；先前已完成的評估與紀錄仍保留，不據此推定新增病情或永久損傷。"
     },
     "outcomeMeta": {
       "planned": {
@@ -30523,12 +30915,16 @@ export const PUBLIC_CASES = [
         "label": "補救後仍需追蹤",
         "quality": "recovery"
       },
-      "partial": {
-        "label": "交接仍有缺口",
-        "quality": "adverse"
-      },
       "adverse": {
         "label": "不良病程／待辦升級",
+        "quality": "adverse"
+      },
+      "plan_alt1": {
+        "label": "後續處置風險未解除",
+        "quality": "adverse"
+      },
+      "plan_alt2": {
+        "label": "後續處置風險未解除",
         "quality": "adverse"
       }
     },
@@ -30560,7 +30956,8 @@ export const PUBLIC_CASES = [
         "補救須讓意願與臨床處理可被一致執行。",
         "本案可走即時處理、補救與風險未解除等路徑；情境後果不代表真實發生機率。"
       ]
-    }
+    },
+    "vitalsMode": "narrative"
   },
   {
     "id": "b119",
@@ -30742,11 +31139,11 @@ export const PUBLIC_CASES = [
             "min": 5,
             "next": "done",
             "state": "handoffRisk",
-            "consequence": "部分安排已完成，但尚未充分回應新條件；團隊接續檢視，當班仍有未解決事項。",
-            "say": "部分安排已完成，但尚未充分回應新條件；團隊接續檢視，當班仍有未解決事項。",
+            "consequence": "後續安排採用了「只看能否完全獨立，其他進步不算」。本段仍需重新檢視：會忽略對本人重要的功能與舒適。團隊接續處理尚未解除的風險；先前已完成的評估與紀錄仍保留，不據此推定新增病情或永久損傷。",
+            "say": "後續安排採用了「只看能否完全獨立，其他進步不算」。本段仍需重新檢視：會忽略對本人重要的功能與舒適。團隊接續處理尚未解除的風險；先前已完成的評估與紀錄仍保留，不據此推定新增病情或永久損傷。",
             "skill": "handover",
             "why": "會忽略對本人重要的功能與舒適。",
-            "outcome": "partial"
+            "outcome": "plan_alt1"
           },
           {
             "id": "alt2",
@@ -30755,11 +31152,11 @@ export const PUBLIC_CASES = [
             "min": 5,
             "next": "done",
             "state": "handoffRisk",
-            "consequence": "這條病程中因單一預後判斷，病人的舒適與轉位需求未被接續。 本段未能充分完成補救，已交由資深團隊接續處理，並保留尚未釐清的風險。",
-            "say": "這條病程中因單一預後判斷，病人的舒適與轉位需求未被接續。 本段未能充分完成補救，已交由資深團隊接續處理，並保留尚未釐清的風險。",
+            "consequence": "後續安排採用了「訂過目標就永遠不再檢視」。本段仍需重新檢視：反應與偏好都可能改變。團隊接續處理尚未解除的風險；先前已完成的評估與紀錄仍保留，不據此推定新增病情或永久損傷。",
+            "say": "後續安排採用了「訂過目標就永遠不再檢視」。本段仍需重新檢視：反應與偏好都可能改變。團隊接續處理尚未解除的風險；先前已完成的評估與紀錄仍保留，不據此推定新增病情或永久損傷。",
             "skill": "handover",
             "why": "反應與偏好都可能改變。",
-            "outcome": "adverse"
+            "outcome": "plan_alt2"
           }
         ]
       },
@@ -30820,8 +31217,9 @@ export const PUBLIC_CASES = [
     "results": {
       "planned": "建立可衡量且符合目標的功能與症狀評估時點，持續討論利益負擔；完成本段評估與交接，後續仍需按團隊計畫追蹤。",
       "recovered": "重新整合本人目標與多專科評估，恢復具體支持並約定復評；已啟動補救並交接，先前未解決的風險仍需接續確認，不保證恢復。",
-      "partial": "部分安排已完成，但尚未充分回應新條件；團隊接續檢視，當班仍有未解決事項。",
-      "adverse": "這條病程中因單一預後判斷，病人的舒適與轉位需求未被接續。 本段未能充分完成補救，已交由資深團隊接續處理，並保留尚未釐清的風險。"
+      "adverse": "這條病程中因單一預後判斷，病人的舒適與轉位需求未被接續。 本段未能充分完成補救，已交由資深團隊接續處理，並保留尚未釐清的風險。",
+      "plan_alt1": "後續安排採用了「只看能否完全獨立，其他進步不算」。本段仍需重新檢視：會忽略對本人重要的功能與舒適。團隊接續處理尚未解除的風險；先前已完成的評估與紀錄仍保留，不據此推定新增病情或永久損傷。",
+      "plan_alt2": "後續安排採用了「訂過目標就永遠不再檢視」。本段仍需重新檢視：反應與偏好都可能改變。團隊接續處理尚未解除的風險；先前已完成的評估與紀錄仍保留，不據此推定新增病情或永久損傷。"
     },
     "outcomeMeta": {
       "planned": {
@@ -30832,12 +31230,16 @@ export const PUBLIC_CASES = [
         "label": "補救後仍需追蹤",
         "quality": "recovery"
       },
-      "partial": {
-        "label": "交接仍有缺口",
-        "quality": "adverse"
-      },
       "adverse": {
         "label": "不良病程／待辦升級",
+        "quality": "adverse"
+      },
+      "plan_alt1": {
+        "label": "後續處置風險未解除",
+        "quality": "adverse"
+      },
+      "plan_alt2": {
+        "label": "後續處置風險未解除",
         "quality": "adverse"
       }
     },
@@ -30869,7 +31271,8 @@ export const PUBLIC_CASES = [
         "補救重點是讓當下可改善的生活需求獲得照護。",
         "本案可走即時處理、補救與風險未解除等路徑；情境後果不代表真實發生機率。"
       ]
-    }
+    },
+    "vitalsMode": "narrative"
   },
   {
     "id": "b120",
@@ -31051,11 +31454,11 @@ export const PUBLIC_CASES = [
             "min": 5,
             "next": "done",
             "state": "handoffRisk",
-            "consequence": "部分安排已完成，但尚未充分回應新條件；團隊接續檢視，當班仍有未解決事項。",
-            "say": "部分安排已完成，但尚未充分回應新條件；團隊接續檢視，當班仍有未解決事項。",
+            "consequence": "後續安排採用了「只記抽動停止，不交代下一次路徑」。本段仍需重新檢視：可能讓下一班再遇同一中斷。團隊接續處理尚未解除的風險；先前已完成的評估與紀錄仍保留，不據此推定新增病情或永久損傷。",
+            "say": "後續安排採用了「只記抽動停止，不交代下一次路徑」。本段仍需重新檢視：可能讓下一班再遇同一中斷。團隊接續處理尚未解除的風險；先前已完成的評估與紀錄仍保留，不據此推定新增病情或永久損傷。",
             "skill": "handover",
             "why": "可能讓下一班再遇同一中斷。",
-            "outcome": "partial"
+            "outcome": "plan_alt1"
           },
           {
             "id": "alt2",
@@ -31064,11 +31467,11 @@ export const PUBLIC_CASES = [
             "min": 5,
             "next": "done",
             "state": "handoffRisk",
-            "consequence": "這條病程中局部抽動與焦躁反覆，口服中斷仍沒有替代計畫。 本段未能充分完成補救，已交由資深團隊接續處理，並保留尚未釐清的風險。",
-            "say": "這條病程中局部抽動與焦躁反覆，口服中斷仍沒有替代計畫。 本段未能充分完成補救，已交由資深團隊接續處理，並保留尚未釐清的風險。",
+            "consequence": "後續安排採用了「為了保證不再發作自行無限追加鎮靜」。本段仍需重新檢視：需個別醫囑、評估與監測，不保證零風險。團隊接續處理尚未解除的風險；先前已完成的評估與紀錄仍保留，不據此推定新增病情或永久損傷。",
+            "say": "後續安排採用了「為了保證不再發作自行無限追加鎮靜」。本段仍需重新檢視：需個別醫囑、評估與監測，不保證零風險。團隊接續處理尚未解除的風險；先前已完成的評估與紀錄仍保留，不據此推定新增病情或永久損傷。",
             "skill": "handover",
             "why": "需個別醫囑、評估與監測，不保證零風險。",
-            "outcome": "adverse"
+            "outcome": "plan_alt2"
           }
         ]
       },
@@ -31129,8 +31532,9 @@ export const PUBLIC_CASES = [
     "results": {
       "planned": "核對舒適度、可用路徑與再發時措施，向家屬說明並交接；完成本段評估與交接，後續仍需按團隊計畫追蹤。",
       "recovered": "立即重評舒適與安全，由團隊按已確認目標調整路徑及持續症狀照護；已啟動補救並交接，先前未解決的風險仍需接續確認，不保證恢復。",
-      "partial": "部分安排已完成，但尚未充分回應新條件；團隊接續檢視，當班仍有未解決事項。",
-      "adverse": "這條病程中局部抽動與焦躁反覆，口服中斷仍沒有替代計畫。 本段未能充分完成補救，已交由資深團隊接續處理，並保留尚未釐清的風險。"
+      "adverse": "這條病程中局部抽動與焦躁反覆，口服中斷仍沒有替代計畫。 本段未能充分完成補救，已交由資深團隊接續處理，並保留尚未釐清的風險。",
+      "plan_alt1": "後續安排採用了「只記抽動停止，不交代下一次路徑」。本段仍需重新檢視：可能讓下一班再遇同一中斷。團隊接續處理尚未解除的風險；先前已完成的評估與紀錄仍保留，不據此推定新增病情或永久損傷。",
+      "plan_alt2": "後續安排採用了「為了保證不再發作自行無限追加鎮靜」。本段仍需重新檢視：需個別醫囑、評估與監測，不保證零風險。團隊接續處理尚未解除的風險；先前已完成的評估與紀錄仍保留，不據此推定新增病情或永久損傷。"
     },
     "outcomeMeta": {
       "planned": {
@@ -31141,12 +31545,16 @@ export const PUBLIC_CASES = [
         "label": "補救後仍需追蹤",
         "quality": "recovery"
       },
-      "partial": {
-        "label": "交接仍有缺口",
-        "quality": "adverse"
-      },
       "adverse": {
         "label": "不良病程／待辦升級",
+        "quality": "adverse"
+      },
+      "plan_alt1": {
+        "label": "後續處置風險未解除",
+        "quality": "adverse"
+      },
+      "plan_alt2": {
+        "label": "後續處置風險未解除",
         "quality": "adverse"
       }
     },
@@ -31178,7 +31586,8 @@ export const PUBLIC_CASES = [
         "補救應修復可執行的照護，而不是用末期標籤停止回應。",
         "本案可走即時處理、補救與風險未解除等路徑；情境後果不代表真實發生機率。"
       ]
-    }
+    },
+    "vitalsMode": "narrative"
   }
 ];
 

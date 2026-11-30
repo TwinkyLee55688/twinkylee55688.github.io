@@ -9,7 +9,7 @@ export function feedbackIssueUrl(c, stepId, vote, note = '') {
 
 - 題目 ID：${c.id}.${stepId}
 - 案例：${c.short}
-- 內容版本：20261130-bank120
+- 內容版本：20261201-logic
 - 意見：${vote}
 
 ### 題目
@@ -67,6 +67,6 @@ export function renderCaseReview(c, answers = []) {
 export function reviewText(cases, answers) {
   return ['# 神經外科模擬器｜逐題復盤','虛構教學原型，尚待神外醫師審閱。\n', ...cases.map(c => `## ${c.bed} ${c.short}\n${c.baseline}\n\n## 實際病程路徑\n${answers.filter(a => a.caseId === c.id).map(a => `- 第 ${a.attempt || 1} 次：${a.text}\n  ${a.consequence || ''}`).join('\n')}\n\n` + Object.entries(c.steps).map(([id, s], i) => {
     const picks = answers.filter(a => a.caseId === c.id && a.step === id), best = s.options.find(o => o.grade === 'best');
-    return `### ${i + 1}. ${s.ask}\n\n你的選擇：${picks.map(p => p.text).join(' → ') || '未作答'}\n\n建議答案：${best.text}\n\n理由：${s.rationale || best.say}\n\n其他選項：\n${s.options.filter(o => o.grade !== 'best').map(o => `- ${o.text}\n  ${o.why}`).join('\n')}\n\n依據：\n${(s.references || c.sources).map(r => `- [${r.title}](${r.url})${r.scope ? `：${r.scope}` : ''}`).join('\n')}\n`;
+    return `### ${i + 1}. ${s.ask}\n\n你的選擇：${picks.map(p => p.text).join(' → ') || (c.branching ? '未走此分支（供比較學習）' : '未作答')}\n\n建議答案：${best.text}\n\n理由：${s.rationale || best.say}\n\n其他選項：\n${s.options.filter(o => o.grade !== 'best').map(o => `- ${o.text}\n  ${o.why}`).join('\n')}\n\n依據：\n${(s.references || c.sources).map(r => `- [${r.title}](${r.url})${r.scope ? `：${r.scope}` : ''}`).join('\n')}\n`;
   }).join('\n')), '\n以《我熱愛值班》範本製作 · https://drcharming.net/\n文字依 CC BY-NC-SA 4.0 分享。'].join('\n\n');
 }

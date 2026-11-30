@@ -43,4 +43,4 @@ assert.equal(decisions, 257);
 assert.equal(PUBLIC_CASES.reduce((n,c)=>n+Object.keys(c.steps).length,0),317);
 assert.equal(PUBLIC_CASES.filter(c=>c.branching).length,60);
 for (const call of [...PUBLIC_CALLS,...DEEP_CALLS,...DAWN_CALLS]) assert.equal(call.need, 'phone', 'Do not reward ignoring nursing calls.');
-console.log(`✓ 120 neuro cases, ${decisions} optimal-route decisions; 317 total nodes, evidence and every story branch validated.`);
+console.log(`✓ 120 neuro cases, ${decisions} optimal-route decisions; 317 total nodes, source metadata and branch graph checks passed (not clinical validation).`);

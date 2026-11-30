@@ -87,3 +87,10 @@
 可再次查閱 [Issues](https://github.com/TwinkyLee55688/twinkylee55688.github.io/issues?q=is%3Aissue)、[PR](https://github.com/TwinkyLee55688/twinkylee55688.github.io/pulls?q=is%3Apr)、[commit 留言 API](https://api.github.com/repos/TwinkyLee55688/twinkylee55688.github.io/comments)。REST 核對使用 `/issues?state=all`、`/pulls?state=all`、`/issues/comments`、`/comments`，不只搜尋「神外審閱」標籤或標題，以免漏掉未依格式填寫的回饋。
 
 此次補建時間軸、來源索引與回饋盤點，並更正 README 混用 60 案與 120 案統計的文字；未修改遊戲玩法或醫療判斷。
+
+
+## 2026-12-01：病程一致性檢查與複合病例研究
+
+依使用者要求檢查病程邏輯，修正 60 案後續錯誤選擇共用延誤路徑結局、108 案模板監測數字、b61 標題、b85 跨日語意、結案提示、未走分支匯出與行動版 CPR 舊提示。新增 540 條分支路徑回歸檢查；檢查通過不等於臨床審閱通過。
+
+研究 A＋B 與處置 C 的交互影響，新增 FDA 用藥警示、NICE NG236 吞嚥／給藥路徑及 NG128 水分、AHA/ASA ICH／aSAH 與內分泌低鈉等主要來源的適用範圍。詳見 [完整研究、發現與設計](docs/COMPLEX-CASES.md)。複合狀態系統尚未實作；建議先做三個經審閱的完整病例，再擴充。

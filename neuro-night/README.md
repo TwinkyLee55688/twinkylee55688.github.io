@@ -10,6 +10,10 @@
 
 GitHub Pages 發布位置：[神經外科模擬器](https://twinkylee55688.github.io/neuro-night/)。所有遊戲檔案均放在儲存庫的 `neuro-night/` 子目錄；保留原作者標示與授權。
 
+## 病程一致性與複合病例研究
+
+[2026-12-01 檢查結果、修正與複合病例設計](docs/COMPLEX-CASES.md)。本次已修正分支結果串錯路徑、模板生命徵象與病程矛盾等問題；複合共病狀態系統仍屬待實作設計。108 案的監測欄位改顯示未提供即時數值，不能視作正常。
+
 ## 開發與回饋紀錄
 
 [按時間查看開發紀錄、來源補充及 GitHub 回饋盤點](CHANGELOG.md)。
@@ -50,6 +54,7 @@ npm run build
 - `game/game.js`：3D 場景、夜班排程、狀態、單床演練、支援與結算。
 - `game/game.css`、`index.html`：桌面與手機介面。
 - `game/chatter.js`：同事對話。
+- `tests/check-story.mjs`：分支路徑、結果一致性及特定敘事矛盾回歸檢查；不代表醫療驗證。
 - `tests/check-data.mjs`：原始結構、狀態、資產與一千晚排程檢查。
 - `tests/check-neuro.mjs`：一百二十案完成路徑、317 節點、來源、支援與電話行為驗證。
 - `tools/build.mjs`：將可玩的靜態檔案整理至 `dist/`。
@@ -59,6 +64,7 @@ npm run build
 
 | 欄位 | 型別／用途 |
 |---|---|
+| vitalsMode | 可選 narrative，監視器不呈現未隨病程更新的模板生命徵象；以當段資料為準 |
 | baseline | string，交班時神經狀態 |
 | support | string，資深醫師的推理提示 |
 | examInspiration | string，已核實題號或明確標示為臨床延伸 |

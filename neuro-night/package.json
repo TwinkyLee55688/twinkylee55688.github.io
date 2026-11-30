@@ -6,7 +6,7 @@
   "type": "module",
   "scripts": {
     "start": "node tools/serve.mjs",
-    "test": "node tests/check-data.mjs && node tests/check-neuro.mjs && node tests/check-sampling.mjs",
+    "test": "node tests/check-data.mjs && node tests/check-neuro.mjs && node tests/check-sampling.mjs && node tests/check-story.mjs",
     "build": "node tools/build.mjs"
   },
   "engines": {

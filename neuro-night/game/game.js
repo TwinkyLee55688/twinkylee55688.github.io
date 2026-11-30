@@ -12,10 +12,10 @@ import { RenderPass } from './vendor/three/addons/postprocessing/RenderPass.js';
 import { UnrealBloomPass } from './vendor/three/addons/postprocessing/UnrealBloomPass.js';
 import { OutputPass } from './vendor/three/addons/postprocessing/OutputPass.js';
 import { mergeGeometries } from './vendor/three/addons/utils/BufferGeometryUtils.js';
-import { PUBLIC_CALLS, DEEP_CALLS, DAWN_CALLS, AFTER_PHONE, PUBLIC_CASES, CPR } from './public-cases.js?v=20261130-bank120';
+import { PUBLIC_CALLS, DEEP_CALLS, DAWN_CALLS, AFTER_PHONE, PUBLIC_CASES, CPR } from './public-cases.js?v=20261201-logic';
 import { shuffle, profileKey, readProgress, rankUnseen, encounter, optionOrder, planNight } from './sampling.js?v=20261130-bank60';
 import { CHATTER } from './chatter.js';
-import { renderCaseReview, reviewText, feedbackIssueUrl } from './review.js?v=20261130-bank120';
+import { renderCaseReview, reviewText, feedbackIssueUrl } from './review.js?v=20261201-logic';
 
 // game.css hangs off this class; set it here too so a host page that owns <body> still gets it
 document.body.classList.add('game-page');
@@ -1269,7 +1269,7 @@ async function boot() {
       + '<dt><span class="key">床邊</span></dt><dd>在床邊直接點你要做的事</dd>'
       + '<dt><span class="key">右上</span></dt><dd>暫停、全景（看整層樓）、交班</dd>';
     document.querySelector('#brief .bkeys').innerHTML = '<div><span class="key">搖桿</span>走路，推到底跑</div><div><span class="key">E</span>看病人、吃、睡、廁所</div>'
-      + '<div class="wide"><span class="key">床邊</span>點選項；心跳停了，照節拍點「壓胸」</div>'
+      + '<div class="wide"><span class="key">床邊</span>點選處置；完成後確認病程與交接</div>'
       + '<div class="wide"><span class="key">右上</span>暫停、全景（看整層樓）、交班</div>';
   }
   // When tonight's patients ring. 普通班 wants four to six of them, 大爛班 six to eight, never more
@@ -1446,6 +1446,13 @@ async function boot() {
     const c = C(), st = c.states[PC.state];
     if (st[c.extra] !== undefined) PC.extra = st[c.extra];
     const cell = (label, value, word, cls = '') => `<div class="pc-v ${cls}"><small>${label}</small><b>${value}</b><em>${word}</em></div>`;
+    if (c.vitalsMode === 'narrative') {
+      return cell('心跳', '未提供', '請依目前病程評估', 'na txt')
+        + cell('血壓', '未提供', '不可視為正常', 'na txt')
+        + cell('血氧', '未提供', '不可視為正常', 'na txt')
+        + cell('病況資訊', '見病程', '以本段已提供資料為準', 'txt')
+        + cell('監測', '需重評', '依團隊計畫持續追蹤', 'mind');
+    }
     const hr = st.hr === 0 ? cell('心跳', '—', '摸不到', 'bad')
       : cell('心跳', st.hr, st.hr > 120 ? '很快' : st.hr > 100 ? '偏快' : st.hr < 50 ? '很慢' : '正常', st.hr > 120 || st.hr < 50 ? 'bad' : st.hr > 100 ? 'warn' : '');
     const bp = !st.bp ? cell('血壓', '—', '量不到', 'bad')
@@ -1471,7 +1478,7 @@ async function boot() {
     $('pcSupport').textContent = PC.supported ? '資深醫師在線' : '找資深醫師';
     $('pcFeedback').hidden = !PC.feedback;
     $('pcFeedback').classList.toggle('course-feedback', !!c.branching);
-    if (PC.feedback) { $('pcFeedback').textContent = PC.feedback; $('pcQ').textContent = c.branching ? '處置已執行。接著確認病況與後續決策。' : '先停一下，把這個判斷記住。'; $('pcOpts').innerHTML = `<button class="btn go" data-end="continue" type="button">${c.branching ? '繼續病程' : '繼續評估'}</button>`; return; }
+    if (PC.feedback) { $('pcFeedback').textContent = PC.feedback; $('pcQ').textContent = c.branching ? (PC.done ? '本段已結束。接著查看處置結果。' : '處置已執行。接著確認病況與後續決策。') : '先停一下，把這個判斷記住。'; $('pcOpts').innerHTML = `<button class="btn go" data-end="continue" type="button">${c.branching ? (PC.done ? '查看處置結果' : '繼續病程') : '繼續評估'}</button>`; return; }
     if (PC.done) {
       $('pcQ').textContent = c.results[PC.outcome].replace(/。?$/, '。');
       $('pcOpts').innerHTML = `<div class="case-review">${tipHtml(c)}</div><button class="btn go pc-end" type="button" data-end="back">${S.practice ? '完成演練，看交班回顧' : '完成紀錄，繼續值班'}</button>`;

@@ -1,3 +1,7 @@
+# 病程一致性修補（2026-12-01）
+
+b13–b120 使用 vitalsMode=narrative；不要把未更新的模板數字當即時監測。plan_alt1/plan_alt2 為及時評估後的獨立結果，不能重用延誤／rescue 路徑事件。npm test 新增 check-story.mjs；複合病例系統目前只有 docs/COMPLEX-CASES.md 設計提案，尚未實作，不可宣稱已上線。
+
 # 120 案病程分支補充
 
 目前 120 案、317 個節點，60 案 branching=true。分支選項必須有 next 與 consequence，不能刪除補救路徑；outcomeMeta 分離結局與判斷品質。PC.off 以 step:id 隔離，不得恢復只按選項 ID 鎖定。check-neuro 檢查所有分支可達、無循環與結局完整；最短最佳路徑不需要涵蓋每個分支節點。其餘舊段落的 60 案說明是前版紀錄。
