@@ -1,3 +1,4 @@
+import { COMPLEX_CASES } from './compound-cases.js?v=20261201-orders';
 // Original fictional teaching scenarios for a Taiwanese neurosurgery R2 night shift.
 // These are decision and communication exercises, not clinical orders or dosing guidance.
 // The clinical content still requires neurosurgeon review before educational release.
@@ -31593,3 +31594,6 @@ export const PUBLIC_CASES = [
 
 // Retained for compatibility with the upstream engine; these cases do not trigger CPR.
 export const CPR = { presses: 30, slowest: 100, fastest: 120, maxGap: 2.5 };
+
+// Add three authored compound encounters without removing earlier practice cases.
+PUBLIC_CASES.push(...COMPLEX_CASES);

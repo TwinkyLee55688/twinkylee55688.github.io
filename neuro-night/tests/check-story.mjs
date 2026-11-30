@@ -1,7 +1,7 @@
 import assert from 'node:assert/strict';
 import { PUBLIC_CASES } from '../game/public-cases.js';
 import { renderCaseReview, reviewText } from '../game/review.js';
-const branches = PUBLIC_CASES.filter(c => c.branching);
+const branches = PUBLIC_CASES.filter(c => c.branching && !c.compound);
 let routes = 0;
 for (const c of branches) {
   const rescueCourse = c.steps.first.options.find(o => o.id === 'alt1').consequence;
@@ -32,5 +32,5 @@ assert.ok(!biopsy.results.plan_alt2.includes('未記錄可靠基準'), 'Do not e
 const vte = PUBLIC_CASES.find(c=>c.id==='b85');
 assert.ok(vte.steps.rescue.ask.includes('入夜前'), 'Multi-day omissions must be historical, not minutes of game time.');
 assert.ok(PUBLIC_CASES.find(c=>c.id==='b61').short.includes('曾恢復'));
-assert.equal(PUBLIC_CASES.filter(c=>c.vitalsMode==='narrative').length,108);
+assert.equal(PUBLIC_CASES.filter(c=>c.vitalsMode==='narrative').length,111);
 console.log(`✓ ${routes} authored branch routes: timely/delayed outcomes separated, consequences match results, unvisited branches labelled. Not clinical validation.`);

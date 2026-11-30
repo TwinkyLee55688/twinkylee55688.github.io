@@ -1,3 +1,5 @@
+import { createOrderRun, orderStage, submitOrders } from './order-engine.js?v=20261201-orders';
+import { renderOrderWorkbench, describeOrders } from './order-ui.js?v=20261201-orders';
 // 我熱愛值班 · 一般民眾版範本
 //
 // A night on call in a 3D ward, 17:00 to 08:00: the phone rings, some calls are small and some
@@ -12,10 +14,10 @@ import { RenderPass } from './vendor/three/addons/postprocessing/RenderPass.js';
 import { UnrealBloomPass } from './vendor/three/addons/postprocessing/UnrealBloomPass.js';
 import { OutputPass } from './vendor/three/addons/postprocessing/OutputPass.js';
 import { mergeGeometries } from './vendor/three/addons/utils/BufferGeometryUtils.js';
-import { PUBLIC_CALLS, DEEP_CALLS, DAWN_CALLS, AFTER_PHONE, PUBLIC_CASES, CPR } from './public-cases.js?v=20261201-logic';
+import { PUBLIC_CALLS, DEEP_CALLS, DAWN_CALLS, AFTER_PHONE, PUBLIC_CASES, CPR } from './public-cases.js?v=20261201-orders';
 import { shuffle, profileKey, readProgress, rankUnseen, encounter, optionOrder, planNight } from './sampling.js?v=20261130-bank60';
 import { CHATTER } from './chatter.js';
-import { renderCaseReview, reviewText, feedbackIssueUrl } from './review.js?v=20261201-logic';
+import { renderCaseReview, reviewText, feedbackIssueUrl } from './review.js?v=20261201-orders';
 
 // game.css hangs off this class; set it here too so a host page that owns <body> still gets it
 document.body.classList.add('game-page');
@@ -1434,7 +1436,7 @@ async function boot() {
     if (PC.id !== id || !PC.snap) PC.snap = { t: S.t, energy: S.energy, plog: S.plog.length };
     S.caseAttempts ||= {}; S.caseAttempts[id] = (S.caseAttempts[id] || 0) + 1;
     Object.assign(PC, { id, attempt: S.caseAttempts[id], step: 'first', state: late ? c.late : 'start', extra: null, danger: late ? 2 : 0, off: new Set(), log: [], orderFor: null,
-      feedback: null, supported: false, decisions: [], warned: late && c.late === c.warn.state, cpr: null, done: false, outcome: null });
+      orders: c.compound ? createOrderRun(c) : null, orderDraft: {}, feedback: null, supported: false, decisions: [], warned: late && c.late === c.warn.state, cpr: null, done: false, outcome: null });
     say(late ? 'alarm' : 'nurse', late ? c.introLate : c.intro);
     plog(`到 ${CASES[id].bed} ${c.name}床邊`);
     $('pcNurse').src = IMG(late ? 'nurse_panic' : 'nurse_worried');
@@ -1472,6 +1474,9 @@ async function boot() {
     $('pcLog').scrollTop = $('pcLog').scrollHeight;
     $('pcCpr').hidden = !PC.cpr; $('pcAsk').hidden = !!PC.cpr;
     publicLabButton();
+    $('pcLab').disabled = !!c.compound;
+    if (c.compound) $('pcLab').textContent = '檢驗由工作台安排';
+    $('pcase').classList.toggle('has-orders', !!c.compound);
     if (PC.cpr) return;
     $('pcBaseline').textContent = `${c.baseline || c.intro}\n${c.examInspiration || '原創教學情境'}`;
     $('pcSupport').disabled = !!PC.supported || PC.done;
@@ -1482,6 +1487,13 @@ async function boot() {
     if (PC.done) {
       $('pcQ').textContent = c.results[PC.outcome].replace(/。?$/, '。');
       $('pcOpts').innerHTML = `<div class="case-review">${tipHtml(c)}</div><button class="btn go pc-end" type="button" data-end="back">${S.practice ? '完成演練，看交班回顧' : '完成紀錄，繼續值班'}</button>`;
+      return;
+    }
+    if (c.compound) {
+      const stage = orderStage(c, PC.orders);
+      $('pcQ').textContent = stage.title;
+      $('pcOpts').innerHTML = renderOrderWorkbench(c, PC.orders, PC.orderDraft);
+      updateOrderPreview();
       return;
     }
     const step = c.steps[PC.step];
@@ -1506,12 +1518,56 @@ async function boot() {
   const held = el => performance.now() < (holds.get(el) || 0);
   $('pcOpts').addEventListener('click', e => {
     const b = e.target.closest('button'); if (!b || held($('pcOpts'))) return;
+    if (b.hasAttribute('data-order-submit')) { sendOrderDraft(); return; }
+    if (b.hasAttribute('data-order-clear')) { PC.orderDraft = {}; renderPublicCase(); return; }
     if (b.dataset.end === 'continue') { PC.feedback = null; renderPublicCase(); } else if (b.dataset.end === 'back') closePublicCase(); else choosePublic(Number(b.dataset.i));
   });
   $('pcPause').addEventListener('click', () => setPaused(true));
+  function readOrderDraft() {
+    const form = $('orderForm'); if (!form) return PC.orderDraft || {};
+    return Object.fromEntries([...new FormData(form)].filter(([,v]) => v).map(([k,v]) => [k,v === 'yes' ? true : v]));
+  }
+  function updateOrderPreview() {
+    const target = $('orderPreview'); if (!target) return;
+    PC.orderDraft = readOrderDraft();
+    const lines = describeOrders(C(), PC.orderDraft);
+    target.innerHTML = lines.length ? lines.map(line => `<li>${esc(line)}</li>`).join('') : '<li>本輪僅觀察，不新增醫囑；病程仍會前進。</li>';
+  }
+  $('pcOpts').addEventListener('input', e => {
+    if (e.target.id === 'orderSearch') {
+      const term = e.target.value.trim().toLocaleLowerCase(); let visible = 0;
+      document.querySelectorAll('[data-order-search]').forEach(row => { row.hidden = !row.dataset.orderSearch.includes(term); if (!row.hidden) visible++; });
+      $('orderNoMatches').hidden = visible > 0; return;
+    }
+    if (e.target.closest('#orderForm')) updateOrderPreview();
+  });
+  $('pcOpts').addEventListener('change', e => { if (e.target.closest('#orderForm')) updateOrderPreview(); });
+  $('pcOpts').addEventListener('submit', e => { if (e.target.id === 'orderForm') e.preventDefault(); });
+  function sendOrderDraft() {
+    if (S.mode !== 'pcase' || S.paused || PC.done || PC.feedback || !C().compound) return;
+    const c = C(), draft = readOrderDraft();
+    let result;
+    try { result = submitOrders(c, PC.orders, draft); }
+    catch { $('orderError').textContent = '醫囑內容無法辨識，請重新核對本輪安排。'; return; }
+    const {run,entry} = result, text = describeOrders(c,draft).join('；') || '本輪僅觀察，不新增醫囑';
+    S.answers ||= []; S.answers.push({caseId:c.id,step:entry.step,grade:entry.grade,text,at:S.t,next:run.index<5?Object.keys(c.steps)[run.index]:'done',consequence:entry.after,attempt:PC.attempt||1,orderEntry:entry});
+    PC.decisions.push({step:entry.step,grade:entry.grade,skill:run.index===5?'handover':'assessment',text,why:entry.feedback.join('；')||'本輪關鍵任務完成，仍需依後續資訊調整。',at:S.t});
+    PC.orders = run; PC.orderDraft = {}; S.t += 3;
+    say('you',text); say('course',entry.after); plog('模擬醫囑：'+text,entry.grade);
+    PC.feedback = `本輪已送出。${entry.after}`;
+    if (run.outcome) {
+      PC.done = true; PC.outcome = run.outcome; PC.state = 'managed'; S.outcome[c.id] = run.outcome;
+      S.reviews ||= {}; S.reviews[c.id] = {decisions:[...PC.decisions],supported:PC.supported,late:!!S.late[c.id]};
+      resolve(c.id,run.outcome==='complete');
+      $('pcNurse').src = IMG(run.outcome==='complete'?'nurse_thankful':'nurse_caring');
+      plog(c.results[run.outcome],run.outcome==='complete'?'best':'warn');
+    } else PC.step = Object.keys(c.steps)[run.index];
+    renderPublicCase();
+  }
   // blood tests: one draw per bed, the numbers come back LAB_WAIT game
   // minutes later in the call list and behind this button
   function publicLabButton() {
+    if (PCASE[PC.id]?.compound) { $('pcLab').textContent = '檢驗由工作台安排'; return; }
     const lab = S.labs.find(l => l.id === PC.id), b = $('pcLab');
     b.textContent = !lab ? '抽血檢查' : lab.ready ? (lab.seen ? '檢驗報告' : '檢驗報告（新）') : `報告約 ${Math.max(1, Math.ceil(lab.readyAt - S.t))} 分鐘後`;
     b.classList.toggle('go', !lab || lab.ready);
@@ -1548,7 +1604,7 @@ async function boot() {
   }
   // i is the position on screen (button or key 1–4), not the option's place in the data
   function choosePublic(i) {
-    if (S.mode !== 'pcase' || PC.cpr || PC.done || PC.feedback || held($('pcOpts'))) return;
+    if (S.mode !== 'pcase' || S.paused || C().compound || PC.cpr || PC.done || PC.feedback || held($('pcOpts'))) return;
     const c = C(), step = c.steps[PC.step], o = step?.options[PC.orderFor === step ? PC.order[i] : i];
     if (!o || PC.off.has(`${PC.step}:${o.id}`)) return;
     say('you', o.text); plog(`你：${o.text}`, o.grade);
@@ -1924,7 +1980,7 @@ async function boot() {
     const p = readProgress(storage, $('gName').value.trim() || 'R2', PUBLIC_CASES);
     $('practiceProgress').textContent = `本輪已遇過 ${p.seen.length}/${PUBLIC_CASES.length} 病例 · 第 ${p.round} 輪。手選可重練；隨機優先未遇過。`;
     $('practiceSearch').value = ''; $('practiceType').value = 'all';
-    $('practiceList').innerHTML = PUBLIC_CASES.map(c => `<button type="button" data-practice="${c.id}"><b>${esc(c.short)}</b><span>${c.branching ? '分支挑戰 · ' : '基礎演練 · '}${esc(c.who)} · ${p.seen.includes(c.id) ? '已遇過，可重練' : '本輪未遇過'}</span></button>`).join('');
+    $('practiceList').innerHTML = PUBLIC_CASES.map(c => `<button type="button" data-practice="${c.id}"><b>${esc(c.short)}</b><span>${c.compound ? '醫囑互動 · ' : c.branching ? '分支挑戰 · ' : '基礎演練 · '}${esc(c.who)} · ${p.seen.includes(c.id) ? '已遇過，可重練' : '本輪未遇過'}</span></button>`).join('');
   }
   $('practiceRandom').addEventListener('click', () => {
     let storage; try { storage = localStorage; } catch { storage = { getItem: () => null }; }
@@ -1936,7 +1992,7 @@ async function boot() {
   function practiceMatches(c) {
     const term = $('practiceSearch').value.trim().toLocaleLowerCase();
     const type = $('practiceType').value;
-    return (type === 'all' || (type === 'branch') === !!c.branching) && (c.short + c.who + c.baseline + Object.values(c.steps).map(s => s.ask + ' ' + s.rationale).join(' ')).toLocaleLowerCase().includes(term);
+    return (type === 'all' || (type === 'compound' ? !!c.compound : type === 'branch' ? c.branching && !c.compound : !c.branching)) && (c.short + c.who + c.baseline + Object.values(c.steps).map(s => s.ask + ' ' + s.rationale).join(' ')).toLocaleLowerCase().includes(term);
   }
   function filterPracticeList() {
     document.querySelectorAll('#practiceList [data-practice]').forEach(b => {

@@ -668,3 +668,42 @@ body.game-page .frame {top:38px}
 .decision-trail ol {padding-left:22px;line-height:1.8}.decision-trail li{margin:16px 0}.decision-trail small,.decision-trail b{display:block}.decision-trail small{color:#96bbd7}.decision-trail li p{font-size:14px;color:#d2e3ed;margin:6px 0}
 
 .practice-search select {font:16px var(--font-ui);padding:10px;background:#0a192b;color:#f1f5f9;border:1px solid #60768c;border-radius:6px}
+
+/* Orders use native controls and a visible change list, separate from numbered answers. */
+.has-orders .pc-log { max-height: 120px; min-height: 50px; flex: 0 0 auto; }
+.has-orders .pc-ask { overflow: visible; }
+.order-workbench { color: #eaf2fa; border: 1px solid #46556f; border-radius: 12px; padding: 16px; background: #111d30; }
+.order-heading { display: flex; justify-content: space-between; gap: 12px; align-items: center; flex-wrap: wrap; color: #a99aff; }
+.order-heading b { font-size: 19px; }
+.order-heading span { font-size: 13px; color: #c3ccdd; }
+.order-course { line-height: 1.7; border-left: 3px solid #8f80ed; padding: 10px 14px; background: #19263b; }
+.order-current { font-size: 13px; padding: 10px; border: 1px solid #41516b; border-radius: 8px; }
+.order-current p { margin: 7px 0; }
+.order-search { display: grid; gap: 6px; margin: 14px 0; font-size: 13px; }
+.order-search input, .order-row select { color: #f1f5f9; background: #0b1628; border: 1px solid #6a7b91; border-radius: 6px; padding: 10px; font: inherit; min-height: 42px; }
+.order-workbench fieldset { border: 0; padding: 0; margin: 16px 0; min-width: 0; }
+.order-workbench legend { font-size: 13px; color: #9fabc1; margin-bottom: 8px; }
+.order-drugs { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 8px; }
+.order-row { display: flex; align-items: center; justify-content: space-between; gap: 10px; background: #1c2a40; border: 1px solid #42516b; border-radius: 8px; padding: 11px; }
+.order-row span { min-width: 0; overflow-wrap: anywhere; }
+.order-row b { font-size: 14px; }
+.order-row small { display: block; color: #a7b8cb; font-size: 11px; margin-top: 5px; }
+.order-row select { width: 132px; flex-shrink: 0; font-size: 13px; }
+.order-tasks { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 7px; }
+.order-task { display: flex; align-items: flex-start; gap: 9px; background: #17263b; border: 1px solid #42516b; padding: 12px; border-radius: 7px; font-size: 14px; line-height: 1.5; cursor: pointer; }
+.order-task input { accent-color: #64edc9; margin-top: 4px; width: 17px; height: 17px; flex-shrink: 0; }
+.order-task:has(input:checked) { border-color: #64edc9; background: #153b3c; }
+.order-cart { padding: 12px 16px; background: #0b1726; border: 1px solid #43536a; border-radius: 8px; }
+.order-cart li { margin: 5px 0; font-size: 13px; line-height: 1.6; }
+.order-cart p { color: #a9b7cb; font-size: 12px; line-height: 1.6; }
+.order-submit { display: flex; gap: 8px; justify-content: flex-end; flex-wrap: wrap; }
+.order-workbench [hidden] { display: none !important; }
+#orderError { color: #ffd59a; }
+.order-review { margin: 16px 0; padding: 14px; border: 1px solid #7368aa; background: #162238; border-radius: 8px; }
+.order-review details { border-top: 1px solid #43516a; padding: 12px 0; }
+.order-review details>div { padding: 10px; line-height: 1.7; }
+.order-review h5 { font-size: 14px; margin: 12px 0 4px; color: #90e8cf; }
+.order-review p { line-height: 1.7; }
+.order-review small { color: #b5c3d6; }
+@media (max-width: 900px) { .order-drugs { grid-template-columns: 1fr; } .order-workbench { padding: 10px; } }
+@media (max-width: 520px) { .order-tasks { grid-template-columns: 1fr; } .order-row { flex-wrap: wrap; } }

@@ -1,3 +1,7 @@
+# 三組醫囑互動（2026-12-01）
+
+目前 123 案、332 階段：舊 120 案保留，PUBLIC_CASES 追加 compound-cases.js 的三案。醫囑純函式引擎 order-engine.js 與 UI order-ui.js；必須區分評估、核准、執行、暫緩與原有暴露，保留已核對的資料，不能按錯誤次數製造併發症。三案五輪的階段 options 為復盤與範本 schema 相容資料，實際評分走 submitOrders 的條件規則，不得回復數字選項玩法。複合工作台不提供劑量、頻次、輸注速度；不可移除待審閱與原作者出處。npm test 包含 check-orders.mjs。較早「尚未實作」段落為歷史紀錄；現況見 docs/ORDER-CASES.md。
+
 # 病程一致性修補（2026-12-01）
 
 b13–b120 使用 vitalsMode=narrative；不要把未更新的模板數字當即時監測。plan_alt1/plan_alt2 為及時評估後的獨立結果，不能重用延誤／rescue 路徑事件。npm test 新增 check-story.mjs；複合病例系統目前只有 docs/COMPLEX-CASES.md 設計提案，尚未實作，不可宣稱已上線。
