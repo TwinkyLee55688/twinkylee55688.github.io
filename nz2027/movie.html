@@ -30,8 +30,8 @@ async function view(key){
  if(busy)return
  busy=true;btn.disabled=true;statusEl.textContent='正在載入配樂與照片，約 34 MB…'
  try{
- if(!cache){const res=await fetch('./movie-v6.bin');if(!res.ok)throw Error();cache=new Uint8Array(await res.arrayBuffer())}
- if(cache.length!==35681902){cache=null;throw Error()}
+ if(!cache){const res=await fetch('./movie-v7.bin');if(!res.ok)throw Error();cache=new Uint8Array(await res.arrayBuffer())}
+ if(cache.length!==35641528){cache=null;throw Error()}
  const clear=await crypto.subtle.decrypt({name:'AES-GCM',iv:cache.slice(16,28)},key,cache.subarray(28))
  input.value='';cache=null;window.opener=null
  document.open();document.write(new TextDecoder().decode(clear));document.close()
